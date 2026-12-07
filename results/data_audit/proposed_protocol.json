@@ -1,0 +1,772 @@
+{
+ "definition": {
+  "name": "days7_8_9-10",
+  "train": "Train_CF_7 (days 1-7)",
+  "val": "Test_CF_7 (day 8)",
+  "test": "Test_CF_8 + Test_CF_9 (days 9-10)",
+  "window": 100,
+  "stride": 1,
+  "segments": "windows built independently inside each file and each candidate stock piece (heuristic breaks; treating a false candidate as a break only removes windows)",
+  "purge": "last S labels of every segment dropped (S from purge mode); default 'conservative'",
+  "normalisation": "z-score fitted only on training rows covered by a training window",
+  "class_weights": "none (unchanged)",
+  "features": "40 raw LOB inputs (unchanged)",
+  "labels": "shipped label rows, class = value - 1 (unchanged)",
+  "code": "minrnn/protocols.py:load_fi2010_protocol(protocol='days7_8_9-10')",
+  "why_not_days_1-6/7/8-10": "day boundaries inside Train_CF_7 are not recoverable from the four local files (no day identifiers, stock-major ordering); protocol 'days6_7_8-10' is implemented but needs day_segments from the official earlier folds"
+ },
+ "per_horizon": {
+  "10": {
+   "none": {
+    "purge_rows": 0,
+    "n_windows": {
+     "train": 254156,
+     "val": 54983,
+     "test": 83119
+    },
+    "removed_by_purge": {
+     "train": 0,
+     "val": 0,
+     "test": 0
+    }
+   },
+   "empirical": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "nominal": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "conservative": {
+    "purge_rows": 10,
+    "n_windows": {
+     "train": 254096,
+     "val": 54933,
+     "test": 83019
+    },
+    "removed_by_purge": {
+     "train": 60,
+     "val": 50,
+     "test": 100
+    }
+   },
+   "train_norm_mu_first4": [
+    0.2283243089914322,
+    0.011245635338127613,
+    0.22790099680423737,
+    0.011898418888449669
+   ],
+   "realigned_nominal": {
+    "purge_rows": 1,
+    "label_shift_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "realigned_conservative": {
+    "purge_rows": 10,
+    "label_shift_rows": 1,
+    "n_windows": {
+     "train": 254096,
+     "val": 54933,
+     "test": 83019
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 60,
+     "val": 50,
+     "test": 100
+    }
+   }
+  },
+  "20": {
+   "none": {
+    "purge_rows": 0,
+    "n_windows": {
+     "train": 254156,
+     "val": 54983,
+     "test": 83119
+    },
+    "removed_by_purge": {
+     "train": 0,
+     "val": 0,
+     "test": 0
+    }
+   },
+   "empirical": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "nominal": {
+    "purge_rows": 2,
+    "n_windows": {
+     "train": 254144,
+     "val": 54973,
+     "test": 83099
+    },
+    "removed_by_purge": {
+     "train": 12,
+     "val": 10,
+     "test": 20
+    }
+   },
+   "conservative": {
+    "purge_rows": 20,
+    "n_windows": {
+     "train": 254036,
+     "val": 54883,
+     "test": 82919
+    },
+    "removed_by_purge": {
+     "train": 120,
+     "val": 100,
+     "test": 200
+    }
+   },
+   "train_norm_mu_first4": [
+    0.2283325046300888,
+    0.011244790628552437,
+    0.227909117937088,
+    0.011897210963070393
+   ],
+   "realigned_nominal": {
+    "purge_rows": 2,
+    "label_shift_rows": 1,
+    "n_windows": {
+     "train": 254144,
+     "val": 54973,
+     "test": 83099
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 12,
+     "val": 10,
+     "test": 20
+    }
+   },
+   "realigned_conservative": {
+    "purge_rows": 20,
+    "label_shift_rows": 1,
+    "n_windows": {
+     "train": 254036,
+     "val": 54883,
+     "test": 82919
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 120,
+     "val": 100,
+     "test": 200
+    }
+   }
+  },
+  "30": {
+   "none": {
+    "purge_rows": 0,
+    "n_windows": {
+     "train": 254156,
+     "val": 54983,
+     "test": 83119
+    },
+    "removed_by_purge": {
+     "train": 0,
+     "val": 0,
+     "test": 0
+    }
+   },
+   "empirical": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "nominal": {
+    "purge_rows": 3,
+    "n_windows": {
+     "train": 254138,
+     "val": 54968,
+     "test": 83089
+    },
+    "removed_by_purge": {
+     "train": 18,
+     "val": 15,
+     "test": 30
+    }
+   },
+   "conservative": {
+    "purge_rows": 30,
+    "n_windows": {
+     "train": 253976,
+     "val": 54833,
+     "test": 82819
+    },
+    "removed_by_purge": {
+     "train": 180,
+     "val": 150,
+     "test": 300
+    }
+   },
+   "train_norm_mu_first4": [
+    0.22834092378616333,
+    0.011243775486946106,
+    0.22791725397109985,
+    0.011895238421857357
+   ],
+   "realigned_nominal": {
+    "purge_rows": 3,
+    "label_shift_rows": 2,
+    "n_windows": {
+     "train": 254138,
+     "val": 54968,
+     "test": 83089
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 18,
+     "val": 15,
+     "test": 30
+    }
+   },
+   "realigned_conservative": {
+    "purge_rows": 30,
+    "label_shift_rows": 2,
+    "n_windows": {
+     "train": 253976,
+     "val": 54833,
+     "test": 82819
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 180,
+     "val": 150,
+     "test": 300
+    }
+   }
+  },
+  "50": {
+   "none": {
+    "purge_rows": 0,
+    "n_windows": {
+     "train": 254156,
+     "val": 54983,
+     "test": 83119
+    },
+    "removed_by_purge": {
+     "train": 0,
+     "val": 0,
+     "test": 0
+    }
+   },
+   "empirical": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "nominal": {
+    "purge_rows": 5,
+    "n_windows": {
+     "train": 254126,
+     "val": 54958,
+     "test": 83069
+    },
+    "removed_by_purge": {
+     "train": 30,
+     "val": 25,
+     "test": 50
+    }
+   },
+   "conservative": {
+    "purge_rows": 50,
+    "n_windows": {
+     "train": 253856,
+     "val": 54733,
+     "test": 82619
+    },
+    "removed_by_purge": {
+     "train": 300,
+     "val": 250,
+     "test": 500
+    }
+   },
+   "train_norm_mu_first4": [
+    0.22835761308670044,
+    0.011245121248066425,
+    0.22793346643447876,
+    0.011892487294971943
+   ],
+   "realigned_nominal": {
+    "purge_rows": 5,
+    "label_shift_rows": 4,
+    "n_windows": {
+     "train": 254126,
+     "val": 54958,
+     "test": 83069
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 30,
+     "val": 25,
+     "test": 50
+    }
+   },
+   "realigned_conservative": {
+    "purge_rows": 50,
+    "label_shift_rows": 4,
+    "n_windows": {
+     "train": 253856,
+     "val": 54733,
+     "test": 82619
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 300,
+     "val": 250,
+     "test": 500
+    }
+   }
+  },
+  "100": {
+   "none": {
+    "purge_rows": 0,
+    "n_windows": {
+     "train": 254156,
+     "val": 54983,
+     "test": 83119
+    },
+    "removed_by_purge": {
+     "train": 0,
+     "val": 0,
+     "test": 0
+    }
+   },
+   "empirical": {
+    "purge_rows": 1,
+    "n_windows": {
+     "train": 254150,
+     "val": 54978,
+     "test": 83109
+    },
+    "removed_by_purge": {
+     "train": 6,
+     "val": 5,
+     "test": 10
+    }
+   },
+   "nominal": {
+    "purge_rows": 10,
+    "n_windows": {
+     "train": 254096,
+     "val": 54933,
+     "test": 83019
+    },
+    "removed_by_purge": {
+     "train": 60,
+     "val": 50,
+     "test": 100
+    }
+   },
+   "conservative": {
+    "purge_rows": 100,
+    "n_windows": {
+     "train": 253556,
+     "val": 54483,
+     "test": 82119
+    },
+    "removed_by_purge": {
+     "train": 600,
+     "val": 500,
+     "test": 1000
+    }
+   },
+   "train_norm_mu_first4": [
+    0.2283991426229477,
+    0.011241946369409561,
+    0.22797457873821259,
+    0.011886063031852245
+   ],
+   "realigned_nominal": {
+    "purge_rows": 10,
+    "label_shift_rows": 9,
+    "n_windows": {
+     "train": 254096,
+     "val": 54933,
+     "test": 83019
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 60,
+     "val": 50,
+     "test": 100
+    }
+   },
+   "realigned_conservative": {
+    "purge_rows": 100,
+    "label_shift_rows": 9,
+    "n_windows": {
+     "train": 253556,
+     "val": 54483,
+     "test": 82119
+    },
+    "removed_vs_unpurged_shipped": {
+     "train": 600,
+     "val": 500,
+     "test": 1000
+    }
+   }
+  }
+ },
+ "recommended_corrected_protocol": {
+  "definition": {
+   "name": "days6_7_8-10 (recommended)",
+   "train": "days 1-6",
+   "val": "day 7",
+   "test": "days 8-10",
+   "segments": "exact stock x day segments recovered from the official folds (scripts/data_audit/recover_segments.py); day-10 stock boundaries heuristic",
+   "labels": "realigned (row t+s, s = 1/1/2/4/9) -- recommended; shipped shown for comparison",
+   "purge": "conservative (10k rows per segment end) -- default",
+   "window": 100,
+   "stride": 1,
+   "normalisation": "z-score on training rows covered by a training window",
+   "code": "train.py --protocol days6_7_8-10 --label-alignment realigned --purge conservative"
+  },
+  "n_segments": {
+   "train": 30,
+   "val": 5,
+   "test": 15
+  },
+  "per_horizon": {
+   "10": {
+    "shipped_none": {
+     "purge_rows": 0,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214434,
+      "val": 36851,
+      "test": 138102
+     },
+     "removed_vs_unpurged": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+     }
+    },
+    "shipped_conservative": {
+     "purge_rows": 10,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214134,
+      "val": 36801,
+      "test": 137952
+     },
+     "removed_vs_unpurged": {
+      "train": 300,
+      "val": 50,
+      "test": 150
+     }
+    },
+    "realigned_nominal": {
+     "purge_rows": 1,
+     "label_shift_rows": 1,
+     "n_windows": {
+      "train": 214404,
+      "val": 36846,
+      "test": 138087
+     },
+     "removed_vs_unpurged": {
+      "train": 30,
+      "val": 5,
+      "test": 15
+     }
+    },
+    "realigned_conservative": {
+     "purge_rows": 10,
+     "label_shift_rows": 1,
+     "n_windows": {
+      "train": 214134,
+      "val": 36801,
+      "test": 137952
+     },
+     "removed_vs_unpurged": {
+      "train": 300,
+      "val": 50,
+      "test": 150
+     }
+    }
+   },
+   "20": {
+    "shipped_none": {
+     "purge_rows": 0,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214434,
+      "val": 36851,
+      "test": 138102
+     },
+     "removed_vs_unpurged": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+     }
+    },
+    "shipped_conservative": {
+     "purge_rows": 20,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 213834,
+      "val": 36751,
+      "test": 137802
+     },
+     "removed_vs_unpurged": {
+      "train": 600,
+      "val": 100,
+      "test": 300
+     }
+    },
+    "realigned_nominal": {
+     "purge_rows": 2,
+     "label_shift_rows": 1,
+     "n_windows": {
+      "train": 214374,
+      "val": 36841,
+      "test": 138072
+     },
+     "removed_vs_unpurged": {
+      "train": 60,
+      "val": 10,
+      "test": 30
+     }
+    },
+    "realigned_conservative": {
+     "purge_rows": 20,
+     "label_shift_rows": 1,
+     "n_windows": {
+      "train": 213834,
+      "val": 36751,
+      "test": 137802
+     },
+     "removed_vs_unpurged": {
+      "train": 600,
+      "val": 100,
+      "test": 300
+     }
+    }
+   },
+   "30": {
+    "shipped_none": {
+     "purge_rows": 0,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214434,
+      "val": 36851,
+      "test": 138102
+     },
+     "removed_vs_unpurged": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+     }
+    },
+    "shipped_conservative": {
+     "purge_rows": 30,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 213534,
+      "val": 36701,
+      "test": 137652
+     },
+     "removed_vs_unpurged": {
+      "train": 900,
+      "val": 150,
+      "test": 450
+     }
+    },
+    "realigned_nominal": {
+     "purge_rows": 3,
+     "label_shift_rows": 2,
+     "n_windows": {
+      "train": 214344,
+      "val": 36836,
+      "test": 138057
+     },
+     "removed_vs_unpurged": {
+      "train": 90,
+      "val": 15,
+      "test": 45
+     }
+    },
+    "realigned_conservative": {
+     "purge_rows": 30,
+     "label_shift_rows": 2,
+     "n_windows": {
+      "train": 213534,
+      "val": 36701,
+      "test": 137652
+     },
+     "removed_vs_unpurged": {
+      "train": 900,
+      "val": 150,
+      "test": 450
+     }
+    }
+   },
+   "50": {
+    "shipped_none": {
+     "purge_rows": 0,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214434,
+      "val": 36851,
+      "test": 138102
+     },
+     "removed_vs_unpurged": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+     }
+    },
+    "shipped_conservative": {
+     "purge_rows": 50,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 212934,
+      "val": 36601,
+      "test": 137352
+     },
+     "removed_vs_unpurged": {
+      "train": 1500,
+      "val": 250,
+      "test": 750
+     }
+    },
+    "realigned_nominal": {
+     "purge_rows": 5,
+     "label_shift_rows": 4,
+     "n_windows": {
+      "train": 214284,
+      "val": 36826,
+      "test": 138027
+     },
+     "removed_vs_unpurged": {
+      "train": 150,
+      "val": 25,
+      "test": 75
+     }
+    },
+    "realigned_conservative": {
+     "purge_rows": 50,
+     "label_shift_rows": 4,
+     "n_windows": {
+      "train": 212934,
+      "val": 36601,
+      "test": 137352
+     },
+     "removed_vs_unpurged": {
+      "train": 1500,
+      "val": 250,
+      "test": 750
+     }
+    }
+   },
+   "100": {
+    "shipped_none": {
+     "purge_rows": 0,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 214434,
+      "val": 36851,
+      "test": 138102
+     },
+     "removed_vs_unpurged": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+     }
+    },
+    "shipped_conservative": {
+     "purge_rows": 100,
+     "label_shift_rows": 0,
+     "n_windows": {
+      "train": 211434,
+      "val": 36351,
+      "test": 136602
+     },
+     "removed_vs_unpurged": {
+      "train": 3000,
+      "val": 500,
+      "test": 1500
+     }
+    },
+    "realigned_nominal": {
+     "purge_rows": 10,
+     "label_shift_rows": 9,
+     "n_windows": {
+      "train": 214134,
+      "val": 36801,
+      "test": 137952
+     },
+     "removed_vs_unpurged": {
+      "train": 300,
+      "val": 50,
+      "test": 150
+     }
+    },
+    "realigned_conservative": {
+     "purge_rows": 100,
+     "label_shift_rows": 9,
+     "n_windows": {
+      "train": 211434,
+      "val": 36351,
+      "test": 136602
+     },
+     "removed_vs_unpurged": {
+      "train": 3000,
+      "val": 500,
+      "test": 1500
+     }
+    }
+   }
+  }
+ }
+}

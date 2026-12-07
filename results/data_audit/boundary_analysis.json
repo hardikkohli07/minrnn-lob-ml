@@ -1,0 +1,358 @@
+{
+ "confirmed_boundaries": {
+  "file_boundaries": "Train_CF_7 | Test_CF_7 | Test_CF_8 | Test_CF_9 (days 1-7 | 8 | 9 | 10)",
+  "historical_test_concatenation_boundaries_rows": [
+   55478,
+   107650
+  ]
+ },
+ "heuristic_candidates": {
+  "Train_Dst_NoAuction_DecPre_CF_7": {
+   "candidate_breaks": [
+    23336,
+    61150,
+    68210,
+    106759,
+    161434
+   ],
+   "break_abs_log_jumps": [
+    0.7424087093386234,
+    0.034423321861488,
+    0.3059878685402204,
+    0.3085437075218298,
+    1.0076341688458417
+   ],
+   "largest_non_break_abs_log_jump": 0.029739134052564786,
+   "pieces": [
+    {
+     "start": 0,
+     "end": 23336,
+     "n_rows": 23336,
+     "mid_first": 0.26105,
+     "mid_last": 0.26525,
+     "mid_median": 0.2683,
+     "within_piece_jumps_gt_0.5pct": [
+      8533,
+      15242,
+      20535
+     ]
+    },
+    {
+     "start": 23336,
+     "end": 61150,
+     "n_rows": 37814,
+     "mid_first": 0.12625,
+     "mid_last": 0.12135,
+     "mid_median": 0.12675,
+     "within_piece_jumps_gt_0.5pct": [
+      29654,
+      35776,
+      48179,
+      54907
+     ]
+    },
+    {
+     "start": 61150,
+     "end": 68210,
+     "n_rows": 7060,
+     "mid_first": 0.1256,
+     "mid_last": 0.12585000000000002,
+     "mid_median": 0.12530000000000002,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 68210,
+     "end": 106759,
+     "n_rows": 38549,
+     "mid_first": 0.1709,
+     "mid_last": 0.17195,
+     "mid_median": 0.1728,
+     "within_piece_jumps_gt_0.5pct": [
+      73132,
+      79097,
+      83124,
+      88466,
+      94412,
+      100019
+     ]
+    },
+    {
+     "start": 106759,
+     "end": 161434,
+     "n_rows": 54675,
+     "mid_first": 0.12630000000000002,
+     "mid_last": 0.12514999999999998,
+     "mid_median": 0.12625,
+     "within_piece_jumps_gt_0.5pct": [
+      124190,
+      130963,
+      140195,
+      146573,
+      153580
+     ]
+    },
+    {
+     "start": 161434,
+     "end": 254750,
+     "n_rows": 93316,
+     "mid_first": 0.3428,
+     "mid_last": 0.35295,
+     "mid_median": 0.3473,
+     "within_piece_jumps_gt_0.5pct": [
+      190052,
+      208185,
+      208283,
+      208307,
+      211124,
+      241859
+     ]
+    }
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_7": {
+   "candidate_breaks": [
+    2647,
+    11309,
+    19900,
+    33129
+   ],
+   "break_abs_log_jumps": [
+    0.7706214599056505,
+    0.27986614034882895,
+    0.3464134714384335,
+    1.0098640924558822
+   ],
+   "largest_non_break_abs_log_jump": 0.005018131522846581,
+   "pieces": [
+    {
+     "start": 0,
+     "end": 2647,
+     "n_rows": 2647,
+     "mid_first": 0.266,
+     "mid_last": 0.26895,
+     "mid_median": 0.2687,
+     "within_piece_jumps_gt_0.5pct": [
+      1455
+     ]
+    },
+    {
+     "start": 2647,
+     "end": 11309,
+     "n_rows": 8662,
+     "mid_first": 0.12445,
+     "mid_last": 0.13005,
+     "mid_median": 0.12855,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 11309,
+     "end": 19900,
+     "n_rows": 8591,
+     "mid_first": 0.17204999999999998,
+     "mid_last": 0.1759,
+     "mid_median": 0.175,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 19900,
+     "end": 33129,
+     "n_rows": 13229,
+     "mid_first": 0.1244,
+     "mid_last": 0.12835000000000002,
+     "mid_median": 0.1275,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 33129,
+     "end": 55478,
+     "n_rows": 22349,
+     "mid_first": 0.35235,
+     "mid_last": 0.3658,
+     "mid_median": 0.36185,
+     "within_piece_jumps_gt_0.5pct": []
+    }
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_8": {
+   "candidate_breaks": [
+    1873,
+    11144,
+    21180,
+    34060
+   ],
+   "break_abs_log_jumps": [
+    0.6952458172168665,
+    0.29385815745471144,
+    0.31799323625554154,
+    1.0361667157478345
+   ],
+   "largest_non_break_abs_log_jump": 0.0026917916657112073,
+   "pieces": [
+    {
+     "start": 0,
+     "end": 1873,
+     "n_rows": 1873,
+     "mid_first": 0.26770000000000005,
+     "mid_last": 0.26234999999999997,
+     "mid_median": 0.26480000000000004,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 1873,
+     "end": 11144,
+     "n_rows": 9271,
+     "mid_first": 0.13090000000000002,
+     "mid_last": 0.13115,
+     "mid_median": 0.13140000000000002,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 11144,
+     "end": 21180,
+     "n_rows": 10036,
+     "mid_first": 0.17595,
+     "mid_last": 0.1764,
+     "mid_median": 0.1764,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 21180,
+     "end": 34060,
+     "n_rows": 12880,
+     "mid_first": 0.12835000000000002,
+     "mid_last": 0.12940000000000002,
+     "mid_median": 0.1295,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 34060,
+     "end": 52172,
+     "n_rows": 18112,
+     "mid_first": 0.3647,
+     "mid_last": 0.36434999999999995,
+     "mid_median": 0.36345000000000005,
+     "within_piece_jumps_gt_0.5pct": []
+    }
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_9": {
+   "candidate_breaks": [
+    1888,
+    7016,
+    12738,
+    18559
+   ],
+   "break_abs_log_jumps": [
+    0.6935198282258934,
+    0.28107647556225057,
+    0.3156381497183709,
+    1.0130633726142506
+   ],
+   "largest_non_break_abs_log_jump": 0.0024080774811654493,
+   "pieces": [
+    {
+     "start": 0,
+     "end": 1888,
+     "n_rows": 1888,
+     "mid_first": 0.26770000000000005,
+     "mid_last": 0.26839999999999997,
+     "mid_median": 0.26885,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 1888,
+     "end": 7016,
+     "n_rows": 5128,
+     "mid_first": 0.13415,
+     "mid_last": 0.1348,
+     "mid_median": 0.13505,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 7016,
+     "end": 12738,
+     "n_rows": 5722,
+     "mid_first": 0.17855,
+     "mid_last": 0.17955,
+     "mid_median": 0.1795,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 12738,
+     "end": 18559,
+     "n_rows": 5821,
+     "mid_first": 0.13095,
+     "mid_last": 0.13355,
+     "mid_median": 0.13285000000000002,
+     "within_piece_jumps_gt_0.5pct": []
+    },
+    {
+     "start": 18559,
+     "end": 31937,
+     "n_rows": 13378,
+     "mid_first": 0.3678,
+     "mid_last": 0.37825,
+     "mid_median": 0.37534999999999996,
+     "within_piece_jumps_gt_0.5pct": []
+    }
+   ]
+  }
+ },
+ "heuristic_rule": "|log(mid_t / mid_{t-1})| > 3% between consecutive stored rows (one row = 10 events)",
+ "inferred_structure": {
+  "test_files": "each single-day file shows exactly 4 candidate breaks -> 5 pieces whose price levels repeat in the same order every day (~0.27, ~0.13, ~0.17, ~0.13, ~0.36): consistent with one segment per stock, stocks concatenated in a fixed order",
+  "train_file": "only 5 candidate breaks for 7 days x 5 stocks: consistent with STOCK-MAJOR ordering (all 7 days of stock 1, then stock 2, ...); the 6 pieces match the 5 test price levels with one extra break (row 61150, 3.4% jump between pieces at the same ~0.12-0.13 level), most plausibly an overnight gap inside the second stock. Day boundaries inside each stock cannot be located from these files.",
+  "status": "UNRESOLVED (heuristic, strong): no stock or day identifiers are shipped"
+ },
+ "day_boundary_candidates": {
+  "rule": "within-piece consecutive-row |log mid jump| > 0.5% (largest within-piece jump in the single-day test files is 0.50%)",
+  "train_file_count": 24,
+  "single_day_test_files_count": 1,
+  "expected_if_stock_major": "30 (5 stocks x 6 overnight boundaries), one of which may coincide with the 3.4% break at row 61150",
+  "status": "UNRESOLVED (heuristic candidates only; listed per piece in heuristic_candidates)"
+ },
+ "historical_validation_composition": {
+  "val_mid_range": [
+   0.33875,
+   0.36495
+  ],
+  "train_mid_range": [
+   0.12025,
+   0.36635
+  ],
+  "validation_rows": [
+   203800,
+   254750
+  ],
+  "pieces_overlapping_validation": [
+   {
+    "start": 161434,
+    "end": 254750,
+    "n_rows": 93316,
+    "mid_first": 0.3428,
+    "mid_last": 0.35295,
+    "mid_median": 0.3473,
+    "within_piece_jumps_gt_0.5pct": [
+     190052,
+     208185,
+     208283,
+     208307,
+     211124,
+     241859
+    ],
+    "rows_in_val": 50950
+   }
+  ],
+  "finding": "the last 20% of Train_CF_7 lies entirely inside the last candidate stock piece; under stock-major ordering, validation = the later days of ONE stock, and training contains the other four stocks on the same calendar days"
+ },
+ "historical_crossings": {
+  "train_windows_crossing_candidate_stock_breaks": 495,
+  "val_windows_crossing_candidate_stock_breaks": 0,
+  "test_windows_crossing_day_file_boundaries (confirmed)": 198,
+  "test_windows_crossing_candidate_stock_breaks": 1188,
+  "test_windows_crossing_any": 1386,
+  "train_windows_crossing_train_val_boundary": 0,
+  "val_windows_crossing_into_test": 0,
+  "windows_crossing_unknown_day_boundaries_inside_Train_CF_7": "UNKNOWN (up to 99 per boundary; 30 internal day boundaries expected: 5 stocks x 6)"
+ }
+}

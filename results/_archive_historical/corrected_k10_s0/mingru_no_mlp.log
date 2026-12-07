@@ -1,0 +1,158 @@
+[data] protocol=days6_7_8-10 labels=realigned (shift 1 rows) purge=conservative (10 rows/segment)
+[mingru_no_mlp] device=mps params=53,635 train=214,134 val=36,801 test=137,952
+[mingru_no_mlp] epoch 1/20  batch 84/837 ( 10.0%)  loss 1.0765  lr 5.08e-05  6.9 it/s  ETA  110s
+[mingru_no_mlp] epoch 1/20  batch 168/837 ( 20.1%)  loss 1.0197  lr 1.01e-04  6.0 it/s  ETA  112s
+[mingru_no_mlp] epoch 1/20  batch 252/837 ( 30.1%)  loss 0.9943  lr 1.51e-04  5.2 it/s  ETA  112s
+[mingru_no_mlp] epoch 1/20  batch 335/837 ( 40.0%)  loss 0.9800  lr 2.01e-04  4.9 it/s  ETA  103s
+[mingru_no_mlp] epoch 1/20  batch 419/837 ( 50.1%)  loss 0.9691  lr 2.51e-04  4.6 it/s  ETA   91s
+[mingru_no_mlp] epoch 1/20  batch 503/837 ( 60.1%)  loss 0.9619  lr 3.01e-04  4.5 it/s  ETA   74s
+[mingru_no_mlp] epoch 1/20  batch 586/837 ( 70.0%)  loss 0.9565  lr 3.51e-04  4.3 it/s  ETA   58s
+[mingru_no_mlp] epoch 1/20  batch 670/837 ( 80.0%)  loss 0.9527  lr 4.01e-04  4.2 it/s  ETA   39s
+[mingru_no_mlp] epoch 1/20  batch 754/837 ( 90.1%)  loss 0.9500  lr 4.51e-04  4.1 it/s  ETA   20s
+[mingru_no_mlp] epoch 1/20  batch 837/837 (100.0%)  loss 0.9467  lr 5.01e-04  4.0 it/s  ETA    0s
+[mingru_no_mlp] ep 01/20 train_loss 0.9467 val_loss 0.9526 val_acc 0.5839 val_f1 0.2481 (222s)
+[mingru_no_mlp] epoch 2/20  batch 84/837 ( 10.0%)  loss 0.9273  lr 5.51e-04  3.4 it/s  ETA  222s
+[mingru_no_mlp] epoch 2/20  batch 168/837 ( 20.1%)  loss 0.9235  lr 6.01e-04  3.6 it/s  ETA  184s
+[mingru_no_mlp] epoch 2/20  batch 252/837 ( 30.1%)  loss 0.9185  lr 6.51e-04  3.8 it/s  ETA  155s
+[mingru_no_mlp] epoch 2/20  batch 335/837 ( 40.0%)  loss 0.9205  lr 7.01e-04  3.8 it/s  ETA  131s
+[mingru_no_mlp] epoch 2/20  batch 419/837 ( 50.1%)  loss 0.9204  lr 7.51e-04  3.9 it/s  ETA  108s
+[mingru_no_mlp] epoch 2/20  batch 503/837 ( 60.1%)  loss 0.9194  lr 8.01e-04  3.9 it/s  ETA   86s
+[mingru_no_mlp] epoch 2/20  batch 586/837 ( 70.0%)  loss 0.9192  lr 8.51e-04  3.9 it/s  ETA   64s
+[mingru_no_mlp] epoch 2/20  batch 670/837 ( 80.0%)  loss 0.9176  lr 9.01e-04  3.9 it/s  ETA   43s
+[mingru_no_mlp] epoch 2/20  batch 754/837 ( 90.1%)  loss 0.9158  lr 9.51e-04  3.9 it/s  ETA   21s
+[mingru_no_mlp] epoch 2/20  batch 837/837 (100.0%)  loss 0.9134  lr 1.00e-03  3.9 it/s  ETA    0s
+[mingru_no_mlp] ep 02/20 train_loss 0.9134 val_loss 0.9269 val_acc 0.5870 val_f1 0.2982 (224s)
+[mingru_no_mlp] epoch 3/20  batch 84/837 ( 10.0%)  loss 0.8913  lr 1.00e-03  3.9 it/s  ETA  195s
+[mingru_no_mlp] epoch 3/20  batch 168/837 ( 20.1%)  loss 0.8839  lr 1.00e-03  4.0 it/s  ETA  169s
+[mingru_no_mlp] epoch 3/20  batch 252/837 ( 30.1%)  loss 0.8811  lr 9.99e-04  4.0 it/s  ETA  148s
+[mingru_no_mlp] epoch 3/20  batch 335/837 ( 40.0%)  loss 0.8785  lr 9.99e-04  4.0 it/s  ETA  126s
+[mingru_no_mlp] epoch 3/20  batch 419/837 ( 50.1%)  loss 0.8769  lr 9.98e-04  4.0 it/s  ETA  105s
+[mingru_no_mlp] epoch 3/20  batch 503/837 ( 60.1%)  loss 0.8767  lr 9.97e-04  4.0 it/s  ETA   84s
+[mingru_no_mlp] epoch 3/20  batch 586/837 ( 70.0%)  loss 0.8773  lr 9.96e-04  3.9 it/s  ETA   64s
+[mingru_no_mlp] epoch 3/20  batch 670/837 ( 80.0%)  loss 0.8758  lr 9.95e-04  3.9 it/s  ETA   43s
+[mingru_no_mlp] epoch 3/20  batch 754/837 ( 90.1%)  loss 0.8740  lr 9.94e-04  3.9 it/s  ETA   21s
+[mingru_no_mlp] epoch 3/20  batch 837/837 (100.0%)  loss 0.8742  lr 9.92e-04  3.8 it/s  ETA    0s
+[mingru_no_mlp] ep 03/20 train_loss 0.8742 val_loss 0.9077 val_acc 0.5916 val_f1 0.3586 (230s)
+[mingru_no_mlp] epoch 4/20  batch 84/837 ( 10.0%)  loss 0.8595  lr 9.91e-04  4.1 it/s  ETA  182s
+[mingru_no_mlp] epoch 4/20  batch 168/837 ( 20.1%)  loss 0.8621  lr 9.89e-04  3.9 it/s  ETA  173s
+[mingru_no_mlp] epoch 4/20  batch 252/837 ( 30.1%)  loss 0.8629  lr 9.87e-04  3.7 it/s  ETA  157s
+[mingru_no_mlp] epoch 4/20  batch 335/837 ( 40.0%)  loss 0.8618  lr 9.85e-04  3.7 it/s  ETA  137s
+[mingru_no_mlp] epoch 4/20  batch 419/837 ( 50.1%)  loss 0.8610  lr 9.83e-04  3.6 it/s  ETA  115s
+[mingru_no_mlp] epoch 4/20  batch 503/837 ( 60.1%)  loss 0.8624  lr 9.81e-04  3.6 it/s  ETA   93s
+[mingru_no_mlp] epoch 4/20  batch 586/837 ( 70.0%)  loss 0.8614  lr 9.78e-04  3.6 it/s  ETA   71s
+[mingru_no_mlp] epoch 4/20  batch 670/837 ( 80.0%)  loss 0.8609  lr 9.76e-04  3.6 it/s  ETA   47s
+[mingru_no_mlp] epoch 4/20  batch 754/837 ( 90.1%)  loss 0.8613  lr 9.73e-04  3.6 it/s  ETA   23s
+[mingru_no_mlp] epoch 4/20  batch 837/837 (100.0%)  loss 0.8612  lr 9.70e-04  3.6 it/s  ETA    0s
+[mingru_no_mlp] ep 04/20 train_loss 0.8612 val_loss 0.8982 val_acc 0.5940 val_f1 0.3503 (243s)
+[mingru_no_mlp] epoch 5/20  batch 84/837 ( 10.0%)  loss 0.8553  lr 9.67e-04  3.8 it/s  ETA  197s
+[mingru_no_mlp] epoch 5/20  batch 168/837 ( 20.1%)  loss 0.8533  lr 9.64e-04  3.9 it/s  ETA  172s
+[mingru_no_mlp] epoch 5/20  batch 252/837 ( 30.1%)  loss 0.8556  lr 9.60e-04  3.9 it/s  ETA  150s
+[mingru_no_mlp] epoch 5/20  batch 335/837 ( 40.0%)  loss 0.8571  lr 9.57e-04  3.9 it/s  ETA  129s
+[mingru_no_mlp] epoch 5/20  batch 419/837 ( 50.1%)  loss 0.8559  lr 9.53e-04  3.9 it/s  ETA  107s
+[mingru_no_mlp] epoch 5/20  batch 503/837 ( 60.1%)  loss 0.8554  lr 9.49e-04  3.9 it/s  ETA   86s
+[mingru_no_mlp] epoch 5/20  batch 586/837 ( 70.0%)  loss 0.8546  lr 9.45e-04  3.9 it/s  ETA   65s
+[mingru_no_mlp] epoch 5/20  batch 670/837 ( 80.0%)  loss 0.8546  lr 9.41e-04  3.9 it/s  ETA   43s
+[mingru_no_mlp] epoch 5/20  batch 754/837 ( 90.1%)  loss 0.8538  lr 9.37e-04  3.8 it/s  ETA   22s
+[mingru_no_mlp] epoch 5/20  batch 837/837 (100.0%)  loss 0.8543  lr 9.33e-04  3.7 it/s  ETA    0s
+[mingru_no_mlp] ep 05/20 train_loss 0.8543 val_loss 0.8960 val_acc 0.5925 val_f1 0.3648 (239s)
+[mingru_no_mlp] epoch 6/20  batch 84/837 ( 10.0%)  loss 0.8515  lr 9.29e-04  3.3 it/s  ETA  231s
+[mingru_no_mlp] epoch 6/20  batch 168/837 ( 20.1%)  loss 0.8521  lr 9.24e-04  3.3 it/s  ETA  203s
+[mingru_no_mlp] epoch 6/20  batch 252/837 ( 30.1%)  loss 0.8529  lr 9.19e-04  3.4 it/s  ETA  171s
+[mingru_no_mlp] epoch 6/20  batch 335/837 ( 40.0%)  loss 0.8517  lr 9.15e-04  3.5 it/s  ETA  142s
+[mingru_no_mlp] epoch 6/20  batch 419/837 ( 50.1%)  loss 0.8516  lr 9.10e-04  3.6 it/s  ETA  115s
+[mingru_no_mlp] epoch 6/20  batch 503/837 ( 60.1%)  loss 0.8516  lr 9.04e-04  3.7 it/s  ETA   91s
+[mingru_no_mlp] epoch 6/20  batch 586/837 ( 70.0%)  loss 0.8500  lr 8.99e-04  3.7 it/s  ETA   67s
+[mingru_no_mlp] epoch 6/20  batch 670/837 ( 80.0%)  loss 0.8495  lr 8.94e-04  3.8 it/s  ETA   45s
+[mingru_no_mlp] epoch 6/20  batch 754/837 ( 90.1%)  loss 0.8489  lr 8.89e-04  3.8 it/s  ETA   22s
+[mingru_no_mlp] epoch 6/20  batch 837/837 (100.0%)  loss 0.8492  lr 8.83e-04  3.8 it/s  ETA    0s
+[mingru_no_mlp] ep 06/20 train_loss 0.8492 val_loss 0.8969 val_acc 0.5910 val_f1 0.3807 (234s)
+[mingru_no_mlp] epoch 7/20  batch 84/837 ( 10.0%)  loss 0.8451  lr 8.77e-04  3.9 it/s  ETA  192s
+[mingru_no_mlp] epoch 7/20  batch 168/837 ( 20.1%)  loss 0.8451  lr 8.72e-04  3.9 it/s  ETA  172s
+[mingru_no_mlp] epoch 7/20  batch 252/837 ( 30.1%)  loss 0.8442  lr 8.66e-04  4.0 it/s  ETA  148s
+[mingru_no_mlp] epoch 7/20  batch 335/837 ( 40.0%)  loss 0.8451  lr 8.60e-04  3.9 it/s  ETA  127s
+[mingru_no_mlp] epoch 7/20  batch 419/837 ( 50.1%)  loss 0.8443  lr 8.54e-04  3.9 it/s  ETA  107s
+[mingru_no_mlp] epoch 7/20  batch 503/837 ( 60.1%)  loss 0.8444  lr 8.47e-04  3.9 it/s  ETA   86s
+[mingru_no_mlp] epoch 7/20  batch 586/837 ( 70.0%)  loss 0.8443  lr 8.41e-04  3.9 it/s  ETA   64s
+[mingru_no_mlp] epoch 7/20  batch 670/837 ( 80.0%)  loss 0.8440  lr 8.35e-04  3.8 it/s  ETA   44s
+[mingru_no_mlp] epoch 7/20  batch 754/837 ( 90.1%)  loss 0.8440  lr 8.28e-04  3.8 it/s  ETA   22s
+[mingru_no_mlp] epoch 7/20  batch 837/837 (100.0%)  loss 0.8446  lr 8.21e-04  3.7 it/s  ETA    0s
+[mingru_no_mlp] ep 07/20 train_loss 0.8446 val_loss 0.8999 val_acc 0.5914 val_f1 0.3784 (239s)
+[mingru_no_mlp] epoch 8/20  batch 84/837 ( 10.0%)  loss 0.8408  lr 8.15e-04  3.4 it/s  ETA  222s
+[mingru_no_mlp] epoch 8/20  batch 168/837 ( 20.1%)  loss 0.8419  lr 8.08e-04  3.4 it/s  ETA  198s
+[mingru_no_mlp] epoch 8/20  batch 252/837 ( 30.1%)  loss 0.8422  lr 8.01e-04  3.4 it/s  ETA  173s
+[mingru_no_mlp] epoch 8/20  batch 335/837 ( 40.0%)  loss 0.8417  lr 7.94e-04  3.4 it/s  ETA  147s
+[mingru_no_mlp] epoch 8/20  batch 419/837 ( 50.1%)  loss 0.8422  lr 7.87e-04  3.5 it/s  ETA  118s
+[mingru_no_mlp] epoch 8/20  batch 503/837 ( 60.1%)  loss 0.8419  lr 7.80e-04  3.6 it/s  ETA   92s
+[mingru_no_mlp] epoch 8/20  batch 586/837 ( 70.0%)  loss 0.8411  lr 7.72e-04  3.7 it/s  ETA   68s
+[mingru_no_mlp] epoch 8/20  batch 670/837 ( 80.0%)  loss 0.8407  lr 7.65e-04  3.7 it/s  ETA   45s
+[mingru_no_mlp] epoch 8/20  batch 754/837 ( 90.1%)  loss 0.8404  lr 7.57e-04  3.7 it/s  ETA   22s
+[mingru_no_mlp] epoch 8/20  batch 837/837 (100.0%)  loss 0.8399  lr 7.50e-04  3.8 it/s  ETA    0s
+[mingru_no_mlp] ep 08/20 train_loss 0.8399 val_loss 0.9013 val_acc 0.5931 val_f1 0.3701 (233s)
+[mingru_no_mlp] epoch 9/20  batch 84/837 ( 10.0%)  loss 0.8302  lr 7.42e-04  4.2 it/s  ETA  180s
+[mingru_no_mlp] epoch 9/20  batch 168/837 ( 20.1%)  loss 0.8326  lr 7.35e-04  4.1 it/s  ETA  162s
+[mingru_no_mlp] epoch 9/20  batch 252/837 ( 30.1%)  loss 0.8329  lr 7.27e-04  4.1 it/s  ETA  142s
+[mingru_no_mlp] epoch 9/20  batch 335/837 ( 40.0%)  loss 0.8348  lr 7.19e-04  4.1 it/s  ETA  122s
+[mingru_no_mlp] epoch 9/20  batch 419/837 ( 50.1%)  loss 0.8358  lr 7.11e-04  4.1 it/s  ETA  101s
+[mingru_no_mlp] epoch 9/20  batch 503/837 ( 60.1%)  loss 0.8357  lr 7.03e-04  4.1 it/s  ETA   81s
+[mingru_no_mlp] epoch 9/20  batch 586/837 ( 70.0%)  loss 0.8352  lr 6.95e-04  4.1 it/s  ETA   61s
+[mingru_no_mlp] epoch 9/20  batch 670/837 ( 80.0%)  loss 0.8354  lr 6.87e-04  4.1 it/s  ETA   41s
+[mingru_no_mlp] epoch 9/20  batch 754/837 ( 90.1%)  loss 0.8355  lr 6.79e-04  4.1 it/s  ETA   20s
+[mingru_no_mlp] epoch 9/20  batch 837/837 (100.0%)  loss 0.8352  lr 6.71e-04  4.1 it/s  ETA    0s
+[mingru_no_mlp] ep 09/20 train_loss 0.8352 val_loss 0.9082 val_acc 0.5899 val_f1 0.3970 (218s)
+[mingru_no_mlp] epoch 10/20  batch 84/837 ( 10.0%)  loss 0.8340  lr 6.63e-04  4.1 it/s  ETA  183s
+[mingru_no_mlp] epoch 10/20  batch 168/837 ( 20.1%)  loss 0.8300  lr 6.54e-04  4.1 it/s  ETA  161s
+[mingru_no_mlp] epoch 10/20  batch 252/837 ( 30.1%)  loss 0.8306  lr 6.46e-04  4.1 it/s  ETA  142s
+[mingru_no_mlp] epoch 10/20  batch 335/837 ( 40.0%)  loss 0.8305  lr 6.38e-04  4.1 it/s  ETA  122s
+[mingru_no_mlp] epoch 10/20  batch 419/837 ( 50.1%)  loss 0.8306  lr 6.29e-04  4.1 it/s  ETA  102s
+[mingru_no_mlp] epoch 10/20  batch 503/837 ( 60.1%)  loss 0.8309  lr 6.21e-04  4.1 it/s  ETA   81s
+[mingru_no_mlp] epoch 10/20  batch 586/837 ( 70.0%)  loss 0.8309  lr 6.12e-04  4.1 it/s  ETA   61s
+[mingru_no_mlp] epoch 10/20  batch 670/837 ( 80.0%)  loss 0.8313  lr 6.04e-04  4.1 it/s  ETA   41s
+[mingru_no_mlp] epoch 10/20  batch 754/837 ( 90.1%)  loss 0.8301  lr 5.95e-04  4.1 it/s  ETA   20s
+[mingru_no_mlp] epoch 10/20  batch 837/837 (100.0%)  loss 0.8304  lr 5.87e-04  4.1 it/s  ETA    0s
+[mingru_no_mlp] ep 10/20 train_loss 0.8304 val_loss 0.9070 val_acc 0.5952 val_f1 0.3616 (215s)
+[mingru_no_mlp] epoch 11/20  batch 84/837 ( 10.0%)  loss 0.8247  lr 5.78e-04  3.6 it/s  ETA  207s
+[mingru_no_mlp] epoch 11/20  batch 168/837 ( 20.1%)  loss 0.8219  lr 5.70e-04  3.7 it/s  ETA  182s
+[mingru_no_mlp] epoch 11/20  batch 252/837 ( 30.1%)  loss 0.8227  lr 5.61e-04  3.7 it/s  ETA  156s
+[mingru_no_mlp] epoch 11/20  batch 335/837 ( 40.0%)  loss 0.8244  lr 5.52e-04  3.8 it/s  ETA  132s
+[mingru_no_mlp] epoch 11/20  batch 419/837 ( 50.1%)  loss 0.8255  lr 5.44e-04  3.9 it/s  ETA  109s
+[mingru_no_mlp] epoch 11/20  batch 503/837 ( 60.1%)  loss 0.8247  lr 5.35e-04  3.9 it/s  ETA   86s
+[mingru_no_mlp] epoch 11/20  batch 586/837 ( 70.0%)  loss 0.8252  lr 5.26e-04  3.8 it/s  ETA   66s
+[mingru_no_mlp] epoch 11/20  batch 670/837 ( 80.0%)  loss 0.8255  lr 5.17e-04  3.7 it/s  ETA   45s
+[mingru_no_mlp] epoch 11/20  batch 754/837 ( 90.1%)  loss 0.8252  lr 5.09e-04  3.7 it/s  ETA   23s
+[mingru_no_mlp] epoch 11/20  batch 837/837 (100.0%)  loss 0.8255  lr 5.00e-04  3.7 it/s  ETA    0s
+[mingru_no_mlp] ep 11/20 train_loss 0.8255 val_loss 0.9015 val_acc 0.5947 val_f1 0.3817 (241s)
+[mingru_no_mlp] epoch 12/20  batch 84/837 ( 10.0%)  loss 0.8200  lr 4.91e-04  3.2 it/s  ETA  235s
+[mingru_no_mlp] epoch 12/20  batch 168/837 ( 20.1%)  loss 0.8196  lr 4.82e-04  3.4 it/s  ETA  195s
+[mingru_no_mlp] epoch 12/20  batch 252/837 ( 30.1%)  loss 0.8207  lr 4.74e-04  3.5 it/s  ETA  167s
+[mingru_no_mlp] epoch 12/20  batch 335/837 ( 40.0%)  loss 0.8213  lr 4.65e-04  3.5 it/s  ETA  143s
+[mingru_no_mlp] epoch 12/20  batch 419/837 ( 50.1%)  loss 0.8220  lr 4.56e-04  3.5 it/s  ETA  118s
+[mingru_no_mlp] epoch 12/20  batch 503/837 ( 60.1%)  loss 0.8209  lr 4.48e-04  3.5 it/s  ETA   94s
+[mingru_no_mlp] epoch 12/20  batch 586/837 ( 70.0%)  loss 0.8213  lr 4.39e-04  3.5 it/s  ETA   71s
+[mingru_no_mlp] epoch 12/20  batch 670/837 ( 80.0%)  loss 0.8203  lr 4.30e-04  3.4 it/s  ETA   49s
+[mingru_no_mlp] epoch 12/20  batch 754/837 ( 90.1%)  loss 0.8204  lr 4.22e-04  3.4 it/s  ETA   24s
+[mingru_no_mlp] epoch 12/20  batch 837/837 (100.0%)  loss 0.8205  lr 4.13e-04  3.4 it/s  ETA    0s
+[mingru_no_mlp] ep 12/20 train_loss 0.8205 val_loss 0.9087 val_acc 0.5941 val_f1 0.3802 (260s)
+[mingru_no_mlp] epoch 13/20  batch 84/837 ( 10.0%)  loss 0.8111  lr 4.05e-04  3.6 it/s  ETA  207s
+[mingru_no_mlp] epoch 13/20  batch 168/837 ( 20.1%)  loss 0.8171  lr 3.96e-04  3.7 it/s  ETA  183s
+[mingru_no_mlp] epoch 13/20  batch 252/837 ( 30.1%)  loss 0.8152  lr 3.87e-04  3.7 it/s  ETA  158s
+[mingru_no_mlp] epoch 13/20  batch 335/837 ( 40.0%)  loss 0.8144  lr 3.79e-04  3.7 it/s  ETA  136s
+[mingru_no_mlp] epoch 13/20  batch 419/837 ( 50.1%)  loss 0.8152  lr 3.71e-04  3.7 it/s  ETA  114s
+[mingru_no_mlp] epoch 13/20  batch 503/837 ( 60.1%)  loss 0.8143  lr 3.62e-04  3.7 it/s  ETA   91s
+[mingru_no_mlp] epoch 13/20  batch 586/837 ( 70.0%)  loss 0.8146  lr 3.54e-04  3.6 it/s  ETA   69s
+[mingru_no_mlp] epoch 13/20  batch 670/837 ( 80.0%)  loss 0.8146  lr 3.45e-04  3.6 it/s  ETA   46s
+[mingru_no_mlp] epoch 13/20  batch 754/837 ( 90.1%)  loss 0.8152  lr 3.37e-04  3.6 it/s  ETA   23s
+[mingru_no_mlp] epoch 13/20  batch 837/837 (100.0%)  loss 0.8157  lr 3.29e-04  3.5 it/s  ETA    0s
+[mingru_no_mlp] ep 13/20 train_loss 0.8157 val_loss 0.9080 val_acc 0.5921 val_f1 0.3923 (250s)
+[mingru_no_mlp] epoch 14/20  batch 84/837 ( 10.0%)  loss 0.8039  lr 3.21e-04  3.2 it/s  ETA  232s
+[mingru_no_mlp] epoch 14/20  batch 168/837 ( 20.1%)  loss 0.8047  lr 3.13e-04  3.2 it/s  ETA  208s
+[mingru_no_mlp] epoch 14/20  batch 252/837 ( 30.1%)  loss 0.8066  lr 3.05e-04  3.3 it/s  ETA  178s
+[mingru_no_mlp] epoch 14/20  batch 335/837 ( 40.0%)  loss 0.8084  lr 2.97e-04  3.3 it/s  ETA  151s
+[mingru_no_mlp] epoch 14/20  batch 419/837 ( 50.1%)  loss 0.8078  lr 2.89e-04  3.3 it/s  ETA  128s
+[mingru_no_mlp] epoch 14/20  batch 503/837 ( 60.1%)  loss 0.8089  lr 2.81e-04  3.3 it/s  ETA  100s
+[mingru_no_mlp] epoch 14/20  batch 586/837 ( 70.0%)  loss 0.8097  lr 2.73e-04  3.4 it/s  ETA   73s
+[mingru_no_mlp] epoch 14/20  batch 670/837 ( 80.0%)  loss 0.8110  lr 2.65e-04  3.5 it/s  ETA   48s
+[mingru_no_mlp] epoch 14/20  batch 754/837 ( 90.1%)  loss 0.8103  lr 2.58e-04  3.5 it/s  ETA   24s
+[mingru_no_mlp] epoch 14/20  batch 837/837 (100.0%)  loss 0.8107  lr 2.50e-04  3.6 it/s  ETA    0s
+[mingru_no_mlp] ep 14/20 train_loss 0.8107 val_loss 0.9112 val_acc 0.5916 val_f1 0.3828 (250s)
+[mingru_no_mlp] early stop at epoch 14
+[mingru_no_mlp] TEST acc 0.7103 prec 0.5092 rec 0.4058 f1 0.4094 mcc 0.2032

@@ -1,0 +1,182 @@
+{
+ "deeplob_F0": {
+  "model": "deeplob",
+  "features": "raw",
+  "rows_seen": 100,
+  "params": 143907,
+  "window_macs": 39040192,
+  "streaming_macs_per_row": 39040192,
+  "mac_breakdown": {
+   "linear_conv": 32486400,
+   "rnn": 6553600,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 3.1537500326521695,
+  "cpu1_latency_ms_p90": 3.2260670093819495
+ },
+ "gru_F0_T100": {
+  "model": "gru",
+  "features": "raw",
+  "rows_seen": 100,
+  "params": 169347,
+  "window_macs": 16691392,
+  "streaming_macs_per_row": 167104,
+  "mac_breakdown": {
+   "linear_conv": 1945600,
+   "rnn": 14745600,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.9046880081295967,
+  "cpu1_latency_ms_p90": 2.9556461260654032
+ },
+ "gru_F3_T100": {
+  "model": "gru",
+  "features": "f3",
+  "rows_seen": 100,
+  "params": 170243,
+  "window_macs": 16780992,
+  "streaming_macs_per_row": 168000,
+  "mac_breakdown": {
+   "linear_conv": 2035200,
+   "rnn": 14745600,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.8987289988435805,
+  "cpu1_latency_ms_p90": 2.9618040076456964
+ },
+ "mingru_F0_T100": {
+  "model": "mingru",
+  "features": "raw",
+  "rows_seen": 100,
+  "params": 53635,
+  "window_macs": 5222592,
+  "streaming_macs_per_row": 52416,
+  "mac_breakdown": {
+   "linear_conv": 5222400,
+   "rnn": 0,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.4443335132673383,
+  "cpu1_latency_ms_p90": 2.453908324241638
+ },
+ "mingru_F1_T100": {
+  "model": "mingru",
+  "features": "f1",
+  "rows_seen": 100,
+  "params": 53635,
+  "window_macs": 5222592,
+  "streaming_macs_per_row": 52416,
+  "mac_breakdown": {
+   "linear_conv": 5222400,
+   "rnn": 0,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.4497914710082114,
+  "cpu1_latency_ms_p90": 2.5508996564894915
+ },
+ "mingru_F2_T100": {
+  "model": "mingru",
+  "features": "f2",
+  "rows_seen": 100,
+  "params": 51459,
+  "window_macs": 5004992,
+  "streaming_macs_per_row": 50240,
+  "mac_breakdown": {
+   "linear_conv": 5004800,
+   "rnn": 0,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.500354021321982,
+  "cpu1_latency_ms_p90": 2.6807412854395807
+ },
+ "mingru_F2_T20": {
+  "model": "mingru",
+  "features": "f2",
+  "rows_seen": 20,
+  "params": 51459,
+  "window_macs": 1001152,
+  "streaming_macs_per_row": 50240,
+  "mac_breakdown": {
+   "linear_conv": 1000960,
+   "rnn": 0,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 0.876687525305897,
+  "cpu1_latency_ms_p90": 0.9394545224495232
+ },
+ "mingru_F3_T100": {
+  "model": "mingru",
+  "features": "f3",
+  "rows_seen": 100,
+  "params": 54531,
+  "window_macs": 5312192,
+  "streaming_macs_per_row": 53312,
+  "mac_breakdown": {
+   "linear_conv": 5312000,
+   "rnn": 0,
+   "head": 192
+  },
+  "cpu1_latency_ms_median": 2.4634579895064235,
+  "cpu1_latency_ms_p90": 2.490558649878949
+ },
+ "mlp_F2_R1": {
+  "model": "mlp",
+  "features": "f2",
+  "rows_seen": 1,
+  "params": 17795,
+  "window_macs": 17536,
+  "streaming_macs_per_row": 17536,
+  "mac_breakdown": {
+   "linear_conv": 17536,
+   "rnn": 0,
+   "head": 0
+  },
+  "cpu1_latency_ms_median": 0.032125040888786316,
+  "cpu1_latency_ms_p90": 0.032708048820495605
+ },
+ "mlp_F2_R100": {
+  "model": "mlp",
+  "features": "f2",
+  "rows_seen": 100,
+  "params": 93827,
+  "window_macs": 93568,
+  "streaming_macs_per_row": 93568,
+  "mac_breakdown": {
+   "linear_conv": 93568,
+   "rnn": 0,
+   "head": 0
+  },
+  "cpu1_latency_ms_median": 0.033207936212420464,
+  "cpu1_latency_ms_p90": 0.0336711760610342
+ },
+ "mlp_F2_R20": {
+  "model": "mlp",
+  "features": "f2",
+  "rows_seen": 20,
+  "params": 32387,
+  "window_macs": 32128,
+  "streaming_macs_per_row": 32128,
+  "mac_breakdown": {
+   "linear_conv": 32128,
+   "rnn": 0,
+   "head": 0
+  },
+  "cpu1_latency_ms_median": 0.030207913368940353,
+  "cpu1_latency_ms_p90": 0.032487185671925545
+ },
+ "mlp_F3_R20": {
+  "model": "mlp",
+  "features": "f3",
+  "rows_seen": 20,
+  "params": 155267,
+  "window_macs": 155008,
+  "streaming_macs_per_row": 155008,
+  "mac_breakdown": {
+   "linear_conv": 155008,
+   "rnn": 0,
+   "head": 0
+  },
+  "cpu1_latency_ms_median": 0.03366649616509676,
+  "cpu1_latency_ms_p90": 0.03421310102567077
+ }
+}

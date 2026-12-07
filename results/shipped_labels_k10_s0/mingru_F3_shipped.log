@@ -1,0 +1,25 @@
+[data] protocol=days6_7_8-10 labels=shipped (shift 0 rows) purge=conservative (10 rows/segment)
+[mingru_F3_shipped] device=mps params=54,531 train=214,134 val=36,801 test=137,952
+[mingru_F3_shipped] loss=ce train prior=[0.1949, 0.6097, 0.1954] class_w=None la_offset=None
+──────────────────────────────────────────────────────────────────────────────
+ mingru_F3_shipped   model=mingru features=f3 params=54,531
+ optimizer=adamw_cosine lr=0.001 eps=1e-08 batch=256 clip=1 epochs≤20 patience=5 select=val_nll
+ windows train=214,134 val=36,801   gates: none
+──────────────────────────────────────────────────────────────────────────────
+   epoch │ train loss │  val NLL │ val acc │ val F1 │  best NLL (ep) │  time
+──────────────────────────────────────────────────────────────────────────────
+   1/20  │     0.6100 │   0.4738 │  0.8283 │ 0.7937 │   0.4738 (  1) │  270s  ◆
+   2/20  │     0.4382 │   0.4671 │  0.8256 │ 0.7961 │   0.4671 (  2) │  270s  ◆
+   3/20  │     0.4294 │   0.4567 │  0.8305 │ 0.7909 │   0.4567 (  3) │  262s  ◆
+   4/20  │     0.4249 │   0.4561 │  0.8270 │ 0.7950 │   0.4561 (  4) │  274s  ◆
+   5/20  │     0.4221 │   0.4525 │  0.8293 │ 0.7945 │   0.4525 (  5) │  310s  ◆
+   6/20  │     0.4200 │   0.4540 │  0.8301 │ 0.7890 │   0.4525 (  5) │  269s
+   7/20  │     0.4175 │   0.4489 │  0.8307 │ 0.7929 │   0.4489 (  7) │  251s  ◆
+   8/20  │     0.4157 │   0.4519 │  0.8317 │ 0.7953 │   0.4489 (  7) │  237s
+   9/20  │     0.4138 │   0.4529 │  0.8302 │ 0.7885 │   0.4489 (  7) │  272s
+  10/20  │     0.4107 │   0.4534 │  0.8303 │ 0.7953 │   0.4489 (  7) │  263s
+  11/20  │     0.4079 │   0.4505 │  0.8288 │ 0.7964 │   0.4489 (  7) │  262s
+  12/20  │     0.4052 │   0.4511 │  0.8302 │ 0.7924 │   0.4489 (  7) │  253s
+[mingru_F3_shipped] early stop at epoch 12 (no val_nll improvement for 5 epochs)
+[mingru_F3_shipped] best VAL acc 0.8307 f1 0.7929 mcc 0.6969
+[mingru_F3_shipped] test not evaluated (--no-test)

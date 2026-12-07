@@ -1,0 +1,5 @@
+id,architecture,conv4,mlp,params,param_reduction_pct,macs_per_window,mac_reduction_pct,macs_streaming_per_event,val_f1_best,delta_val_f1_pp,test_f1,delta_test_f1_pp,test_acc,test_precision,test_recall,mcc,f1_up,f1_stationary,f1_down,best_epoch,epochs_completed,train_sec,device,fp32_bytes,int16_bytes,int8_bytes
+A0_baseline,A0 Full minLSTM,True,True,136707,0.0,13414592,0.0,134336,61.79,0.0,69.59,0.0,81.22,74.23,66.44,0.5598,59.54,88.64,60.59,11,16,2243,mps,546828,273414,136707
+A1_no_mlp,A1 No MLP,True,False,70275,48.59,6860992,48.85,68800,61.73,-0.06,69.52,-0.07,81.07,73.95,66.47,0.5573,60.32,88.51,59.73,15,20,2428,mps,281100,140550,70275
+A2_no_conv,A2 No Conv4,False,True,136067,0.47,13363392,0.38,133824,61.56,-0.22,69.29,-0.3,81.12,74.64,65.84,0.555,59.55,88.5,59.83,17,20,2998,mps,544268,272134,136067
+A3_no_mlp_no_conv,"A3 No MLP, no Conv4",False,False,69635,49.06,6809792,49.24,68288,55.01,-6.77,64.9,-4.69,78.53,69.98,61.74,0.4901,54.35,86.94,53.4,4,9,1137,mps,278540,139270,69635

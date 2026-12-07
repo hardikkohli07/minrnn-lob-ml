@@ -1,0 +1,16 @@
+A0_baseline        cpu  parallel   median    4.947 ms  p95    6.138 ms
+A0_baseline        cpu  sequential median    9.056 ms  p95   10.427 ms
+A0_baseline        mps  parallel   median    2.190 ms  p95    2.370 ms
+A0_baseline        mps  sequential median   29.990 ms  p95   33.959 ms
+A1_no_mlp          cpu  parallel   median    4.707 ms  p95    6.350 ms
+A1_no_mlp          cpu  sequential median    9.149 ms  p95   13.784 ms
+A1_no_mlp          mps  parallel   median    1.488 ms  p95    1.913 ms
+A1_no_mlp          mps  sequential median   29.277 ms  p95   33.569 ms
+A2_no_conv         cpu  parallel   median    2.651 ms  p95    2.872 ms
+A2_no_conv         cpu  sequential median    6.445 ms  p95    6.698 ms
+A2_no_conv         mps  parallel   median    1.615 ms  p95    1.813 ms
+A2_no_conv         mps  sequential median   30.668 ms  p95   35.879 ms
+A3_no_mlp_no_conv  cpu  parallel   median    2.450 ms  p95    2.524 ms
+A3_no_mlp_no_conv  cpu  sequential median    6.235 ms  p95    6.468 ms
+A3_no_mlp_no_conv  mps  parallel   median    1.325 ms  p95    1.392 ms
+A3_no_mlp_no_conv  mps  sequential median   30.341 ms  p95   34.595 ms

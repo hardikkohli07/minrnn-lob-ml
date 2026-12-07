@@ -1,0 +1,183 @@
+{
+ "tag": "minlstm_k100_s0",
+ "model": "minlstm",
+ "horizon": 100,
+ "seed": 0,
+ "params": 136707,
+ "best_val_f1": 0.6664881765680811,
+ "train_sec": 1712.8322880268097,
+ "test": {
+  "loss": 0.7221296010254774,
+  "accuracy": 0.7049208534067447,
+  "precision": 0.7137078433327746,
+  "recall": 0.7048936021915176,
+  "f1": 0.7050904502569358,
+  "confusion": [
+   [
+    36416,
+    3587,
+    7912
+   ],
+   [
+    9847,
+    31341,
+    6862
+   ],
+   [
+    9210,
+    3742,
+    30571
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 796,
+   "train_loss": 0.9770597746156617,
+   "val_loss": 1.146341668368816,
+   "val_acc": 0.37375862814890565,
+   "val_f1": 0.18668528650941907,
+   "epoch_sec": 133.63328003883362
+  },
+  {
+   "epoch": 2,
+   "step": 1592,
+   "train_loss": 0.7440895134501762,
+   "val_loss": 0.851986252094815,
+   "val_acc": 0.6148354997935144,
+   "val_f1": 0.6165401614169448,
+   "epoch_sec": 133.38481998443604
+  },
+  {
+   "epoch": 3,
+   "step": 2388,
+   "train_loss": 0.6543596312879534,
+   "val_loss": 0.8032137526141018,
+   "val_acc": 0.6426815598513304,
+   "val_f1": 0.6420047477956795,
+   "epoch_sec": 135.89981508255005
+  },
+  {
+   "epoch": 4,
+   "step": 3184,
+   "train_loss": 0.5984193889471653,
+   "val_loss": 0.8560749522137132,
+   "val_acc": 0.6301547658846434,
+   "val_f1": 0.6309514781152133,
+   "epoch_sec": 135.4330370426178
+  },
+  {
+   "epoch": 5,
+   "step": 3980,
+   "train_loss": 0.5611912974728064,
+   "val_loss": 0.8416852374730524,
+   "val_acc": 0.6643330514640813,
+   "val_f1": 0.6641953266284178,
+   "epoch_sec": 135.8880922794342
+  },
+  {
+   "epoch": 6,
+   "step": 4776,
+   "train_loss": 0.5294163857204933,
+   "val_loss": 0.8107722049237601,
+   "val_acc": 0.6619142199760083,
+   "val_f1": 0.6614629227270749,
+   "epoch_sec": 136.27224278450012
+  },
+  {
+   "epoch": 7,
+   "step": 5572,
+   "train_loss": 0.5005438273978603,
+   "val_loss": 0.7847921515455387,
+   "val_acc": 0.6668305441387583,
+   "val_f1": 0.6664881765680811,
+   "epoch_sec": 146.3636531829834
+  },
+  {
+   "epoch": 8,
+   "step": 6368,
+   "train_loss": 0.47612726365491526,
+   "val_loss": 0.8265086384040505,
+   "val_acc": 0.6576075200094393,
+   "val_f1": 0.6580679799691246,
+   "epoch_sec": 145.11458706855774
+  },
+  {
+   "epoch": 9,
+   "step": 7164,
+   "train_loss": 0.453526986934615,
+   "val_loss": 0.9021303772103486,
+   "val_acc": 0.6536547953825883,
+   "val_f1": 0.6530201351664845,
+   "epoch_sec": 147.235417842865
+  },
+  {
+   "epoch": 10,
+   "step": 7960,
+   "train_loss": 0.432438936884592,
+   "val_loss": 0.8727546105710495,
+   "val_acc": 0.6571552181864664,
+   "val_f1": 0.6567902092381773,
+   "epoch_sec": 143.32756209373474
+  },
+  {
+   "epoch": 11,
+   "step": 8756,
+   "train_loss": 0.4128490238373022,
+   "val_loss": 0.863451905621978,
+   "val_acc": 0.6609899510334113,
+   "val_f1": 0.6609771226133944,
+   "epoch_sec": 143.35476183891296
+  },
+  {
+   "epoch": 12,
+   "step": 9552,
+   "train_loss": 0.39576429031749544,
+   "val_loss": 0.8724365432420285,
+   "val_acc": 0.6554050067845274,
+   "val_f1": 0.6554908270373684,
+   "epoch_sec": 145.69423484802246
+  }
+ ],
+ "args": {
+  "model": "minlstm",
+  "horizon": 100,
+  "data": "fi2010",
+  "levels": null,
+  "features": null,
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "out_dir": "results/main",
+  "tag": "minlstm_k100_s0",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": false,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "raw",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "checkpoint": "results/main/minlstm_k100_s0.pt"
+}

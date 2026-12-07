@@ -1,0 +1,5 @@
+>> 2026-12-05 22:22:28 .venv/bin/python scripts/ablation/train_diag.py --model minlstm --horizon 10 --seed 0 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0_diag --no-mlp --no-conv --tag D1_A3_e20_nostop --epochs 20 --patience 5 --min-epochs 20
+<< 2026-12-05 23:03:20 D1_A3_e20_nostop exit=0
+>> 2026-12-05 23:03:20 .venv/bin/python scripts/ablation/train_diag.py --model minlstm --horizon 10 --seed 0 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0_diag --no-mlp --no-conv --tag D2_A3_e40_p12_min20 --epochs 40 --patience 12 --min-epochs 20
+<< 2026-12-06 00:21:20 D2_A3_e40_p12_min20 exit=0
+ALL DONE 2026-12-06 00:21:20

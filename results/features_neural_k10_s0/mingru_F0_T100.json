@@ -1,0 +1,277 @@
+{
+ "tag": "mingru_F0_T100",
+ "model": "mingru",
+ "horizon": 10,
+ "seed": 0,
+ "params": 53635,
+ "best_val_f1": -0.7008471651824382,
+ "select_by": "val_nll",
+ "train_sec": 3197.3887207508087,
+ "test": null,
+ "best_val": {
+  "loss": 0.7008471651824382,
+  "accuracy": 0.7432950191570882,
+  "precision": 0.4083498692237701,
+  "recall": 0.3340588232872348,
+  "f1": 0.2860487891329306,
+  "mcc": 0.01752391414246134,
+  "per_class": {
+   "labels": [
+    "up",
+    "stationary",
+    "down"
+   ],
+   "precision": [
+    0.48148148148148145,
+    0.7435681261898287,
+    0.0
+   ],
+   "recall": [
+    0.0027247956403269754,
+    0.9994516742213774,
+    0.0
+   ],
+   "f1": [
+    0.005418924551896623,
+    0.8527274428468952,
+    0.0
+   ],
+   "support": [
+    4771,
+    27356,
+    4674
+   ]
+  },
+  "confusion": [
+   [
+    13,
+    4758,
+    0
+   ],
+   [
+    11,
+    27341,
+    4
+   ],
+   [
+    3,
+    4671,
+    0
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 837,
+   "train_loss": 0.7449942248313638,
+   "val_loss": 0.732805619799946,
+   "val_acc": 0.7433493655063721,
+   "val_f1": 0.28426100555408346,
+   "epoch_sec": 206.26981401443481
+  },
+  {
+   "epoch": 2,
+   "step": 1674,
+   "train_loss": 0.7013070212556264,
+   "val_loss": 0.7168478628483899,
+   "val_acc": 0.7431863264585201,
+   "val_f1": 0.2856389767976125,
+   "epoch_sec": 213.80955123901367
+  },
+  {
+   "epoch": 3,
+   "step": 2511,
+   "train_loss": 0.6864639363598897,
+   "val_loss": 0.7076860216758079,
+   "val_acc": 0.7433493655063721,
+   "val_f1": 0.28440647864017043,
+   "epoch_sec": 209.04324507713318
+  },
+  {
+   "epoch": 4,
+   "step": 3348,
+   "train_loss": 0.6793345524807641,
+   "val_loss": 0.7053225699632292,
+   "val_acc": 0.743376538681014,
+   "val_f1": 0.2844080388278171,
+   "epoch_sec": 195.00731301307678
+  },
+  {
+   "epoch": 5,
+   "step": 4185,
+   "train_loss": 0.6759916571111033,
+   "val_loss": 0.7068445223258412,
+   "val_acc": 0.7433493655063721,
+   "val_f1": 0.28426986724859066,
+   "epoch_sec": 194.19061994552612
+  },
+  {
+   "epoch": 6,
+   "step": 5022,
+   "train_loss": 0.6734642333928126,
+   "val_loss": 0.7043196900843706,
+   "val_acc": 0.7432134996331622,
+   "val_f1": 0.28983539657354285,
+   "epoch_sec": 194.95521187782288
+  },
+  {
+   "epoch": 7,
+   "step": 5859,
+   "train_loss": 0.6709402294753585,
+   "val_loss": 0.7082287056647365,
+   "val_acc": 0.7429689410613842,
+   "val_f1": 0.28960923102229413,
+   "epoch_sec": 186.47082376480103
+  },
+  {
+   "epoch": 8,
+   "step": 6696,
+   "train_loss": 0.6693481827591229,
+   "val_loss": 0.7050580718472537,
+   "val_acc": 0.7434308850302981,
+   "val_f1": 0.28497655951137385,
+   "epoch_sec": 134.89107990264893
+  },
+  {
+   "epoch": 9,
+   "step": 7533,
+   "train_loss": 0.66716279068477,
+   "val_loss": 0.7026545403654856,
+   "val_acc": 0.7432406728078041,
+   "val_f1": 0.2845294262878982,
+   "epoch_sec": 138.20962810516357
+  },
+  {
+   "epoch": 10,
+   "step": 8370,
+   "train_loss": 0.6649718659508219,
+   "val_loss": 0.7054671538413528,
+   "val_acc": 0.743376538681014,
+   "val_f1": 0.28454325575786943,
+   "epoch_sec": 144.73879289627075
+  },
+  {
+   "epoch": 11,
+   "step": 9207,
+   "train_loss": 0.6629286259544983,
+   "val_loss": 0.7008471651824382,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.2860487891329306,
+   "epoch_sec": 148.1637990474701
+  },
+  {
+   "epoch": 12,
+   "step": 10044,
+   "train_loss": 0.6603198339413433,
+   "val_loss": 0.7091242246357521,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.28452537282104734,
+   "epoch_sec": 261.76057291030884
+  },
+  {
+   "epoch": 13,
+   "step": 10881,
+   "train_loss": 0.658367616729319,
+   "val_loss": 0.7035082447564796,
+   "val_acc": 0.7434037118556561,
+   "val_f1": 0.2885722337332556,
+   "epoch_sec": 260.3172199726105
+  },
+  {
+   "epoch": 14,
+   "step": 11718,
+   "train_loss": 0.6559549789107738,
+   "val_loss": 0.7041270597412328,
+   "val_acc": 0.7432406728078041,
+   "val_f1": 0.28692922301382706,
+   "epoch_sec": 251.84829592704773
+  },
+  {
+   "epoch": 15,
+   "step": 12555,
+   "train_loss": 0.6542109939147656,
+   "val_loss": 0.7077568810691179,
+   "val_acc": 0.7432134996331622,
+   "val_f1": 0.2865112732371991,
+   "epoch_sec": 218.01035380363464
+  },
+  {
+   "epoch": 16,
+   "step": 13392,
+   "train_loss": 0.6524173293734145,
+   "val_loss": 0.7078136530023811,
+   "val_acc": 0.7431048069345941,
+   "val_f1": 0.2922908968619809,
+   "epoch_sec": 227.46382212638855
+  }
+ ],
+ "loss": "ce",
+ "class_weights": null,
+ "logit_adjust_offset": null,
+ "train_prior": [
+  0.12140528827743376,
+  0.7562133990865533,
+  0.12238131263601297
+ ],
+ "args": {
+  "model": "mingru",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": "raw",
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "protocol": "days6_7_8-10",
+  "label_alignment": "forward",
+  "loss": "ce",
+  "la_tau": 1.0,
+  "select_by": "val_nll",
+  "use_last_rows": null,
+  "mlp_rows": 1,
+  "mlp_hidden": 128,
+  "no_test": true,
+  "purge": "conservative",
+  "day_segments": "data_official/day_segments.json",
+  "no_progress": false,
+  "out_dir": "results/features_neural_k10_s0",
+  "tag": "mingru_F0_T100",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": true,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "raw",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "protocol": "days6_7_8-10",
+ "label_alignment": "forward",
+ "purge_rows": 10,
+ "n_windows": {
+  "train": 214134,
+  "val": 36801,
+  "test": 137952
+ },
+ "checkpoint": "results/features_neural_k10_s0/mingru_F0_T100.pt"
+}

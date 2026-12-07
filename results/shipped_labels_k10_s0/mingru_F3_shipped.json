@@ -1,0 +1,249 @@
+{
+ "tag": "mingru_F3_shipped",
+ "model": "mingru",
+ "horizon": 10,
+ "seed": 0,
+ "params": 54531,
+ "best_val_f1": -0.4488763180780902,
+ "select_by": "val_nll",
+ "train_sec": 3205.362565279007,
+ "test": null,
+ "best_val": {
+  "loss": 0.4488763180780902,
+  "accuracy": 0.830738295155023,
+  "precision": 0.8641011754623799,
+  "recall": 0.7526040216570324,
+  "f1": 0.7929308218897088,
+  "mcc": 0.6969048945137091,
+  "per_class": {
+   "labels": [
+    "up",
+    "stationary",
+    "down"
+   ],
+   "precision": [
+    0.8900124179528118,
+    0.8031683014167834,
+    0.8991228070175439
+   ],
+   "recall": [
+    0.6501231048334846,
+    0.9606610800744879,
+    0.6470278800631246
+   ],
+   "f1": [
+    0.7513853527033099,
+    0.874883405409989,
+    0.7525237075558274
+   ],
+   "support": [
+    7717,
+    21480,
+    7604
+   ]
+  },
+  "confusion": [
+   [
+    5017,
+    2525,
+    175
+   ],
+   [
+    468,
+    20635,
+    377
+   ],
+   [
+    152,
+    2532,
+    4920
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 837,
+   "train_loss": 0.6100181411538671,
+   "val_loss": 0.47384426952111314,
+   "val_acc": 0.8283470557865276,
+   "val_f1": 0.7937051341716552,
+   "epoch_sec": 269.66200828552246
+  },
+  {
+   "epoch": 2,
+   "step": 1674,
+   "train_loss": 0.43815195201102786,
+   "val_loss": 0.467071241303788,
+   "val_acc": 0.8256297383223282,
+   "val_f1": 0.7960561940073262,
+   "epoch_sec": 270.06333112716675
+  },
+  {
+   "epoch": 3,
+   "step": 2511,
+   "train_loss": 0.42935615596400295,
+   "val_loss": 0.4567166032462284,
+   "val_acc": 0.830466563408603,
+   "val_f1": 0.7908803274233591,
+   "epoch_sec": 261.6259150505066
+  },
+  {
+   "epoch": 4,
+   "step": 3348,
+   "train_loss": 0.42491420019908493,
+   "val_loss": 0.4560745648497366,
+   "val_acc": 0.8270155702290699,
+   "val_f1": 0.7950032614457249,
+   "epoch_sec": 273.74504709243774
+  },
+  {
+   "epoch": 5,
+   "step": 4185,
+   "train_loss": 0.42213954365503853,
+   "val_loss": 0.4525011820928036,
+   "val_acc": 0.8293252900736393,
+   "val_f1": 0.7944504175906193,
+   "epoch_sec": 309.934202671051
+  },
+  {
+   "epoch": 6,
+   "step": 5022,
+   "train_loss": 0.4200400043221627,
+   "val_loss": 0.45399887281080803,
+   "val_acc": 0.8300589657889731,
+   "val_f1": 0.7890104540350539,
+   "epoch_sec": 269.1311020851135
+  },
+  {
+   "epoch": 7,
+   "step": 5859,
+   "train_loss": 0.41747527424142145,
+   "val_loss": 0.4488763180780902,
+   "val_acc": 0.830738295155023,
+   "val_f1": 0.7929308218897088,
+   "epoch_sec": 250.62592315673828
+  },
+  {
+   "epoch": 8,
+   "step": 6696,
+   "train_loss": 0.41573491115908856,
+   "val_loss": 0.4518513005601495,
+   "val_acc": 0.8316893562674927,
+   "val_f1": 0.7952863385655577,
+   "epoch_sec": 237.05545902252197
+  },
+  {
+   "epoch": 9,
+   "step": 7533,
+   "train_loss": 0.4137540963739629,
+   "val_loss": 0.452856032175427,
+   "val_acc": 0.830249178011467,
+   "val_f1": 0.7884922870182344,
+   "epoch_sec": 272.4003818035126
+  },
+  {
+   "epoch": 10,
+   "step": 8370,
+   "train_loss": 0.410739976289263,
+   "val_loss": 0.4533855400604773,
+   "val_acc": 0.8302763511861091,
+   "val_f1": 0.7952609214613076,
+   "epoch_sec": 263.4484951496124
+  },
+  {
+   "epoch": 11,
+   "step": 9207,
+   "train_loss": 0.40790685007799465,
+   "val_loss": 0.4504516565075083,
+   "val_acc": 0.8287546534061574,
+   "val_f1": 0.7964120810675529,
+   "epoch_sec": 262.32207894325256
+  },
+  {
+   "epoch": 12,
+   "step": 10044,
+   "train_loss": 0.4051740959379799,
+   "val_loss": 0.4510502383902081,
+   "val_acc": 0.8302220048368251,
+   "val_f1": 0.7924253016865738,
+   "epoch_sec": 252.50709986686707
+  }
+ ],
+ "loss": "ce",
+ "best_val_nll": 0.4488763180780902,
+ "best_val_nll_epoch": 7,
+ "checkpoint_best_nll": "results/shipped_labels_k10_s0/mingru_F3_shipped.pt",
+ "class_weights": null,
+ "logit_adjust_offset": null,
+ "train_prior": [
+  0.19490132347035033,
+  0.6097023359204984,
+  0.1953963406091513
+ ],
+ "args": {
+  "model": "mingru",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": "f3",
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "protocol": "days6_7_8-10",
+  "label_alignment": "shipped",
+  "loss": "ce",
+  "la_tau": 1.0,
+  "optimizer": "adamw_cosine",
+  "adam_eps": 1e-08,
+  "gate": [],
+  "gate_action": "warn",
+  "clean": true,
+  "select_by": "val_nll",
+  "use_last_rows": null,
+  "mlp_rows": 1,
+  "mlp_hidden": 128,
+  "no_test": true,
+  "purge": "conservative",
+  "day_segments": "data_official/day_segments.json",
+  "no_progress": false,
+  "out_dir": "results/shipped_labels_k10_s0",
+  "tag": "mingru_F3_shipped",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": true,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "f3",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "protocol": "days6_7_8-10",
+ "label_alignment": "shipped",
+ "purge_rows": 10,
+ "n_windows": {
+  "train": 214134,
+  "val": 36801,
+  "test": 137952
+ },
+ "checkpoint": "results/shipped_labels_k10_s0/mingru_F3_shipped.pt"
+}

@@ -1,0 +1,17 @@
+[data] protocol=days6_7_8-10 labels=forward (shift 0 rows) purge=conservative (10 rows/segment)
+[mingru_no_mlp_ce] device=mps params=53,635 train=214,134 val=36,801 test=137,952
+[mingru_no_mlp_ce] loss=ce train prior=[0.1214, 0.7562, 0.1224] class_w=None la_offset=None
+[mingru_no_mlp_ce] ep 01/20 train_loss 0.7450 val_loss 0.7328 val_acc 0.7433 val_f1 0.2843 (207s)
+[mingru_no_mlp_ce] ep 02/20 train_loss 0.7013 val_loss 0.7168 val_acc 0.7432 val_f1 0.2856 (211s)
+[mingru_no_mlp_ce] ep 03/20 train_loss 0.6865 val_loss 0.7077 val_acc 0.7433 val_f1 0.2844 (236s)
+[mingru_no_mlp_ce] ep 04/20 train_loss 0.6793 val_loss 0.7053 val_acc 0.7434 val_f1 0.2844 (222s)
+[mingru_no_mlp_ce] ep 05/20 train_loss 0.6760 val_loss 0.7068 val_acc 0.7433 val_f1 0.2843 (236s)
+[mingru_no_mlp_ce] ep 06/20 train_loss 0.6735 val_loss 0.7043 val_acc 0.7432 val_f1 0.2898 (243s)
+[mingru_no_mlp_ce] ep 07/20 train_loss 0.6709 val_loss 0.7082 val_acc 0.7430 val_f1 0.2896 (243s)
+[mingru_no_mlp_ce] ep 08/20 train_loss 0.6693 val_loss 0.7051 val_acc 0.7434 val_f1 0.2850 (230s)
+[mingru_no_mlp_ce] ep 09/20 train_loss 0.6672 val_loss 0.7027 val_acc 0.7432 val_f1 0.2845 (213s)
+[mingru_no_mlp_ce] ep 10/20 train_loss 0.6650 val_loss 0.7055 val_acc 0.7434 val_f1 0.2845 (214s)
+[mingru_no_mlp_ce] ep 11/20 train_loss 0.6629 val_loss 0.7008 val_acc 0.7433 val_f1 0.2860 (247s)
+[mingru_no_mlp_ce] early stop at epoch 11
+[mingru_no_mlp_ce] best VAL acc 0.7432 f1 0.2898 mcc 0.0328
+[mingru_no_mlp_ce] test not evaluated (--no-test)

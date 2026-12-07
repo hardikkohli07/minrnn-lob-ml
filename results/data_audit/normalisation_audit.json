@@ -1,0 +1,285 @@
+{
+ "stage1_decimal_precision": {
+  "observed": "all prices lie on a 1e-4 grid and all volumes on a 1e-5 grid in every file, i.e. consistent with constant divisors (prices / 100, volumes / 100,000) shared by all four files",
+  "future_dependence": "the divisor 10^k is chosen from the magnitude of the data; if chosen over all 10 days it uses future information, but only to pick a power of ten that is identical across files. The downstream z-score (x - mu)/sd is invariant to a constant positive rescaling, so this cannot change model inputs beyond float rounding",
+  "per_chunk_check_2000_rows": {
+   "n_chunks": 199,
+   "volume_chunks_with_values_off_1e-4_grid": 199,
+   "price_max": 0.3799000084400177,
+   "price_min": 0.1193000003695488
+  },
+  "per_chunk_interpretation": "every 2000-row chunk of every file has volumes off the 1e-4 grid, so no chunk used a 10x larger volume divisor; all prices lie in [0.12, 0.38] (EUR / 100), so no chunk used a different price divisor",
+  "status": "PASS (immaterial); exact procedure for choosing k UNRESOLVED (paper does not say)"
+ },
+ "stage2_zscore": {
+  "code": "minrnn/data.py: mu, sd = fit_norm(Xa) with Xa = Train_CF_7[:80%]; applied to Xa, Xv, Xte",
+  "recomputed_train80_mu_first4": [
+   0.1984575241804123,
+   0.012706409208476543,
+   0.19812771677970886,
+   0.013920927420258522
+  ],
+  "loader_info_equals_recomputed": true,
+  "differs_from_full_train_file_stats_by": 0.029903337359428406,
+  "checkpoints": [
+   {
+    "checkpoint": "results/ablation_k10_s0/A1_no_mlp.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0/A2_no_conv.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0/A3_no_mlp_no_conv.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0/failed_attempts/A2_no_conv.attempt1_partial_ep9.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0/failed_attempts/A3_no_mlp_no_conv.attempt1_partial_ep5.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0_diag/D1_A3_e20_nostop.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/ablation_k10_s0_diag/D2_A3_e40_p12_min20.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/deeplob_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/deeplob_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/deeplob_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/deeplob_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/gru_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/gru_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/gru_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/gru_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/lstm_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/lstm_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/lstm_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/lstm_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/mingru_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/mingru_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/mingru_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/mingru_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/minlstm_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/minlstm_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/minlstm_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/minlstm_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/transformer_k100_s0.pt",
+    "horizon": 100,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/transformer_k10_s0.pt",
+    "horizon": 10,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/transformer_k20_s0.pt",
+    "horizon": 20,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   },
+   {
+    "checkpoint": "results/main/transformer_k50_s0.pt",
+    "horizon": 50,
+    "max_abs_diff_mu_vs_train80": 0.0,
+    "max_abs_diff_sd_vs_train80": 0.0,
+    "max_abs_diff_mu_vs_full_train_file": 0.029903337359428406,
+    "matches_train_only_stats": true
+   }
+  ],
+  "n_checkpoints_matching_train_only_stats": 31,
+  "n_checkpoints_with_stats": 31,
+  "synthetic_test": "tests/test_data_audit.py::SyntheticNormalisation (validation/test values changed by x50/x1000; training mu/sd unchanged)"
+ },
+ "other_transforms": {
+  "clipping": "only gradient-norm clipping (train.py, clip=1.0); no feature clipping for raw",
+  "imputation": "none for feature_set='raw' (sanitize() is used only by 'rel')",
+  "class_weights": "none: F.cross_entropy without weights in train.py (historical brief asked for class weighting; not implemented)",
+  "label_threshold": "fixed shipped labels; info['label_thr']=0.002 is nominal metadata only",
+  "status": "PASS"
+ }
+}

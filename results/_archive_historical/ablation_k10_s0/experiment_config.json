@@ -1,0 +1,99 @@
+{
+ "purpose": "minLSTM Conv4/MLP architecture ablation, preliminary (single seed)",
+ "dataset": {
+  "name": "FI-2010",
+  "variant": "NoAuction / DecPre (decimal-precision normalised files as shipped), then z-scored per feature on the train split by minrnn.features.fit_norm",
+  "train_file": "data/fi2010/Train_Dst_NoAuction_DecPre_CF_7.npy (first 80% train, last 20% val, chronological)",
+  "test_files": [
+   "data/fi2010/Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "..._CF_8.npy",
+   "..._CF_9.npy"
+  ],
+  "horizon_k": 10,
+  "label_row": 40,
+  "label_threshold": 0.002,
+  "window": 100,
+  "features": 40,
+  "file_sha256": {
+   "data/fi2010/Test_Dst_NoAuction_DecPre_CF_7.npy": "10e026fc8e726663cfd9b545733d7f69c5a2c3a971bacb44ceae49676fcf423f",
+   "data/fi2010/Test_Dst_NoAuction_DecPre_CF_8.npy": "ceca4ea44c5fa9c4513f36d7b2b0f8557d842723fcf27f3fcf4585a5890c5963",
+   "data/fi2010/Test_Dst_NoAuction_DecPre_CF_9.npy": "e6026bee2002070362370d003bb06c03ddfb88408d8b8c1d25c69c482c176819",
+   "data/fi2010/Train_Dst_NoAuction_DecPre_CF_7.npy": "22ad3b3c1ef8bc29cca74a216991691234f200642de6f4c10a0bd116281dda53"
+  }
+ },
+ "hyperparameters": {
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "seed": 0,
+  "eval_mode": "parallel"
+ },
+ "fixed_by_code": {
+  "mlp_hidden": 256,
+  "conv_kernel": 4,
+  "recurrent_hidden": 128,
+  "optimizer": "AdamW",
+  "schedule": "linear warm-up 10% of total steps, then cosine to 0 over epochs*steps",
+  "loss": "unweighted cross-entropy (no class weighting in this codebase)",
+  "selection": "checkpoint with best validation macro-F1; early stop after 5 epochs w/o improvement"
+ },
+ "variants": {
+  "A0_baseline": {
+   "use_conv": true,
+   "use_mlp": true,
+   "flags": ""
+  },
+  "A1_no_mlp": {
+   "use_conv": true,
+   "use_mlp": false,
+   "flags": "--no-mlp"
+  },
+  "A2_no_conv": {
+   "use_conv": false,
+   "use_mlp": true,
+   "flags": "--no-conv"
+  },
+  "A3_no_mlp_no_conv": {
+   "use_conv": false,
+   "use_mlp": false,
+   "flags": "--no-conv --no-mlp"
+  }
+ },
+ "software": {
+  "python": "3.14.5",
+  "torch": "2.14.1",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "mps_available": true
+ },
+ "source_sha256": {
+  "bench_runtime.py": "7e48df28b81685aebb48fe1538f62a0807e140acc6f971ef89999c8161b849cf",
+  "make_figures.py": "d3d7824f48daf5cbf095d6e67eec35701e4ec5bc201954db32c2f443dac72ca2",
+  "make_tables.py": "2733dc185f3b2b9e8227b82c1c04db9e133c2b92158ba0a5e8d7233c877b5527",
+  "minrnn/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "minrnn/cells.py": "92f6ec813f81db038e33cf078fbc7dc734e94824be68912b0264c634b9a25ea3",
+  "minrnn/data.py": "b84ca70788f850b97ace9e9e820cdfc89368a118694b5ab8ea59e2ec0321aa73",
+  "minrnn/features.py": "e05a66255b495082d65d68457eab4c6fd07a8251e4981ac0bdd0bd5985a94baf",
+  "minrnn/labels.py": "1c5926442beafab0a8439f846faf3b082f5a866c5d737b5ab93475488c9cec53",
+  "minrnn/models.py": "081c1e499a1a92594e0914a8e2dcf13f99fdb8a3641b77ec6a477f445f9adb4e",
+  "run_all.py": "fb5ebc853ee416dbf338bbcceb6a163259a3882c13f4da03c9d8685ba7392368",
+  "scripts/ablation/analyze.py": "8ae423e0796af76503ef53fb07cc44f6e1c64fc86cd688d5396fd9bfbc49aae1",
+  "scripts/ablation/bench_latency.py": "08de80334ee57d52c3773a220203a73db89d68365888803335ee9537a0f756c9",
+  "scripts/ablation/macs.py": "e04063392f22d200712d8fcd3906f737af5856183b242214c23019085646f694",
+  "scripts/ablation/run_ablation.sh": "9ccf0ea6dcc54b52ceeeae1ec0666ed3844849f0f969ff9c9cb97271416eca29",
+  "scripts/ablation/verify.py": "40c7c3d8d0203e0ebe0b81657d7e7d2fb3a1ce4ca6fa9330c612114f5c7c29a7",
+  "train.py": "6e3ec7e94975849a777c0b68cca11fbe7a5e68bc18cb62f0343798e670455d2f"
+ },
+ "source_modifications": "None to existing files. Added scripts/ablation/{verify.py,macs.py,run_ablation.sh,bench_latency.py,analyze.py}. analyze.py adds an 'ablation_extra' key to the A1-A3 JSONs written by train.py.",
+ "a0_note": "A0 not retrained: historical results/main/minlstm_k10_s0.* (historical run, same code and hyperparameters); its checkpoint was re-evaluated and reproduces the stored metrics exactly."
+}

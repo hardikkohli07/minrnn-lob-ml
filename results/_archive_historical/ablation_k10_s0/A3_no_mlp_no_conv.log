@@ -1,0 +1,12 @@
+[A3_no_mlp_no_conv] device=mps params=69,635 train=203,701 val=50,851 test=139,488
+[A3_no_mlp_no_conv] ep 01 train_loss 0.9346 val_loss 0.9001 val_acc 0.6338 val_f1 0.2588 (128s)
+[A3_no_mlp_no_conv] ep 02 train_loss 0.7633 val_loss 0.8706 val_acc 0.6499 val_f1 0.3322 (116s)
+[A3_no_mlp_no_conv] ep 03 train_loss 0.7066 val_loss 0.7722 val_acc 0.6861 val_f1 0.4889 (128s)
+[A3_no_mlp_no_conv] ep 04 train_loss 0.6785 val_loss 0.7716 val_acc 0.6869 val_f1 0.5501 (110s)
+[A3_no_mlp_no_conv] ep 05 train_loss 0.6603 val_loss 0.7635 val_acc 0.6896 val_f1 0.5214 (110s)
+[A3_no_mlp_no_conv] ep 06 train_loss 0.6463 val_loss 0.7432 val_acc 0.6982 val_f1 0.5496 (115s)
+[A3_no_mlp_no_conv] ep 07 train_loss 0.6358 val_loss 0.7384 val_acc 0.7035 val_f1 0.5448 (134s)
+[A3_no_mlp_no_conv] ep 08 train_loss 0.6255 val_loss 0.7354 val_acc 0.7019 val_f1 0.5284 (138s)
+[A3_no_mlp_no_conv] ep 09 train_loss 0.6167 val_loss 0.7325 val_acc 0.7052 val_f1 0.5323 (128s)
+[A3_no_mlp_no_conv] early stop at epoch 9
+[A3_no_mlp_no_conv] TEST acc 0.7853 prec 0.6998 rec 0.6174 f1 0.6490

@@ -1,0 +1,23 @@
+[D1_A3_e20_nostop] device=mps params=69,635 train=203,701 val=50,851 test=139,488
+[D1_A3_e20_nostop] ep 01 train_loss 0.9346 val_loss 0.9001 val_acc 0.6338 val_f1 0.2588 (124s)
+[D1_A3_e20_nostop] ep 02 train_loss 0.7633 val_loss 0.8706 val_acc 0.6499 val_f1 0.3322 (109s)
+[D1_A3_e20_nostop] ep 03 train_loss 0.7066 val_loss 0.7722 val_acc 0.6861 val_f1 0.4889 (110s)
+[D1_A3_e20_nostop] ep 04 train_loss 0.6785 val_loss 0.7716 val_acc 0.6869 val_f1 0.5501 (114s)
+[D1_A3_e20_nostop] ep 05 train_loss 0.6603 val_loss 0.7635 val_acc 0.6896 val_f1 0.5214 (114s)
+[D1_A3_e20_nostop] ep 06 train_loss 0.6463 val_loss 0.7432 val_acc 0.6982 val_f1 0.5496 (114s)
+[D1_A3_e20_nostop] ep 07 train_loss 0.6358 val_loss 0.7384 val_acc 0.7035 val_f1 0.5448 (120s)
+[D1_A3_e20_nostop] ep 08 train_loss 0.6255 val_loss 0.7354 val_acc 0.7019 val_f1 0.5284 (118s)
+[D1_A3_e20_nostop] ep 09 train_loss 0.6167 val_loss 0.7325 val_acc 0.7052 val_f1 0.5323 (119s)
+[D1_A3_e20_nostop] ep 10 train_loss 0.6083 val_loss 0.7191 val_acc 0.7111 val_f1 0.5764 (128s)
+[D1_A3_e20_nostop] ep 11 train_loss 0.6004 val_loss 0.7228 val_acc 0.7130 val_f1 0.5797 (142s)
+[D1_A3_e20_nostop] ep 12 train_loss 0.5925 val_loss 0.7083 val_acc 0.7139 val_f1 0.5885 (140s)
+[D1_A3_e20_nostop] ep 13 train_loss 0.5845 val_loss 0.7086 val_acc 0.7151 val_f1 0.5802 (139s)
+[D1_A3_e20_nostop] ep 14 train_loss 0.5785 val_loss 0.7093 val_acc 0.7169 val_f1 0.5898 (135s)
+[D1_A3_e20_nostop] ep 15 train_loss 0.5723 val_loss 0.7010 val_acc 0.7189 val_f1 0.5994 (111s)
+[D1_A3_e20_nostop] ep 16 train_loss 0.5672 val_loss 0.7182 val_acc 0.7176 val_f1 0.5799 (120s)
+[D1_A3_e20_nostop] ep 17 train_loss 0.5620 val_loss 0.7017 val_acc 0.7196 val_f1 0.5989 (117s)
+[D1_A3_e20_nostop] ep 18 train_loss 0.5589 val_loss 0.7001 val_acc 0.7193 val_f1 0.5951 (125s)
+[D1_A3_e20_nostop] ep 19 train_loss 0.5572 val_loss 0.7001 val_acc 0.7195 val_f1 0.5967 (116s)
+[D1_A3_e20_nostop] ep 20 train_loss 0.5557 val_loss 0.7005 val_acc 0.7201 val_f1 0.5981 (108s)
+[D1_A3_e20_nostop] early stop at epoch 20
+[D1_A3_e20_nostop] TEST acc 0.8053 prec 0.7352 rec 0.6506 f1 0.6840

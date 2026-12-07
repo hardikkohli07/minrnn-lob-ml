@@ -1,0 +1,214 @@
+{
+ "tag": "mlp_F2_R1",
+ "model": "mlp",
+ "horizon": 10,
+ "seed": 0,
+ "params": 17795,
+ "best_val_f1": -0.7181253229799823,
+ "select_by": "val_nll",
+ "train_sec": 124.67271709442139,
+ "test": null,
+ "best_val": {
+  "loss": 0.7181253229799823,
+  "accuracy": 0.7432950191570882,
+  "precision": 0.38113409253571784,
+  "recall": 0.33342722626939986,
+  "f1": 0.28453984693479495,
+  "mcc": 0.005916853020044681,
+  "per_class": {
+   "labels": [
+    "up",
+    "stationary",
+    "down"
+   ],
+   "precision": [
+    0.0,
+    0.7434022776071535,
+    0.4
+   ],
+   "recall": [
+    0.0,
+    0.9998537797923673,
+    0.0004278990158322636
+   ],
+   "f1": [
+    0.0,
+    0.8527646572822647,
+    0.0008548835221201111
+   ],
+   "support": [
+    4771,
+    27356,
+    4674
+   ]
+  },
+  "confusion": [
+   [
+    0,
+    4770,
+    1
+   ],
+   [
+    2,
+    27352,
+    2
+   ],
+   [
+    1,
+    4671,
+    2
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 837,
+   "train_loss": 0.7677093825506659,
+   "val_loss": 0.7213427958606763,
+   "val_acc": 0.7430776337599522,
+   "val_f1": 0.2850487712344024,
+   "epoch_sec": 19.03319001197815
+  },
+  {
+   "epoch": 2,
+   "step": 1674,
+   "train_loss": 0.6953002355600805,
+   "val_loss": 0.7220404460564187,
+   "val_acc": 0.7430504605853102,
+   "val_f1": 0.28476602862441974,
+   "epoch_sec": 13.479706287384033
+  },
+  {
+   "epoch": 3,
+   "step": 2511,
+   "train_loss": 0.6932508797064458,
+   "val_loss": 0.7199808963825287,
+   "val_acc": 0.7434037118556561,
+   "val_f1": 0.2847019284789367,
+   "epoch_sec": 13.65298318862915
+  },
+  {
+   "epoch": 4,
+   "step": 3348,
+   "train_loss": 0.6915375195120116,
+   "val_loss": 0.7181253229799823,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.28453984693479495,
+   "epoch_sec": 11.804220199584961
+  },
+  {
+   "epoch": 5,
+   "step": 4185,
+   "train_loss": 0.6908739180443608,
+   "val_loss": 0.7189085569003624,
+   "val_acc": 0.7431863264585201,
+   "val_f1": 0.2859234644214434,
+   "epoch_sec": 12.668796062469482
+  },
+  {
+   "epoch": 6,
+   "step": 5022,
+   "train_loss": 0.6904519824735537,
+   "val_loss": 0.7187689021405881,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.28496148188502296,
+   "epoch_sec": 13.145946741104126
+  },
+  {
+   "epoch": 7,
+   "step": 5859,
+   "train_loss": 0.6904988651872778,
+   "val_loss": 0.7189414345509675,
+   "val_acc": 0.7432678459824461,
+   "val_f1": 0.2845222199249209,
+   "epoch_sec": 12.077999830245972
+  },
+  {
+   "epoch": 8,
+   "step": 6696,
+   "train_loss": 0.6898296258373776,
+   "val_loss": 0.7187721959592428,
+   "val_acc": 0.7433493655063721,
+   "val_f1": 0.2851093607318856,
+   "epoch_sec": 12.532376050949097
+  },
+  {
+   "epoch": 9,
+   "step": 7533,
+   "train_loss": 0.6899042142292963,
+   "val_loss": 0.718521130188325,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.28481420714376,
+   "epoch_sec": 15.95376205444336
+  }
+ ],
+ "loss": "ce",
+ "class_weights": null,
+ "logit_adjust_offset": null,
+ "train_prior": [
+  0.12140528827743376,
+  0.7562133990865533,
+  0.12238131263601297
+ ],
+ "args": {
+  "model": "mlp",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": "f2",
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "protocol": "days6_7_8-10",
+  "label_alignment": "forward",
+  "loss": "ce",
+  "la_tau": 1.0,
+  "select_by": "val_nll",
+  "use_last_rows": null,
+  "mlp_rows": 1,
+  "mlp_hidden": 128,
+  "no_test": true,
+  "purge": "conservative",
+  "day_segments": "data_official/day_segments.json",
+  "no_progress": false,
+  "out_dir": "results/features_neural_k10_s0",
+  "tag": "mlp_F2_R1",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": false,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "f2",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "protocol": "days6_7_8-10",
+ "label_alignment": "forward",
+ "purge_rows": 10,
+ "n_windows": {
+  "train": 214134,
+  "val": 36801,
+  "test": 137952
+ },
+ "checkpoint": "results/features_neural_k10_s0/mlp_F2_R1.pt"
+}

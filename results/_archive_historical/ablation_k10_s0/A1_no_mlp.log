@@ -1,0 +1,23 @@
+[A1_no_mlp] device=mps params=70,275 train=203,701 val=50,851 test=139,488
+[A1_no_mlp] ep 01 train_loss 0.9091 val_loss 0.8898 val_acc 0.6593 val_f1 0.3907 (129s)
+[A1_no_mlp] ep 02 train_loss 0.7496 val_loss 0.8250 val_acc 0.6772 val_f1 0.4508 (136s)
+[A1_no_mlp] ep 03 train_loss 0.6880 val_loss 0.7457 val_acc 0.7000 val_f1 0.5271 (141s)
+[A1_no_mlp] ep 04 train_loss 0.6539 val_loss 0.7197 val_acc 0.7052 val_f1 0.5566 (140s)
+[A1_no_mlp] ep 05 train_loss 0.6317 val_loss 0.7125 val_acc 0.7093 val_f1 0.5732 (126s)
+[A1_no_mlp] ep 06 train_loss 0.6176 val_loss 0.6976 val_acc 0.7152 val_f1 0.5876 (115s)
+[A1_no_mlp] ep 07 train_loss 0.6060 val_loss 0.6987 val_acc 0.7206 val_f1 0.5900 (115s)
+[A1_no_mlp] ep 08 train_loss 0.5960 val_loss 0.7079 val_acc 0.7149 val_f1 0.5566 (115s)
+[A1_no_mlp] ep 09 train_loss 0.5872 val_loss 0.6918 val_acc 0.7217 val_f1 0.5880 (115s)
+[A1_no_mlp] ep 10 train_loss 0.5790 val_loss 0.6853 val_acc 0.7240 val_f1 0.5973 (115s)
+[A1_no_mlp] ep 11 train_loss 0.5699 val_loss 0.6971 val_acc 0.7219 val_f1 0.6052 (115s)
+[A1_no_mlp] ep 12 train_loss 0.5633 val_loss 0.6890 val_acc 0.7279 val_f1 0.6058 (115s)
+[A1_no_mlp] ep 13 train_loss 0.5558 val_loss 0.6899 val_acc 0.7250 val_f1 0.5913 (116s)
+[A1_no_mlp] ep 14 train_loss 0.5496 val_loss 0.6895 val_acc 0.7259 val_f1 0.6056 (116s)
+[A1_no_mlp] ep 15 train_loss 0.5437 val_loss 0.6885 val_acc 0.7273 val_f1 0.6173 (115s)
+[A1_no_mlp] ep 16 train_loss 0.5389 val_loss 0.7097 val_acc 0.7278 val_f1 0.5962 (116s)
+[A1_no_mlp] ep 17 train_loss 0.5348 val_loss 0.6912 val_acc 0.7271 val_f1 0.6105 (115s)
+[A1_no_mlp] ep 18 train_loss 0.5311 val_loss 0.6905 val_acc 0.7276 val_f1 0.6131 (115s)
+[A1_no_mlp] ep 19 train_loss 0.5297 val_loss 0.6898 val_acc 0.7271 val_f1 0.6114 (115s)
+[A1_no_mlp] ep 20 train_loss 0.5286 val_loss 0.6902 val_acc 0.7269 val_f1 0.6114 (116s)
+[A1_no_mlp] early stop at epoch 20
+[A1_no_mlp] TEST acc 0.8107 prec 0.7395 rec 0.6647 f1 0.6952

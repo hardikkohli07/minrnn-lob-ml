@@ -1,0 +1,166 @@
+protocol,purge_mode,horizon,partition,n_windows,removed_by_purge,sources
+historical,none,10,train,203701,0,see historical_protocol.json
+historical,none,10,val,50851,0,see historical_protocol.json
+historical,none,10,test,139488,0,see historical_protocol.json
+historical,none,20,train,203701,0,see historical_protocol.json
+historical,none,20,val,50851,0,see historical_protocol.json
+historical,none,20,test,139488,0,see historical_protocol.json
+historical,none,30,train,203701,0,see historical_protocol.json
+historical,none,30,val,50851,0,see historical_protocol.json
+historical,none,30,test,139488,0,see historical_protocol.json
+historical,none,50,train,203701,0,see historical_protocol.json
+historical,none,50,val,50851,0,see historical_protocol.json
+historical,none,50,test,139488,0,see historical_protocol.json
+historical,none,100,train,203701,0,see historical_protocol.json
+historical,none,100,val,50851,0,see historical_protocol.json
+historical,none,100,test,139488,0,see historical_protocol.json
+days7_8_9-10,none,10,train,254156,0,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,10,val,54983,0,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,10,test,83119,0,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,empirical,10,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,10,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,10,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,nominal,10,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,10,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,10,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,conservative,10,train,254096,60,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,10,val,54933,50,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,10,test,83019,100,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,nominal,10,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,10,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,10,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,conservative,10,train,254096,60,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,10,val,54933,50,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,10,test,83019,100,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,none,20,train,254156,0,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,20,val,54983,0,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,20,test,83119,0,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,empirical,20,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,20,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,20,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,nominal,20,train,254144,12,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,20,val,54973,10,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,20,test,83099,20,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,conservative,20,train,254036,120,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,20,val,54883,100,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,20,test,82919,200,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,nominal,20,train,254144,12,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,20,val,54973,10,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,20,test,83099,20,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,conservative,20,train,254036,120,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,20,val,54883,100,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,20,test,82919,200,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,none,30,train,254156,0,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,30,val,54983,0,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,30,test,83119,0,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,empirical,30,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,30,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,30,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,nominal,30,train,254138,18,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,30,val,54968,15,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,30,test,83089,30,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,conservative,30,train,253976,180,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,30,val,54833,150,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,30,test,82819,300,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,nominal,30,train,254138,18,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,30,val,54968,15,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,30,test,83089,30,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,conservative,30,train,253976,180,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,30,val,54833,150,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,30,test,82819,300,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,none,50,train,254156,0,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,50,val,54983,0,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,50,test,83119,0,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,empirical,50,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,50,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,50,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,nominal,50,train,254126,30,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,50,val,54958,25,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,50,test,83069,50,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,conservative,50,train,253856,300,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,50,val,54733,250,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,50,test,82619,500,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,nominal,50,train,254126,30,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,50,val,54958,25,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,50,test,83069,50,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,conservative,50,train,253856,300,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,50,val,54733,250,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,50,test,82619,500,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,none,100,train,254156,0,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,100,val,54983,0,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,none,100,test,83119,0,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,empirical,100,train,254150,6,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,100,val,54978,5,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,empirical,100,test,83109,10,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,nominal,100,train,254096,60,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,100,val,54933,50,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,nominal,100,test,83019,100,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10,conservative,100,train,253556,600,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,100,val,54483,500,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10,conservative,100,test,82119,1000,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,nominal,100,train,254096,60,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,100,val,54933,50,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,nominal,100,test,83019,100,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days7_8_9-10+realigned,conservative,100,train,253556,600,Train_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,100,val,54483,500,Test_Dst_NoAuction_DecPre_CF_7.npy
+days7_8_9-10+realigned,conservative,100,test,82119,1000,Test_Dst_NoAuction_DecPre_CF_8.npy + Test_Dst_NoAuction_DecPre_CF_9.npy
+days6_7_8-10+shipped,none,10,train,214434,0,30 stock x day segments
+days6_7_8-10+shipped,none,10,val,36851,0,5 stock x day segments
+days6_7_8-10+shipped,none,10,test,138102,0,15 stock x day segments
+days6_7_8-10+shipped,conservative,10,train,214134,300,30 stock x day segments
+days6_7_8-10+shipped,conservative,10,val,36801,50,5 stock x day segments
+days6_7_8-10+shipped,conservative,10,test,137952,150,15 stock x day segments
+days6_7_8-10+realigned,nominal,10,train,214404,30,30 stock x day segments
+days6_7_8-10+realigned,nominal,10,val,36846,5,5 stock x day segments
+days6_7_8-10+realigned,nominal,10,test,138087,15,15 stock x day segments
+days6_7_8-10+realigned,conservative,10,train,214134,300,30 stock x day segments
+days6_7_8-10+realigned,conservative,10,val,36801,50,5 stock x day segments
+days6_7_8-10+realigned,conservative,10,test,137952,150,15 stock x day segments
+days6_7_8-10+shipped,none,20,train,214434,0,30 stock x day segments
+days6_7_8-10+shipped,none,20,val,36851,0,5 stock x day segments
+days6_7_8-10+shipped,none,20,test,138102,0,15 stock x day segments
+days6_7_8-10+shipped,conservative,20,train,213834,600,30 stock x day segments
+days6_7_8-10+shipped,conservative,20,val,36751,100,5 stock x day segments
+days6_7_8-10+shipped,conservative,20,test,137802,300,15 stock x day segments
+days6_7_8-10+realigned,nominal,20,train,214374,60,30 stock x day segments
+days6_7_8-10+realigned,nominal,20,val,36841,10,5 stock x day segments
+days6_7_8-10+realigned,nominal,20,test,138072,30,15 stock x day segments
+days6_7_8-10+realigned,conservative,20,train,213834,600,30 stock x day segments
+days6_7_8-10+realigned,conservative,20,val,36751,100,5 stock x day segments
+days6_7_8-10+realigned,conservative,20,test,137802,300,15 stock x day segments
+days6_7_8-10+shipped,none,30,train,214434,0,30 stock x day segments
+days6_7_8-10+shipped,none,30,val,36851,0,5 stock x day segments
+days6_7_8-10+shipped,none,30,test,138102,0,15 stock x day segments
+days6_7_8-10+shipped,conservative,30,train,213534,900,30 stock x day segments
+days6_7_8-10+shipped,conservative,30,val,36701,150,5 stock x day segments
+days6_7_8-10+shipped,conservative,30,test,137652,450,15 stock x day segments
+days6_7_8-10+realigned,nominal,30,train,214344,90,30 stock x day segments
+days6_7_8-10+realigned,nominal,30,val,36836,15,5 stock x day segments
+days6_7_8-10+realigned,nominal,30,test,138057,45,15 stock x day segments
+days6_7_8-10+realigned,conservative,30,train,213534,900,30 stock x day segments
+days6_7_8-10+realigned,conservative,30,val,36701,150,5 stock x day segments
+days6_7_8-10+realigned,conservative,30,test,137652,450,15 stock x day segments
+days6_7_8-10+shipped,none,50,train,214434,0,30 stock x day segments
+days6_7_8-10+shipped,none,50,val,36851,0,5 stock x day segments
+days6_7_8-10+shipped,none,50,test,138102,0,15 stock x day segments
+days6_7_8-10+shipped,conservative,50,train,212934,1500,30 stock x day segments
+days6_7_8-10+shipped,conservative,50,val,36601,250,5 stock x day segments
+days6_7_8-10+shipped,conservative,50,test,137352,750,15 stock x day segments
+days6_7_8-10+realigned,nominal,50,train,214284,150,30 stock x day segments
+days6_7_8-10+realigned,nominal,50,val,36826,25,5 stock x day segments
+days6_7_8-10+realigned,nominal,50,test,138027,75,15 stock x day segments
+days6_7_8-10+realigned,conservative,50,train,212934,1500,30 stock x day segments
+days6_7_8-10+realigned,conservative,50,val,36601,250,5 stock x day segments
+days6_7_8-10+realigned,conservative,50,test,137352,750,15 stock x day segments
+days6_7_8-10+shipped,none,100,train,214434,0,30 stock x day segments
+days6_7_8-10+shipped,none,100,val,36851,0,5 stock x day segments
+days6_7_8-10+shipped,none,100,test,138102,0,15 stock x day segments
+days6_7_8-10+shipped,conservative,100,train,211434,3000,30 stock x day segments
+days6_7_8-10+shipped,conservative,100,val,36351,500,5 stock x day segments
+days6_7_8-10+shipped,conservative,100,test,136602,1500,15 stock x day segments
+days6_7_8-10+realigned,nominal,100,train,214134,300,30 stock x day segments
+days6_7_8-10+realigned,nominal,100,val,36801,50,5 stock x day segments
+days6_7_8-10+realigned,nominal,100,test,137952,150,15 stock x day segments
+days6_7_8-10+realigned,conservative,100,train,211434,3000,30 stock x day segments
+days6_7_8-10+realigned,conservative,100,val,36351,500,5 stock x day segments
+days6_7_8-10+realigned,conservative,100,test,136602,1500,15 stock x day segments

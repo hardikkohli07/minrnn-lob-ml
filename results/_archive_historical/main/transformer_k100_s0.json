@@ -1,0 +1,192 @@
+{
+ "tag": "transformer_k100_s0",
+ "model": "transformer",
+ "horizon": 100,
+ "seed": 0,
+ "params": 177411,
+ "best_val_f1": 0.6749191563646745,
+ "train_sec": 1553.180908203125,
+ "test": {
+  "loss": 0.6758943787680003,
+  "accuracy": 0.7277758660243175,
+  "precision": 0.7300840977151702,
+  "recall": 0.7277063545909347,
+  "f1": 0.7276418818829749,
+  "confusion": [
+   [
+    36040,
+    4559,
+    7316
+   ],
+   [
+    7248,
+    33929,
+    6873
+   ],
+   [
+    7754,
+    4222,
+    31547
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 796,
+   "train_loss": 0.9907516012347394,
+   "val_loss": 1.1260739695730233,
+   "val_acc": 0.3777310180724076,
+   "val_f1": 0.201937563516184,
+   "epoch_sec": 111.44858813285828
+  },
+  {
+   "epoch": 2,
+   "step": 1592,
+   "train_loss": 0.7809283994412745,
+   "val_loss": 0.9039114248632801,
+   "val_acc": 0.5848065918074374,
+   "val_f1": 0.5852510065151896,
+   "epoch_sec": 110.7950541973114
+  },
+  {
+   "epoch": 3,
+   "step": 2388,
+   "train_loss": 0.6544329769448048,
+   "val_loss": 0.8650879979295362,
+   "val_acc": 0.6083852824919864,
+   "val_f1": 0.6081934807459272,
+   "epoch_sec": 110.4824161529541
+  },
+  {
+   "epoch": 4,
+   "step": 3184,
+   "train_loss": 0.5999303280184481,
+   "val_loss": 0.8865213984737579,
+   "val_acc": 0.6125149947886964,
+   "val_f1": 0.6096088394113552,
+   "epoch_sec": 111.2138020992279
+  },
+  {
+   "epoch": 5,
+   "step": 3980,
+   "train_loss": 0.5651106694925148,
+   "val_loss": 0.8399849826941549,
+   "val_acc": 0.6460639908753023,
+   "val_f1": 0.646355978600437,
+   "epoch_sec": 111.83834218978882
+  },
+  {
+   "epoch": 6,
+   "step": 4776,
+   "train_loss": 0.5367255239876894,
+   "val_loss": 0.8264731930991555,
+   "val_acc": 0.6543430807653734,
+   "val_f1": 0.6543132504869319,
+   "epoch_sec": 120.9594087600708
+  },
+  {
+   "epoch": 7,
+   "step": 5572,
+   "train_loss": 0.5121480013851789,
+   "val_loss": 0.8032814318895908,
+   "val_acc": 0.6556999862342924,
+   "val_f1": 0.6566328221659182,
+   "epoch_sec": 130.96733117103577
+  },
+  {
+   "epoch": 8,
+   "step": 6368,
+   "train_loss": 0.4882333255185878,
+   "val_loss": 0.7659855564445481,
+   "val_acc": 0.6745590057226013,
+   "val_f1": 0.6749191563646745,
+   "epoch_sec": 120.44784593582153
+  },
+  {
+   "epoch": 9,
+   "step": 7164,
+   "train_loss": 0.46834398051830867,
+   "val_loss": 0.8069937409432091,
+   "val_acc": 0.6652376551100273,
+   "val_f1": 0.6660245751819954,
+   "epoch_sec": 122.34698176383972
+  },
+  {
+   "epoch": 10,
+   "step": 7960,
+   "train_loss": 0.45031832906275343,
+   "val_loss": 0.8140157942002892,
+   "val_acc": 0.6641363984975713,
+   "val_f1": 0.665256738402164,
+   "epoch_sec": 118.37299919128418
+  },
+  {
+   "epoch": 11,
+   "step": 8756,
+   "train_loss": 0.4320442689189266,
+   "val_loss": 0.8303898638819633,
+   "val_acc": 0.6689740614737173,
+   "val_f1": 0.6690126824486781,
+   "epoch_sec": 115.16017699241638
+  },
+  {
+   "epoch": 12,
+   "step": 9552,
+   "train_loss": 0.41608858348664307,
+   "val_loss": 0.818137563080664,
+   "val_acc": 0.6658472793062084,
+   "val_f1": 0.6663665780749201,
+   "epoch_sec": 118.4322578907013
+  },
+  {
+   "epoch": 13,
+   "step": 10348,
+   "train_loss": 0.40069712601598895,
+   "val_loss": 0.8261702018174114,
+   "val_acc": 0.6708422646555623,
+   "val_f1": 0.6712997487257456,
+   "epoch_sec": 120.28235220909119
+  }
+ ],
+ "args": {
+  "model": "transformer",
+  "horizon": 100,
+  "data": "fi2010",
+  "levels": null,
+  "features": null,
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "out_dir": "results/main",
+  "tag": "transformer_k100_s0",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": false,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "raw",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "checkpoint": "results/main/transformer_k100_s0.pt"
+}

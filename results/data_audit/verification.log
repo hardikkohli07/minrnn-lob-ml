@@ -1,0 +1,166 @@
+== A. provenance
+  Train_Dst_NoAuction_DecPre_CF_7: [149, 254750] npy==float32(txt) True labels equal True
+  Test_Dst_NoAuction_DecPre_CF_7: [149, 55478] npy==float32(txt) True labels equal True
+  Test_Dst_NoAuction_DecPre_CF_8: [149, 52172] npy==float32(txt) True labels equal True
+  Test_Dst_NoAuction_DecPre_CF_9: [149, 31937] npy==float32(txt) True labels equal True
+  total observations 394337 (paper: 394,337) -> True
+wrote dataset_provenance.json
+== C. segments
+  Train_Dst_NoAuction_DecPre_CF_7: candidate breaks [23336, 61150, 68210, 106759, 161434]  (next-largest jump 0.0297)
+  Test_Dst_NoAuction_DecPre_CF_7: candidate breaks [2647, 11309, 19900, 33129]  (next-largest jump 0.0050)
+  Test_Dst_NoAuction_DecPre_CF_8: candidate breaks [1873, 11144, 21180, 34060]  (next-largest jump 0.0027)
+  Test_Dst_NoAuction_DecPre_CF_9: candidate breaks [1888, 7016, 12738, 18559]  (next-largest jump 0.0024)
+  within-piece jumps > 0.5%: Train_CF_7 24 (30 day boundaries expected if stock-major), single-day test files 1 in total
+== B. label support
+  Train_Dst_NoAuction_ h=10: best (k=1, shift=1) agree 0.839 support (-1, 0); forward k=1 thr.002 0.605 (majority 0.605)
+  Train_Dst_NoAuction_ h=20: best (k=2, shift=1) agree 0.868 support (-1, 1); forward k=2 thr.002 0.494 (majority 0.494)
+  Train_Dst_NoAuction_ h=30: best (k=3, shift=2) agree 0.894 support (-2, 1); forward k=3 thr.002 0.418 (majority 0.418)
+  Train_Dst_NoAuction_ h=50: best (k=5, shift=4) agree 0.916 support (-4, 1); forward k=5 thr.002 0.317 (majority 0.344)
+  Train_Dst_NoAuction_ h=100: best (k=10, shift=9) agree 0.937 support (-9, 1); forward k=10 thr.002 0.195 (majority 0.406)
+  Test_Dst_NoAuction_D h=10: best (k=1, shift=1) agree 0.889 support (-1, 0); forward k=1 thr.002 0.732 (majority 0.732)
+  Test_Dst_NoAuction_D h=20: best (k=2, shift=1) agree 0.907 support (-1, 1); forward k=2 thr.002 0.653 (majority 0.653)
+  Test_Dst_NoAuction_D h=30: best (k=3, shift=2) agree 0.924 support (-2, 1); forward k=3 thr.002 0.596 (majority 0.596)
+  Test_Dst_NoAuction_D h=50: best (k=5, shift=4) agree 0.935 support (-4, 1); forward k=5 thr.002 0.513 (majority 0.512)
+  Test_Dst_NoAuction_D h=100: best (k=10, shift=9) agree 0.945 support (-9, 1); forward k=10 thr.002 0.387 (majority 0.387)
+  Test_Dst_NoAuction_D h=10: best (k=1, shift=1) agree 0.875 support (-1, 0); forward k=1 thr.002 0.703 (majority 0.703)
+  Test_Dst_NoAuction_D h=20: best (k=2, shift=1) agree 0.893 support (-1, 1); forward k=2 thr.002 0.618 (majority 0.617)
+  Test_Dst_NoAuction_D h=30: best (k=3, shift=2) agree 0.911 support (-2, 1); forward k=3 thr.002 0.559 (majority 0.558)
+  Test_Dst_NoAuction_D h=50: best (k=5, shift=4) agree 0.927 support (-4, 1); forward k=5 thr.002 0.473 (majority 0.472)
+  Test_Dst_NoAuction_D h=100: best (k=10, shift=9) agree 0.937 support (-9, 1); forward k=10 thr.002 0.343 (majority 0.342)
+  Test_Dst_NoAuction_D h=10: best (k=1, shift=1) agree 0.863 support (-1, 0); forward k=1 thr.002 0.668 (majority 0.668)
+  Test_Dst_NoAuction_D h=20: best (k=2, shift=1) agree 0.887 support (-1, 1); forward k=2 thr.002 0.570 (majority 0.569)
+  Test_Dst_NoAuction_D h=30: best (k=3, shift=2) agree 0.909 support (-2, 1); forward k=3 thr.002 0.505 (majority 0.505)
+  Test_Dst_NoAuction_D h=50: best (k=5, shift=4) agree 0.925 support (-4, 1); forward k=5 thr.002 0.406 (majority 0.406)
+  Test_Dst_NoAuction_D h=100: best (k=10, shift=9) agree 0.933 support (-9, 1); forward k=10 thr.002 0.273 (majority 0.383)
+  saturation h=10: [t-20,t-1] F1 0.276 [t-20,t+0] F1 0.801 [t-20,t+1] F1 0.808 [t-20,t+2] F1 0.808 [t-20,t+3] F1 0.807 [t-20,t+5] F1 0.807 [t-20,t+10] F1 0.808 [t-20,t+20] F1 0.808 [t-20,t+50] F1 0.808 [t-20,t+100] F1 0.807
+  saturation h=20: [t-20,t-1] F1 0.259 [t-20,t+0] F1 0.690 [t-20,t+1] F1 0.859 [t-20,t+2] F1 0.862 [t-20,t+3] F1 0.862 [t-20,t+5] F1 0.862 [t-20,t+10] F1 0.862 [t-20,t+20] F1 0.862 [t-20,t+50] F1 0.862 [t-20,t+100] F1 0.862
+  saturation h=30: [t-20,t-1] F1 0.627 [t-20,t+0] F1 0.791 [t-20,t+1] F1 0.889 [t-20,t+2] F1 0.890 [t-20,t+3] F1 0.889 [t-20,t+5] F1 0.889 [t-20,t+10] F1 0.889 [t-20,t+20] F1 0.890 [t-20,t+50] F1 0.890 [t-20,t+100] F1 0.889
+  saturation h=50: [t-20,t-1] F1 0.793 [t-20,t+0] F1 0.862 [t-20,t+1] F1 0.903 [t-20,t+2] F1 0.905 [t-20,t+3] F1 0.905 [t-20,t+5] F1 0.904 [t-20,t+10] F1 0.904 [t-20,t+20] F1 0.904 [t-20,t+50] F1 0.905 [t-20,t+100] F1 0.904
+  saturation h=100: [t-20,t-1] F1 0.880 [t-20,t+0] F1 0.902 [t-20,t+1] F1 0.915 [t-20,t+2] F1 0.917 [t-20,t+3] F1 0.915 [t-20,t+5] F1 0.915 [t-20,t+10] F1 0.915 [t-20,t+20] F1 0.914 [t-20,t+50] F1 0.915 [t-20,t+100] F1 0.914
+  realigned h=10 (shift 1): [t-20,t+0] F1 0.277 [t-20,t+1] F1 0.801 [t-20,t+6] F1 0.809
+  realigned h=20 (shift 1): [t-20,t+0] F1 0.261 [t-20,t+1] F1 0.690 [t-20,t+2] F1 0.859 [t-20,t+7] F1 0.862
+  realigned h=30 (shift 2): [t-20,t+0] F1 0.285 [t-20,t+1] F1 0.628 [t-20,t+3] F1 0.888 [t-20,t+8] F1 0.889
+  realigned h=50 (shift 4): [t-20,t+0] F1 0.253 [t-20,t+1] F1 0.587 [t-20,t+5] F1 0.904 [t-20,t+10] F1 0.904
+  realigned h=100 (shift 9): [t-20,t+0] F1 0.289 [t-20,t+1] F1 0.334 [t-20,t+10] F1 0.915 [t-20,t+15] F1 0.915
+wrote label_support_analysis.json
+== D. duplicates
+  rows total_rows: 394337
+  rows distinct_rows: 355765
+  rows Train_Dst_NoAuction_DecPre_CF_7: {'rows': 254750, 'distinct': 229976, 'rows_in_duplicate_groups': 35816, 'adjacent_repeats (row t == row t-1)': 16473, 'extra_copies_non_adjacent': 8301}
+  rows Test_Dst_NoAuction_DecPre_CF_7: {'rows': 55478, 'distinct': 49736, 'rows_in_duplicate_groups': 9250, 'adjacent_repeats (row t == row t-1)': 2642, 'extra_copies_non_adjacent': 3100}
+  rows Test_Dst_NoAuction_DecPre_CF_8: {'rows': 52172, 'distinct': 46688, 'rows_in_duplicate_groups': 8740, 'adjacent_repeats (row t == row t-1)': 2909, 'extra_copies_non_adjacent': 2575}
+  rows Test_Dst_NoAuction_DecPre_CF_9: {'rows': 31937, 'distinct': 29365, 'rows_in_duplicate_groups': 4209, 'adjacent_repeats (row t == row t-1)': 1616, 'extra_copies_non_adjacent': 956}
+  rows train&val: {'distinct_rows_shared': 0, 'train_rows_with_a_copy_in_val': 0, 'val_rows_with_a_copy_in_train': 0}
+  rows train&test: {'distinct_rows_shared': 0, 'train_rows_with_a_copy_in_test': 0, 'test_rows_with_a_copy_in_train': 0}
+  rows val&test: {'distinct_rows_shared': 0, 'val_rows_with_a_copy_in_test': 0, 'test_rows_with_a_copy_in_val': 0}
+  windows train: {'windows': 203701, 'distinct_windows': 203701, 'windows_in_duplicate_groups': 0}
+  windows val: {'windows': 50851, 'distinct_windows': 50851, 'windows_in_duplicate_groups': 0}
+  windows test: {'windows': 139488, 'distinct_windows': 139488, 'windows_in_duplicate_groups': 0}
+  windows train&val: {'shared_window_hashes': 0, 'exactly_verified': 0}
+  windows train&test: {'shared_window_hashes': 0, 'exactly_verified': 0}
+  windows val&test: {'shared_window_hashes': 0, 'exactly_verified': 0}
+  runs Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_7: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+  runs Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_8: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+  runs Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_9: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+  runs Test_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_8: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+  runs Test_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_9: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+  runs Test_Dst_NoAuction_DecPre_CF_8 vs Test_Dst_NoAuction_DecPre_CF_9: {'distinct_rows_shared': 0, 'longest_consecutive_shared_run': 0, 'run_start_a': -1, 'run_start_b': -1}
+wrote duplicate_analysis.json
+== E/F. historical vs proposed protocols
+  historical crossings: {'train_windows_crossing_candidate_stock_breaks': 495, 'val_windows_crossing_candidate_stock_breaks': 0, 'test_windows_crossing_day_file_boundaries (confirmed)': 198, 'test_windows_crossing_candidate_stock_breaks': 1188, 'test_windows_crossing_any': 1386, 'train_windows_crossing_train_val_boundary': 0, 'val_windows_crossing_into_test': 0, 'windows_crossing_unknown_day_boundaries_inside_Train_CF_7': 'UNKNOWN (up to 99 per boundary; 30 internal day boundaries expected: 5 stocks x 6)'}
+  proposed h=10: none: {'train': 254156, 'val': 54983, 'test': 83119}; empirical: {'train': 254150, 'val': 54978, 'test': 83109}; nominal: {'train': 254150, 'val': 54978, 'test': 83109}; conservative: {'train': 254096, 'val': 54933, 'test': 83019}; realigned_nominal: {'train': 254150, 'val': 54978, 'test': 83109}; realigned_conservative: {'train': 254096, 'val': 54933, 'test': 83019}
+  proposed h=20: none: {'train': 254156, 'val': 54983, 'test': 83119}; empirical: {'train': 254150, 'val': 54978, 'test': 83109}; nominal: {'train': 254144, 'val': 54973, 'test': 83099}; conservative: {'train': 254036, 'val': 54883, 'test': 82919}; realigned_nominal: {'train': 254144, 'val': 54973, 'test': 83099}; realigned_conservative: {'train': 254036, 'val': 54883, 'test': 82919}
+  proposed h=30: none: {'train': 254156, 'val': 54983, 'test': 83119}; empirical: {'train': 254150, 'val': 54978, 'test': 83109}; nominal: {'train': 254138, 'val': 54968, 'test': 83089}; conservative: {'train': 253976, 'val': 54833, 'test': 82819}; realigned_nominal: {'train': 254138, 'val': 54968, 'test': 83089}; realigned_conservative: {'train': 253976, 'val': 54833, 'test': 82819}
+  proposed h=50: none: {'train': 254156, 'val': 54983, 'test': 83119}; empirical: {'train': 254150, 'val': 54978, 'test': 83109}; nominal: {'train': 254126, 'val': 54958, 'test': 83069}; conservative: {'train': 253856, 'val': 54733, 'test': 82619}; realigned_nominal: {'train': 254126, 'val': 54958, 'test': 83069}; realigned_conservative: {'train': 253856, 'val': 54733, 'test': 82619}
+  proposed h=100: none: {'train': 254156, 'val': 54983, 'test': 83119}; empirical: {'train': 254150, 'val': 54978, 'test': 83109}; nominal: {'train': 254096, 'val': 54933, 'test': 83019}; conservative: {'train': 253556, 'val': 54483, 'test': 82119}; realigned_nominal: {'train': 254096, 'val': 54933, 'test': 83019}; realigned_conservative: {'train': 253556, 'val': 54483, 'test': 82119}
+  corrected h=10: shipped_none: {'train': 214434, 'val': 36851, 'test': 138102}; shipped_conservative: {'train': 214134, 'val': 36801, 'test': 137952}; realigned_nominal: {'train': 214404, 'val': 36846, 'test': 138087}; realigned_conservative: {'train': 214134, 'val': 36801, 'test': 137952}
+  corrected h=20: shipped_none: {'train': 214434, 'val': 36851, 'test': 138102}; shipped_conservative: {'train': 213834, 'val': 36751, 'test': 137802}; realigned_nominal: {'train': 214374, 'val': 36841, 'test': 138072}; realigned_conservative: {'train': 213834, 'val': 36751, 'test': 137802}
+  corrected h=30: shipped_none: {'train': 214434, 'val': 36851, 'test': 138102}; shipped_conservative: {'train': 213534, 'val': 36701, 'test': 137652}; realigned_nominal: {'train': 214344, 'val': 36836, 'test': 138057}; realigned_conservative: {'train': 213534, 'val': 36701, 'test': 137652}
+  corrected h=50: shipped_none: {'train': 214434, 'val': 36851, 'test': 138102}; shipped_conservative: {'train': 212934, 'val': 36601, 'test': 137352}; realigned_nominal: {'train': 214284, 'val': 36826, 'test': 138027}; realigned_conservative: {'train': 212934, 'val': 36601, 'test': 137352}
+  corrected h=100: shipped_none: {'train': 214434, 'val': 36851, 'test': 138102}; shipped_conservative: {'train': 211434, 'val': 36351, 'test': 136602}; realigned_nominal: {'train': 214134, 'val': 36801, 'test': 137952}; realigned_conservative: {'train': 211434, 'val': 36351, 'test': 136602}
+  historical exact crossings: {'train_windows_crossing_stock_or_day_boundaries': 3069, 'val_windows_crossing_stock_or_day_boundaries': 297, 'test_windows_crossing_stock_or_day_boundaries': 1386, 'train_val_cut_row': 203800, 'train_val_cut_lies_inside': [{'stock': 4, 'day': 4, 'start': 200060, 'end': 211124}], 'validation_segments': [{'stock': 4, 'day': 4, 'start': 203800, 'end': 211124}, {'stock': 4, 'day': 5, 'start': 211124, 'end': 223827}, {'stock': 4, 'day': 6, 'start': 223827, 'end': 241859}, {'stock': 4, 'day': 7, 'start': 241859, 'end': 254750}], 'note': 'day-10 stock boundaries heuristic; all others exact'}
+wrote split_statistics.csv, class_distributions.csv
+wrote boundary_analysis.json
+wrote historical_protocol.json
+wrote proposed_protocol.json
+wrote window_table_historical.csv.gz
+wrote window_table_proposed.csv.gz
+== G. normalisation
+  loader stats == recomputed train-80% stats: True; checkpoints matching train-only stats: 31/31
+wrote normalisation_audit.json
+== H. post-hoc metrics from stored confusion matrices
+wrote historical_test_metrics_posthoc.csv (30 runs)
+  best historical test macro-F1 per horizon: h=10: 0.7269 (results/main/deeplob_k10_s0.json), h=20: 0.6436 (results/main/deeplob_k20_s0.json), h=50: 0.7709 (results/main/deeplob_k50_s0.json), h=100: 0.7918 (results/main/deeplob_k100_s0.json)
+  in-window probe vs best model: {'10': {'best_model_test_macro_f1': 0.7269, 'best_model': 'results/main/deeplob_k10_s0.json', 'in_window_probe_macro_f1': 0.8006, 'probe_beats_best_model': True}, '20': {'best_model_test_macro_f1': 0.6436, 'best_model': 'results/main/deeplob_k20_s0.json', 'in_window_probe_macro_f1': 0.6897, 'probe_beats_best_model': True}, '50': {'best_model_test_macro_f1': 0.7709, 'best_model': 'results/main/deeplob_k50_s0.json', 'in_window_probe_macro_f1': 0.8623, 'probe_beats_best_model': True}, '100': {'best_model_test_macro_f1': 0.7918, 'best_model': 'results/main/deeplob_k100_s0.json', 'in_window_probe_macro_f1': 0.9019, 'probe_beats_best_model': True}}
+wrote label_support_analysis.json
+done in 63s
+test_historical_protocol_is_load_fi2010 (tests.test_data_audit.RealData.test_historical_protocol_is_load_fi2010)
+[real data] historical mode is bit-identical to minrnn.data.load_fi2010. ... ok
+test_labels_not_in_features_and_endpoint (tests.test_data_audit.RealData.test_labels_not_in_features_and_endpoint)
+[real data] the 40 inputs are the LOB rows; labels come from row 40+idx at the window end. ... ok
+test_proposed_protocol_real (tests.test_data_audit.RealData.test_proposed_protocol_real)
+[real data] proposed protocol: windows inside segments, val = day 8 only. ... ok
+test_longest_shared_run (tests.test_data_audit.SyntheticIdentities.test_longest_shared_run) ... ok
+test_mcc (tests.test_data_audit.SyntheticIdentities.test_mcc) ... ok
+test_row_ids_and_window_hash (tests.test_data_audit.SyntheticIdentities.test_row_ids_and_window_hash) ... ok
+test_apply_norm_uses_given_stats_only (tests.test_data_audit.SyntheticNormalisation.test_apply_norm_uses_given_stats_only) ... ok
+test_historical_loader_norm_independent_of_val_and_test (tests.test_data_audit.SyntheticNormalisation.test_historical_loader_norm_independent_of_val_and_test)
+Historical loader: perturbing the last 20% of the train file and the test files leaves ... ok
+test_protocol_loader_norm_independent_of_val_test (tests.test_data_audit.SyntheticNormalisation.test_protocol_loader_norm_independent_of_val_test)
+Change validation/test files drastically: training mu/sd must not move. ... ok
+test_days6_requires_day_segments (tests.test_data_audit.SyntheticProtocol.test_days6_requires_day_segments) ... ok
+test_days6_with_supplied_segments (tests.test_data_audit.SyntheticProtocol.test_days6_with_supplied_segments) ... ok
+test_proposed_protocol_counts_and_partitions (tests.test_data_audit.SyntheticProtocol.test_proposed_protocol_counts_and_partitions) ... ok
+test_label_support_recovery_synthetic (tests.test_data_audit.SyntheticPurge.test_label_support_recovery_synthetic)
+A label built backward-shifted with (k, s) is recovered exactly by the probe. ... ok
+test_purge_removes_exactly_support_rows_per_segment (tests.test_data_audit.SyntheticPurge.test_purge_removes_exactly_support_rows_per_segment) ... ok
+test_purge_rows_modes (tests.test_data_audit.SyntheticPurge.test_purge_rows_modes) ... ok
+test_support_crosses_boundary (tests.test_data_audit.SyntheticPurge.test_support_crosses_boundary) ... ok
+test_historical_rejects_realignment (tests.test_data_audit.SyntheticRealignment.test_historical_rejects_realignment) ... ok
+test_realigned_label_comes_from_t_plus_shift_within_segment (tests.test_data_audit.SyntheticRealignment.test_realigned_label_comes_from_t_plus_shift_within_segment) ... ok
+test_crossing_detection (tests.test_data_audit.SyntheticWindows.test_crossing_detection) ... ok
+test_segment_windows_matches_lib (tests.test_data_audit.SyntheticWindows.test_segment_windows_matches_lib) ... ok
+test_window_length_and_endpoint_label (tests.test_data_audit.SyntheticWindows.test_window_length_and_endpoint_label) ... ok
+test_windows_never_straddle_breaks (tests.test_data_audit.SyntheticWindows.test_windows_never_straddle_breaks) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.574s
+
+OK
+test_historical_protocol_is_load_fi2010 (tests.test_data_audit.RealData.test_historical_protocol_is_load_fi2010)
+[real data] historical mode is bit-identical to minrnn.data.load_fi2010. ... ok
+test_labels_not_in_features_and_endpoint (tests.test_data_audit.RealData.test_labels_not_in_features_and_endpoint)
+[real data] the 40 inputs are the LOB rows; labels come from row 40+idx at the window end. ... ok
+test_proposed_protocol_real (tests.test_data_audit.RealData.test_proposed_protocol_real)
+[real data] proposed protocol: windows inside segments, val = day 8 only. ... ok
+test_days6_realigned_conservative (tests.test_data_audit.RecommendedProtocolReal.test_days6_realigned_conservative)
+[real data] days 1-6 / 7 / 8-10: windows inside segments, purge and realignment respected. ... ok
+test_segments_cover_files_exactly (tests.test_data_audit.RecommendedProtocolReal.test_segments_cover_files_exactly)
+[real data] recovered segments tile every local file exactly once; 5 stocks per day. ... ok
+test_longest_shared_run (tests.test_data_audit.SyntheticIdentities.test_longest_shared_run) ... ok
+test_mcc (tests.test_data_audit.SyntheticIdentities.test_mcc) ... ok
+test_row_ids_and_window_hash (tests.test_data_audit.SyntheticIdentities.test_row_ids_and_window_hash) ... ok
+test_apply_norm_uses_given_stats_only (tests.test_data_audit.SyntheticNormalisation.test_apply_norm_uses_given_stats_only) ... ok
+test_historical_loader_norm_independent_of_val_and_test (tests.test_data_audit.SyntheticNormalisation.test_historical_loader_norm_independent_of_val_and_test)
+Historical loader: perturbing the last 20% of the train file and the test files leaves ... ok
+test_protocol_loader_norm_independent_of_val_test (tests.test_data_audit.SyntheticNormalisation.test_protocol_loader_norm_independent_of_val_test)
+Change validation/test files drastically: training mu/sd must not move. ... ok
+test_days6_requires_day_segments (tests.test_data_audit.SyntheticProtocol.test_days6_requires_day_segments) ... ok
+test_days6_with_supplied_segments (tests.test_data_audit.SyntheticProtocol.test_days6_with_supplied_segments) ... ok
+test_proposed_protocol_counts_and_partitions (tests.test_data_audit.SyntheticProtocol.test_proposed_protocol_counts_and_partitions) ... ok
+test_label_support_recovery_synthetic (tests.test_data_audit.SyntheticPurge.test_label_support_recovery_synthetic)
+A label built backward-shifted with (k, s) is recovered exactly by the probe. ... ok
+test_purge_removes_exactly_support_rows_per_segment (tests.test_data_audit.SyntheticPurge.test_purge_removes_exactly_support_rows_per_segment) ... ok
+test_purge_rows_modes (tests.test_data_audit.SyntheticPurge.test_purge_rows_modes) ... ok
+test_support_crosses_boundary (tests.test_data_audit.SyntheticPurge.test_support_crosses_boundary) ... ok
+test_historical_rejects_realignment (tests.test_data_audit.SyntheticRealignment.test_historical_rejects_realignment) ... ok
+test_realigned_label_comes_from_t_plus_shift_within_segment (tests.test_data_audit.SyntheticRealignment.test_realigned_label_comes_from_t_plus_shift_within_segment) ... ok
+test_crossing_detection (tests.test_data_audit.SyntheticWindows.test_crossing_detection) ... ok
+test_segment_windows_matches_lib (tests.test_data_audit.SyntheticWindows.test_segment_windows_matches_lib) ... ok
+test_window_length_and_endpoint_label (tests.test_data_audit.SyntheticWindows.test_window_length_and_endpoint_label) ... ok
+test_windows_never_straddle_breaks (tests.test_data_audit.SyntheticWindows.test_windows_never_straddle_breaks) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.493s
+
+OK

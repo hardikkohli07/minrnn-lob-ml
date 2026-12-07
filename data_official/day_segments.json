@@ -1,0 +1,455 @@
+{
+ "note": "stock x day segments of the local FI-2010 files; stock = order index within a day (not a ticker); day 10 stock boundaries are heuristic",
+ "segments": [
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 0,
+   "end": 3454,
+   "day": 1,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 1 file cols 0:3454"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 23336,
+   "end": 29654,
+   "day": 1,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 1 file cols 3454:9772"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 68210,
+   "end": 73132,
+   "day": 1,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 1 file cols 9772:14694"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 106759,
+   "end": 117478,
+   "day": 1,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 1 file cols 14694:25413"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 161434,
+   "end": 175533,
+   "day": 1,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 1 file cols 25413:39512"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 3454,
+   "end": 8533,
+   "day": 2,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 2 file cols 0:5079"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 29654,
+   "end": 35776,
+   "day": 2,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 2 file cols 5079:11201"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 73132,
+   "end": 79097,
+   "day": 2,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 2 file cols 11201:17166"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 117478,
+   "end": 124190,
+   "day": 2,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 2 file cols 17166:23878"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 175533,
+   "end": 190052,
+   "day": 2,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 2 file cols 23878:38397"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 8533,
+   "end": 12436,
+   "day": 3,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 3 file cols 0:3903"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 35776,
+   "end": 41187,
+   "day": 3,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 3 file cols 3903:9314"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 79097,
+   "end": 83124,
+   "day": 3,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 3 file cols 9314:13341"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 124190,
+   "end": 129376,
+   "day": 3,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 3 file cols 13341:18527"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 190052,
+   "end": 200060,
+   "day": 3,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 3 file cols 18527:28535"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 12436,
+   "end": 15242,
+   "day": 4,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 4 file cols 0:2806"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 41187,
+   "end": 48179,
+   "day": 4,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 4 file cols 2806:9798"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 83124,
+   "end": 88466,
+   "day": 4,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 4 file cols 9798:15140"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 129376,
+   "end": 140195,
+   "day": 4,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 4 file cols 15140:25959"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 200060,
+   "end": 211124,
+   "day": 4,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 4 file cols 25959:37023"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 15242,
+   "end": 18272,
+   "day": 5,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 5 file cols 0:3030"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 48179,
+   "end": 54907,
+   "day": 5,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 5 file cols 3030:9758"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 88466,
+   "end": 94412,
+   "day": 5,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 5 file cols 9758:15704"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 140195,
+   "end": 146573,
+   "day": 5,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 5 file cols 15704:22082"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 211124,
+   "end": 223827,
+   "day": 5,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 5 file cols 22082:34785"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 18272,
+   "end": 20535,
+   "day": 6,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 6 file cols 0:2263"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 54907,
+   "end": 61150,
+   "day": 6,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 6 file cols 2263:8506"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 94412,
+   "end": 100019,
+   "day": 6,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 6 file cols 8506:14113"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 146573,
+   "end": 153580,
+   "day": 6,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 6 file cols 14113:21120"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 223827,
+   "end": 241859,
+   "day": 6,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 6 file cols 21120:39152"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 20535,
+   "end": 23336,
+   "day": 7,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "day 7 file cols 0:2801"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 61150,
+   "end": 68210,
+   "day": 7,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "day 7 file cols 2801:9861"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 100019,
+   "end": 106759,
+   "day": 7,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "day 7 file cols 9861:16601"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 153580,
+   "end": 161434,
+   "day": 7,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "day 7 file cols 16601:24455"
+  },
+  {
+   "file": "Train_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 241859,
+   "end": 254750,
+   "day": 7,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "day 7 file cols 24455:37346"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 0,
+   "end": 2647,
+   "day": 8,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 2647,
+   "end": 11309,
+   "day": 8,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 11309,
+   "end": 19900,
+   "day": 8,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 19900,
+   "end": 33129,
+   "day": 8,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_7.npy",
+   "start": 33129,
+   "end": 55478,
+   "day": 8,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_8.npy",
+   "start": 0,
+   "end": 1873,
+   "day": 9,
+   "stock": 0,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_8.npy",
+   "start": 1873,
+   "end": 11144,
+   "day": 9,
+   "stock": 1,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_8.npy",
+   "start": 11144,
+   "end": 21180,
+   "day": 9,
+   "stock": 2,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_8.npy",
+   "start": 21180,
+   "end": 34060,
+   "day": 9,
+   "stock": 3,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_8.npy",
+   "start": 34060,
+   "end": 52172,
+   "day": 9,
+   "stock": 4,
+   "exact_stock": true,
+   "source": "stock boundary from Train_CF_9 run"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+   "start": 0,
+   "end": 1888,
+   "day": 10,
+   "stock": 0,
+   "exact_stock": false,
+   "source": "HEURISTIC price-level break (no containing fold)"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+   "start": 1888,
+   "end": 7016,
+   "day": 10,
+   "stock": 1,
+   "exact_stock": false,
+   "source": "HEURISTIC price-level break (no containing fold)"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+   "start": 7016,
+   "end": 12738,
+   "day": 10,
+   "stock": 2,
+   "exact_stock": false,
+   "source": "HEURISTIC price-level break (no containing fold)"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+   "start": 12738,
+   "end": 18559,
+   "day": 10,
+   "stock": 3,
+   "exact_stock": false,
+   "source": "HEURISTIC price-level break (no containing fold)"
+  },
+  {
+   "file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+   "start": 18559,
+   "end": 31937,
+   "day": 10,
+   "stock": 4,
+   "exact_stock": false,
+   "source": "HEURISTIC price-level break (no containing fold)"
+  }
+ ]
+}

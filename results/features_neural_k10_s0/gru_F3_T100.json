@@ -1,0 +1,223 @@
+{
+ "tag": "gru_F3_T100",
+ "model": "gru",
+ "horizon": 10,
+ "seed": 0,
+ "params": 170243,
+ "best_val_f1": -0.6792989173002475,
+ "select_by": "val_nll",
+ "train_sec": 1108.3482489585876,
+ "test": null,
+ "best_val": {
+  "loss": 0.6792989173002475,
+  "accuracy": 0.74386565582457,
+  "precision": 0.562038792988147,
+  "recall": 0.3405562306637891,
+  "f1": 0.30078925762577446,
+  "mcc": 0.06308818671343994,
+  "per_class": {
+   "labels": [
+    "up",
+    "stationary",
+    "down"
+   ],
+   "precision": [
+    0.48322147651006714,
+    0.7457520453115167,
+    0.45714285714285713
+   ],
+   "recall": [
+    0.015091175854118634,
+    0.9963079397572745,
+    0.010269576379974325
+   ],
+   "f1": [
+    0.02926829268292683,
+    0.8530115956997324,
+    0.020087884494664157
+   ],
+   "support": [
+    4771,
+    27356,
+    4674
+   ]
+  },
+  "confusion": [
+   [
+    72,
+    4685,
+    14
+   ],
+   [
+    58,
+    27255,
+    43
+   ],
+   [
+    19,
+    4607,
+    48
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 837,
+   "train_loss": 0.7233956346073871,
+   "val_loss": 0.6992065308615616,
+   "val_acc": 0.7432950191570882,
+   "val_f1": 0.2877208250677512,
+   "epoch_sec": 107.11548709869385
+  },
+  {
+   "epoch": 2,
+   "step": 1674,
+   "train_loss": 0.6675423932522868,
+   "val_loss": 0.6888762257649249,
+   "val_acc": 0.7429689410613842,
+   "val_f1": 0.2973984833305043,
+   "epoch_sec": 107.49385523796082
+  },
+  {
+   "epoch": 3,
+   "step": 2511,
+   "train_loss": 0.6605701456837797,
+   "val_loss": 0.684158810726738,
+   "val_acc": 0.743539577728866,
+   "val_f1": 0.29210720950601016,
+   "epoch_sec": 107.2098000049591
+  },
+  {
+   "epoch": 4,
+   "step": 3348,
+   "train_loss": 0.6565538008333046,
+   "val_loss": 0.6796737210244796,
+   "val_acc": 0.743376538681014,
+   "val_f1": 0.306124810481822,
+   "epoch_sec": 107.53340578079224
+  },
+  {
+   "epoch": 5,
+   "step": 4185,
+   "train_loss": 0.653089128659497,
+   "val_loss": 0.6792989173002475,
+   "val_acc": 0.74386565582457,
+   "val_f1": 0.30078925762577446,
+   "epoch_sec": 107.48646402359009
+  },
+  {
+   "epoch": 6,
+   "step": 5022,
+   "train_loss": 0.6500199146797928,
+   "val_loss": 0.6804893192838467,
+   "val_acc": 0.7436482704274341,
+   "val_f1": 0.31503927848058877,
+   "epoch_sec": 123.01449394226074
+  },
+  {
+   "epoch": 7,
+   "step": 5859,
+   "train_loss": 0.6455184828231116,
+   "val_loss": 0.681295936663045,
+   "val_acc": 0.7429145947121002,
+   "val_f1": 0.32945912563381363,
+   "epoch_sec": 116.60796689987183
+  },
+  {
+   "epoch": 8,
+   "step": 6696,
+   "train_loss": 0.6408363313736253,
+   "val_loss": 0.6825076895904769,
+   "val_acc": 0.7428059020135322,
+   "val_f1": 0.3244724492830396,
+   "epoch_sec": 111.9892418384552
+  },
+  {
+   "epoch": 9,
+   "step": 7533,
+   "train_loss": 0.6345148250319083,
+   "val_loss": 0.681962109827444,
+   "val_acc": 0.7423983043939023,
+   "val_f1": 0.3294013712377932,
+   "epoch_sec": 107.35877394676208
+  },
+  {
+   "epoch": 10,
+   "step": 8370,
+   "train_loss": 0.6264494900384239,
+   "val_loss": 0.6851265640032815,
+   "val_acc": 0.7413928969321486,
+   "val_f1": 0.3291827175603091,
+   "epoch_sec": 107.58304905891418
+  }
+ ],
+ "loss": "ce",
+ "class_weights": null,
+ "logit_adjust_offset": null,
+ "train_prior": [
+  0.12140528827743376,
+  0.7562133990865533,
+  0.12238131263601297
+ ],
+ "args": {
+  "model": "gru",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": "f3",
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "protocol": "days6_7_8-10",
+  "label_alignment": "forward",
+  "loss": "ce",
+  "la_tau": 1.0,
+  "select_by": "val_nll",
+  "use_last_rows": null,
+  "mlp_rows": 1,
+  "mlp_hidden": 128,
+  "no_test": true,
+  "purge": "conservative",
+  "day_segments": "data_official/day_segments.json",
+  "no_progress": false,
+  "out_dir": "results/features_neural_k10_s0",
+  "tag": "gru_F3_T100",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": true,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "f3",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "protocol": "days6_7_8-10",
+ "label_alignment": "forward",
+ "purge_rows": 10,
+ "n_windows": {
+  "train": 214134,
+  "val": 36801,
+  "test": 137952
+ },
+ "checkpoint": "results/features_neural_k10_s0/gru_F3_T100.pt"
+}

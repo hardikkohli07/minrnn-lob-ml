@@ -1,0 +1,20 @@
+[data] protocol=days6_7_8-10 labels=forward (shift 0 rows) purge=conservative (10 rows/segment)
+[mlp_F2_R20] device=mps params=32,387 train=214,134 val=36,801 test=137,952
+[mlp_F2_R20] loss=ce train prior=[0.1214, 0.7562, 0.1224] class_w=None la_offset=None
+[mlp_F2_R20] ep 01/20 train_loss 0.7857 val_loss 0.7200 val_acc 0.7431 val_f1 0.2856 (17s)
+[mlp_F2_R20] ep 02/20 train_loss 0.6873 val_loss 0.7086 val_acc 0.7430 val_f1 0.2859 (12s)
+[mlp_F2_R20] ep 03/20 train_loss 0.6789 val_loss 0.7044 val_acc 0.7433 val_f1 0.2861 (14s)
+[mlp_F2_R20] ep 04/20 train_loss 0.6731 val_loss 0.7002 val_acc 0.7433 val_f1 0.2851 (13s)
+[mlp_F2_R20] ep 05/20 train_loss 0.6695 val_loss 0.6996 val_acc 0.7433 val_f1 0.2900 (14s)
+[mlp_F2_R20] ep 06/20 train_loss 0.6663 val_loss 0.7000 val_acc 0.7432 val_f1 0.2920 (14s)
+[mlp_F2_R20] ep 07/20 train_loss 0.6635 val_loss 0.6983 val_acc 0.7431 val_f1 0.2890 (15s)
+[mlp_F2_R20] ep 08/20 train_loss 0.6605 val_loss 0.6989 val_acc 0.7431 val_f1 0.2914 (13s)
+[mlp_F2_R20] ep 09/20 train_loss 0.6583 val_loss 0.6981 val_acc 0.7429 val_f1 0.2908 (15s)
+[mlp_F2_R20] ep 10/20 train_loss 0.6551 val_loss 0.7005 val_acc 0.7429 val_f1 0.2924 (17s)
+[mlp_F2_R20] ep 11/20 train_loss 0.6526 val_loss 0.7001 val_acc 0.7425 val_f1 0.2948 (15s)
+[mlp_F2_R20] ep 12/20 train_loss 0.6501 val_loss 0.7002 val_acc 0.7423 val_f1 0.2932 (14s)
+[mlp_F2_R20] ep 13/20 train_loss 0.6476 val_loss 0.7011 val_acc 0.7419 val_f1 0.2982 (14s)
+[mlp_F2_R20] ep 14/20 train_loss 0.6452 val_loss 0.7022 val_acc 0.7419 val_f1 0.2986 (16s)
+[mlp_F2_R20] early stop at epoch 14
+[mlp_F2_R20] best VAL acc 0.7429 f1 0.2908 mcc 0.0313
+[mlp_F2_R20] test not evaluated (--no-test)

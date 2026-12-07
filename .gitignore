@@ -1,0 +1,19 @@
+# data (FI-2010 is CC BY 4.0 but large; fetch with scripts/download_fi2010.py / Fairdata)
+data/
+data_official/fairdata/
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.impeccable/
+# model checkpoints and bulky tables (regenerable)
+*.pt
+*.csv.gz
+*.npy
+*.zip
+# live market recordings / broker tokens (never commit)
+recordings/
+live_preds/
+*.token
+.env

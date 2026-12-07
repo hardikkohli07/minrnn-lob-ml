@@ -1,0 +1,980 @@
+{
+ "references": {
+  "logit_adjustment": "Menon, Jayasumana, Rawat, Jain, Veit, Kumar. Long-tail learning via logit adjustment. ICLR 2021. arXiv:2007.07314",
+  "threshold_moving_F1": "Lipton, Elkan, Narayanaswamy. Thresholding Classifiers to Maximize F1 Score. ECML-PKDD 2014. arXiv:1402.1892"
+ },
+ "train_prior": {
+  "up": 0.1949,
+  "stationary": 0.6097,
+  "down": 0.1954
+ },
+ "selection_metric": "validation macro-F1",
+ "models": {
+  "minlstm_no_mlp": {
+   "checkpoint_epoch": 18,
+   "val": {
+    "argmax": {
+     "accuracy": 0.5813700714654493,
+     "macro_f1": 0.40548279794261655,
+     "mcc": 0.16384204539850497,
+     "per_class": {
+      "up": {
+       "precision": 0.38181320186250345,
+       "recall": 0.18066355624675998,
+       "f1": 0.24527139966569894,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6319658525017785,
+       "recall": 0.8684418788696988,
+       "f1": 0.7315686274509804,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.3706967777471771,
+       "recall": 0.17701209889531824,
+       "f1": 0.23960836671117045,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       1394,
+       5456,
+       866
+      ],
+      [
+       1407,
+       18655,
+       1419
+      ],
+      [
+       850,
+       5408,
+       1346
+      ]
+     ],
+     "pred_share": {
+      "up": 0.09920926061791799,
+      "stationary": 0.8021249422570039,
+      "down": 0.09866579712507813
+     },
+     "directional_macro_f1_up_down": 0.24243988318843468,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6149012567324955
+    },
+    "menon_tau1": {
+     "accuracy": 0.4720252167060678,
+     "macro_f1": 0.4416596002611186,
+     "mcc": 0.19478715729541307,
+     "per_class": {
+      "up": {
+       "precision": 0.31945570875011264,
+       "recall": 0.45943494038361843,
+       "f1": 0.37686706001169407,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.7275177304964539,
+       "recall": 0.4775382896513198,
+       "f1": 0.5765998707175177,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.307480179248535,
+       "recall": 0.46922672277748556,
+       "f1": 0.3715118700541441,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       3545,
+       1942,
+       2229
+      ],
+      [
+       5416,
+       10258,
+       5807
+      ],
+      [
+       2136,
+       1900,
+       3568
+      ]
+     ],
+     "pred_share": {
+      "up": 0.30154071900220103,
+      "stationary": 0.3831417624521073,
+      "down": 0.3153175185456917
+     },
+     "directional_macro_f1_up_down": 0.37418946503291906,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.619707266074229
+    },
+    "menon_tau_tuned": {
+     "accuracy": 0.5321594521887992,
+     "macro_f1": 0.4557610863005241,
+     "mcc": 0.1966516959402931,
+     "per_class": {
+      "up": {
+       "precision": 0.3441566489032098,
+       "recall": 0.35990150336962157,
+       "f1": 0.3518530250237567,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6854249829617369,
+       "recall": 0.6554629672734044,
+       "f1": 0.6701092259001024,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.33296703296703295,
+       "recall": 0.35862703840084165,
+       "f1": 0.34532100797771303,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2777,
+       3247,
+       1692
+      ],
+      [
+       3630,
+       14080,
+       3771
+      ],
+      [
+       1662,
+       3215,
+       2727
+      ]
+     ],
+     "pred_share": {
+      "up": 0.21926034618624493,
+      "stationary": 0.5581913534958289,
+      "down": 0.22254830031792613
+     },
+     "directional_macro_f1_up_down": 0.34858701650073487,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6213592233009708,
+     "tau": 0.6
+    },
+    "free_bias": {
+     "accuracy": 0.5359093502893943,
+     "macro_f1": 0.4556735826262166,
+     "mcc": 0.19635772374032295,
+     "per_class": {
+      "up": {
+       "precision": 0.34672277480234637,
+       "recall": 0.3523846552617937,
+       "f1": 0.3495307880190256,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6824845311756307,
+       "recall": 0.6675201340719705,
+       "f1": 0.6749193946953472,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.33513649515662347,
+       "recall": 0.3503419253024724,
+       "f1": 0.342570565164277,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2719,
+       3356,
+       1641
+      ],
+      [
+       3498,
+       14339,
+       3644
+      ],
+      [
+       1625,
+       3315,
+       2664
+      ]
+     ],
+     "pred_share": {
+      "up": 0.21309203554251244,
+      "stationary": 0.5709083992282818,
+      "down": 0.21599956522920571
+     },
+     "directional_macro_f1_up_down": 0.3460506765916513,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6223840906463175,
+     "b_up": 0.65,
+     "b_down": 0.65
+    }
+   },
+   "test": {
+    "argmax": {
+     "accuracy": 0.6970612966829042,
+     "macro_f1": 0.4130919949471621,
+     "mcc": 0.18148888257693283,
+     "per_class": {
+      "up": {
+       "precision": 0.3489646772228989,
+       "recall": 0.13796590580757007,
+       "f1": 0.19774986195472116,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.745259959040761,
+       "recall": 0.924009419473738,
+       "f1": 0.825064223873911,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.3525329632199861,
+       "recall": 0.1561795449887272,
+       "f1": 0.2164618990128542,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2865,
+       16048,
+       1853
+      ],
+      [
+       3677,
+       90248,
+       3745
+      ],
+      [
+       1668,
+       14800,
+       3048
+      ]
+     ],
+     "pred_share": {
+      "up": 0.05951345395499884,
+      "stationary": 0.8778125724889817,
+      "down": 0.06267397355601949
+     },
+     "directional_macro_f1_up_down": 0.2071058804837877,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6267754928980284
+    },
+    "menon_tau1": {
+     "accuracy": 0.5560484806309441,
+     "macro_f1": 0.4474240329070711,
+     "mcc": 0.2164972955616789,
+     "per_class": {
+      "up": {
+       "precision": 0.2623835528429168,
+       "recall": 0.39333525955889437,
+       "f1": 0.3147834129798058,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.8234119882155345,
+       "recall": 0.6123784171188696,
+       "f1": 0.7023862648847969,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.2553533816990405,
+       "recall": 0.44727403156384504,
+       "f1": 0.3251024208566108,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       8168,
+       6789,
+       5809
+      ],
+      [
+       18213,
+       59811,
+       19646
+      ],
+      [
+       4749,
+       6038,
+       8729
+      ]
+     ],
+     "pred_share": {
+      "up": 0.22565819995360706,
+      "stationary": 0.5265454650893064,
+      "down": 0.24779633495708653
+     },
+     "directional_macro_f1_up_down": 0.3199429169182083,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6154434529229649
+    },
+    "menon_tau_tuned": {
+     "accuracy": 0.6350832173509626,
+     "macro_f1": 0.46054902293348426,
+     "mcc": 0.2184207906747068,
+     "per_class": {
+      "up": {
+       "precision": 0.2950029222676797,
+       "recall": 0.291678705576423,
+       "f1": 0.2933313961935203,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.789744398863995,
+       "recall": 0.7687212040544691,
+       "f1": 0.7790910034243022,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.28961968680089484,
+       "recall": 0.3316765730682517,
+       "f1": 0.3092246691826303,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       6057,
+       10493,
+       4216
+      ],
+      [
+       10928,
+       75081,
+       11661
+      ],
+      [
+       3547,
+       9496,
+       6473
+      ]
+     ],
+     "pred_share": {
+      "up": 0.14883437717466946,
+      "stationary": 0.6891527487821851,
+      "down": 0.16201287404314543
+     },
+     "directional_macro_f1_up_down": 0.3012780326880753,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6174542945843394,
+     "tau": 0.6
+    },
+    "free_bias": {
+     "accuracy": 0.6401574460681977,
+     "macro_f1": 0.4602754891015164,
+     "mcc": 0.21835343361651594,
+     "per_class": {
+      "up": {
+       "precision": 0.2978637238027741,
+       "recall": 0.2833477800250409,
+       "f1": 0.29042448173741364,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.7876379965028815,
+       "recall": 0.7794204975939387,
+       "f1": 0.7835077011748601,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.2924305007657679,
+       "recall": 0.32286329165812666,
+       "f1": 0.3068942843922753,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       5884,
+       10770,
+       4112
+      ],
+      [
+       10410,
+       76126,
+       11134
+      ],
+      [
+       3460,
+       9755,
+       6301
+      ]
+     ],
+     "pred_share": {
+      "up": 0.14319473440037114,
+      "stationary": 0.7006132567849687,
+      "down": 0.15619200881466017
+     },
+     "directional_macro_f1_up_down": 0.29865938306484446,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6167434327073948,
+     "b_up": 0.65,
+     "b_down": 0.65
+    }
+   },
+   "cross_fit_val": {
+    "menon_tau_tuned": [
+     {
+      "tau": 0.55,
+      "heldout_macro_f1": 0.4464516783163461,
+      "heldout_argmax_macro_f1": 0.3714120666857599
+     },
+     {
+      "tau": 0.8,
+      "heldout_macro_f1": 0.4325924096666897,
+      "heldout_argmax_macro_f1": 0.41074656799404713
+     }
+    ],
+    "free_bias": [
+     {
+      "b_up": 0.65,
+      "b_down": 0.65,
+      "heldout_macro_f1": 0.44678720521717064,
+      "heldout_argmax_macro_f1": 0.3714120666857599
+     },
+     {
+      "b_up": 0.9,
+      "b_down": 0.9,
+      "heldout_macro_f1": 0.4325553787253346,
+      "heldout_argmax_macro_f1": 0.41074656799404713
+     }
+    ]
+   }
+  },
+  "mingru_no_mlp": {
+   "checkpoint_epoch": 9,
+   "val": {
+    "argmax": {
+     "accuracy": 0.5899024483030353,
+     "macro_f1": 0.3969635574567589,
+     "mcc": 0.17097252891683862,
+     "per_class": {
+      "up": {
+       "precision": 0.41594827586206895,
+       "recall": 0.12506480041472265,
+       "f1": 0.19230769230769232,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6311268483000557,
+       "recall": 0.8961407755691075,
+       "f1": 0.7406409911123081,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.37537688442211053,
+       "recall": 0.19647553918990004,
+       "f1": 0.25794198895027626,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       965,
+       5704,
+       1047
+      ],
+      [
+       792,
+       19250,
+       1439
+      ],
+      [
+       563,
+       5547,
+       1494
+      ]
+     ],
+     "pred_share": {
+      "up": 0.06304176516942474,
+      "stationary": 0.8288089997554414,
+      "down": 0.10814923507513383
+     },
+     "directional_macro_f1_up_down": 0.2251248406289843,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6043253870729909
+    },
+    "menon_tau1": {
+     "accuracy": 0.4620526616124562,
+     "macro_f1": 0.4374392755245837,
+     "mcc": 0.19956301426216264,
+     "per_class": {
+      "up": {
+       "precision": 0.32709139018929373,
+       "recall": 0.41653706583722133,
+       "f1": 0.3664348420932619,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.7432453416149069,
+       "recall": 0.44564964387132816,
+       "f1": 0.5572014784203021,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.29918410783965943,
+       "recall": 0.5545765386638611,
+       "f1": 0.3886815060601871,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       3214,
+       1703,
+       2799
+      ],
+      [
+       4829,
+       9573,
+       7079
+      ],
+      [
+       1783,
+       1604,
+       4217
+      ]
+     ],
+     "pred_share": {
+      "up": 0.2670036140322274,
+      "stationary": 0.3499904893888753,
+      "down": 0.38300589657889733
+     },
+     "directional_macro_f1_up_down": 0.3775581740767245,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.618579871805544
+    },
+    "menon_tau_tuned": {
+     "accuracy": 0.5449580174451781,
+     "macro_f1": 0.4618775015859716,
+     "mcc": 0.21082451007896522,
+     "per_class": {
+      "up": {
+       "precision": 0.368370607028754,
+       "recall": 0.2988595127008813,
+       "f1": 0.3299942759015455,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6900316680058609,
+       "recall": 0.6796238536380987,
+       "f1": 0.6847882170833529,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.3356777493606138,
+       "recall": 0.41425565491846394,
+       "f1": 0.37085001177301624,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2306,
+       3362,
+       2048
+      ],
+      [
+       2696,
+       14599,
+       4186
+      ],
+      [
+       1258,
+       3196,
+       3150
+      ]
+     ],
+     "pred_share": {
+      "up": 0.17010407325887883,
+      "stationary": 0.5749028559006548,
+      "down": 0.2549930708404663
+     },
+     "directional_macro_f1_up_down": 0.3504221438372809,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6226888838164802,
+     "tau": 0.55
+    },
+    "free_bias": {
+     "accuracy": 0.5405559631531752,
+     "macro_f1": 0.46400809962444933,
+     "mcc": 0.21124940605804277,
+     "per_class": {
+      "up": {
+       "precision": 0.35455349248452694,
+       "recall": 0.36378952825298083,
+       "f1": 0.3591121345870914,
+       "support": 7716
+      },
+      "stationary": {
+       "precision": 0.6945891978765889,
+       "recall": 0.6639355709696941,
+       "f1": 0.6789165516256486,
+       "support": 21481
+      },
+      "down": {
+       "precision": 0.33816309424021074,
+       "recall": 0.371383482377696,
+       "f1": 0.353995612660608,
+       "support": 7604
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2807,
+       3143,
+       1766
+      ],
+      [
+       3458,
+       14262,
+       3761
+      ],
+      [
+       1652,
+       3128,
+       2824
+      ]
+     ],
+     "pred_share": {
+      "up": 0.21513002364066194,
+      "stationary": 0.557946794924051,
+      "down": 0.22692318143528709
+     },
+     "directional_macro_f1_up_down": 0.3565538736238497,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.622278704829263,
+     "b_up": 0.75,
+     "b_down": 0.6
+    }
+   },
+   "test": {
+    "argmax": {
+     "accuracy": 0.7102687891440501,
+     "macro_f1": 0.40942741333733473,
+     "mcc": 0.20318662503376347,
+     "per_class": {
+      "up": {
+       "precision": 0.4085439229843562,
+       "recall": 0.09809303669459694,
+       "f1": 0.1582013047530289,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.7468747479635455,
+       "recall": 0.9481417016484079,
+       "f1": 0.8355589641793738,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.37221479500891264,
+       "recall": 0.1711928673908588,
+       "f1": 0.2345219710796013,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       2037,
+       16343,
+       2386
+      ],
+      [
+       1816,
+       92605,
+       3249
+      ],
+      [
+       1133,
+       15042,
+       3341
+      ]
+     ],
+     "pred_share": {
+      "up": 0.03614300626304802,
+      "stationary": 0.8987908837856646,
+      "down": 0.0650661099512874
+     },
+     "directional_macro_f1_up_down": 0.1963616379163151,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6044734180060695
+    },
+    "menon_tau1": {
+     "accuracy": 0.5669435745766643,
+     "macro_f1": 0.46073089361489344,
+     "mcc": 0.24737980683435623,
+     "per_class": {
+      "up": {
+       "precision": 0.2836277173913043,
+       "recall": 0.36188962727535395,
+       "f1": 0.3180144725149168,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.8435341748035247,
+       "recall": 0.6165045561584929,
+       "f1": 0.7123683105298338,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.26157262995034064,
+       "recall": 0.5370977659356425,
+       "f1": 0.3518098977999295,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       7515,
+       6059,
+       7192
+      ],
+      [
+       15057,
+       60214,
+       22399
+      ],
+      [
+       3924,
+       5110,
+       10482
+      ]
+     ],
+     "pred_share": {
+      "up": 0.19206680584551147,
+      "stationary": 0.5174480978891208,
+      "down": 0.29048509626536767
+     },
+     "directional_macro_f1_up_down": 0.33491218515742316,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6181774465015629
+    },
+    "menon_tau_tuned": {
+     "accuracy": 0.6614402110879146,
+     "macro_f1": 0.47363690516722873,
+     "mcc": 0.2494852005169102,
+     "per_class": {
+      "up": {
+       "precision": 0.3347051679935231,
+       "recall": 0.23890012520466147,
+       "f1": 0.27880184331797236,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.7959031281533804,
+       "recall": 0.8075560561073001,
+       "f1": 0.8016872490725212,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.3084477736163129,
+       "recall": 0.3797909407665505,
+       "f1": 0.3404216231111928,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       4961,
+       10757,
+       5048
+      ],
+      [
+       7226,
+       78874,
+       11570
+      ],
+      [
+       2635,
+       9469,
+       7412
+      ]
+     ],
+     "pred_share": {
+      "up": 0.10744316863836696,
+      "stationary": 0.7183658083971236,
+      "down": 0.1741910229645094
+     },
+     "directional_macro_f1_up_down": 0.3096117332145826,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.6169226166733147,
+     "tau": 0.55
+    },
+    "free_bias": {
+     "accuracy": 0.6557860705172813,
+     "macro_f1": 0.4775267304134801,
+     "mcc": 0.24966692706796867,
+     "per_class": {
+      "up": {
+       "precision": 0.3184821017053311,
+       "recall": 0.29947991909852645,
+       "f1": 0.3086888541433996,
+       "support": 20766
+      },
+      "stationary": {
+       "precision": 0.7991509356194872,
+       "recall": 0.794061636121634,
+       "f1": 0.7965981573352232,
+       "support": 97670
+      },
+      "down": {
+       "precision": 0.31304673246947656,
+       "recall": 0.3428981348637016,
+       "f1": 0.32729317976181743,
+       "support": 19516
+      }
+     },
+     "confusion_rows_true_cols_pred": [
+      [
+       6219,
+       10175,
+       4372
+      ],
+      [
+       9801,
+       77556,
+       10313
+      ],
+      [
+       3507,
+       9317,
+       6692
+      ]
+     ],
+     "pred_share": {
+      "up": 0.1415492345163535,
+      "stationary": 0.7034910693574576,
+      "down": 0.15495969612618882
+     },
+     "directional_macro_f1_up_down": 0.3179910169526085,
+     "sign_accuracy_when_predicting_move_on_true_moves": 0.621019721019721,
+     "b_up": 0.75,
+     "b_down": 0.6
+    }
+   },
+   "cross_fit_val": {
+    "menon_tau_tuned": [
+     {
+      "tau": 0.5,
+      "heldout_macro_f1": 0.44349326805433975,
+      "heldout_argmax_macro_f1": 0.3640096431896302
+     },
+     {
+      "tau": 0.7,
+      "heldout_macro_f1": 0.4429165383196458,
+      "heldout_argmax_macro_f1": 0.4020920640382955
+     }
+    ],
+    "free_bias": [
+     {
+      "b_up": 0.55,
+      "b_down": 0.5,
+      "heldout_macro_f1": 0.441714335765623,
+      "heldout_argmax_macro_f1": 0.3640096431896302
+     },
+     {
+      "b_up": 0.8,
+      "b_down": 0.7,
+      "heldout_macro_f1": 0.4487040893440179,
+      "heldout_argmax_macro_f1": 0.4020920640382955
+     }
+    ]
+   }
+  }
+ },
+ "persistence": {
+  "val": {
+   "accuracy": 0.6058802749925274,
+   "macro_f1": 0.46077999331690056,
+   "mcc": 0.24319453111865022,
+   "per_class": {
+    "up": {
+     "precision": 0.4054621848739496,
+     "recall": 0.2501296008294453,
+     "f1": 0.30939403655017633,
+     "support": 7716
+    },
+    "stationary": {
+     "precision": 0.6725246620387285,
+     "recall": 0.8568967925143149,
+     "f1": 0.7535976745614215,
+     "support": 21481
+    },
+    "down": {
+     "precision": 0.4196103618068936,
+     "recall": 0.2577590741714887,
+     "f1": 0.3193482688391039,
+     "support": 7604
+    }
+   },
+   "confusion_rows_true_cols_pred": [
+    [
+     1930,
+     4625,
+     1161
+    ],
+    [
+     1524,
+     18407,
+     1550
+    ],
+    [
+     1306,
+     4338,
+     1960
+    ]
+   ],
+   "pred_share": {
+    "up": 0.1293443112958887,
+    "stationary": 0.74372978995136,
+    "down": 0.1269258987527513
+   },
+   "directional_macro_f1_up_down": 0.3143711526946401,
+   "sign_accuracy_when_predicting_move_on_true_moves": 0.6119238634576057
+  },
+  "test": {
+   "accuracy": 0.7198083391324519,
+   "macro_f1": 0.48947204740921957,
+   "mcc": 0.3000141705652046,
+   "per_class": {
+    "up": {
+     "precision": 0.4125759700794764,
+     "recall": 0.25498410863912163,
+     "f1": 0.3151785714285714,
+     "support": 20766
+    },
+    "stationary": {
+     "precision": 0.7885324630528802,
+     "recall": 0.9128391522473636,
+     "f1": 0.8461447206707887,
+     "support": 97670
+    },
+    "down": {
+     "precision": 0.40220728570243136,
+     "recall": 0.24836031973765116,
+     "f1": 0.30709285012829857,
+     "support": 19516
+    }
+   },
+   "confusion_rows_true_cols_pred": [
+    [
+     5295,
+     12346,
+     3125
+    ],
+    [
+     4434,
+     89157,
+     4079
+    ],
+    [
+     3105,
+     11564,
+     4847
+    ]
+   ],
+   "pred_share": {
+    "up": 0.09303235908141963,
+    "stationary": 0.8196111691022965,
+    "down": 0.08735647181628392
+   },
+   "directional_macro_f1_up_down": 0.311135710778435,
+   "sign_accuracy_when_predicting_move_on_true_moves": 0.6194722697288053
+  }
+ }
+}

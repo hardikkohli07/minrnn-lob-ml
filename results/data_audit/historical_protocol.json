@@ -1,0 +1,189 @@
+{
+ "definition": {
+  "train": "Train_CF_7 rows [0, 203800)",
+  "val": "Train_CF_7 rows [203800, 254750)",
+  "test": "Test_CF_7 + Test_CF_8 + Test_CF_9 concatenated",
+  "window": 100,
+  "stride": 1,
+  "label_index": "window end row (t = start + 99)",
+  "gap_between_train_and_val": 0,
+  "purge": "none",
+  "normalisation": "z-score fitted on train rows [0, n_tr) (all rows)",
+  "class_weights": "none",
+  "code": "minrnn/data.py:load_fi2010, train.py"
+ },
+ "per_horizon": {
+  "10": {
+   "n_windows": {
+    "train": 203701,
+    "val": 50851,
+    "test": 139488
+   },
+   "label_support_crossing": {
+    "empirical": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "nominal": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "conservative": {
+     "support_rows": 10,
+     "train_labels_whose_support_reaches_validation_rows": 10,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 10
+    }
+   }
+  },
+  "20": {
+   "n_windows": {
+    "train": 203701,
+    "val": 50851,
+    "test": 139488
+   },
+   "label_support_crossing": {
+    "empirical": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "nominal": {
+     "support_rows": 2,
+     "train_labels_whose_support_reaches_validation_rows": 2,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 2
+    },
+    "conservative": {
+     "support_rows": 20,
+     "train_labels_whose_support_reaches_validation_rows": 20,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 20
+    }
+   }
+  },
+  "30": {
+   "n_windows": {
+    "train": 203701,
+    "val": 50851,
+    "test": 139488
+   },
+   "label_support_crossing": {
+    "empirical": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "nominal": {
+     "support_rows": 3,
+     "train_labels_whose_support_reaches_validation_rows": 3,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 3
+    },
+    "conservative": {
+     "support_rows": 30,
+     "train_labels_whose_support_reaches_validation_rows": 30,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 30
+    }
+   }
+  },
+  "50": {
+   "n_windows": {
+    "train": 203701,
+    "val": 50851,
+    "test": 139488
+   },
+   "label_support_crossing": {
+    "empirical": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "nominal": {
+     "support_rows": 5,
+     "train_labels_whose_support_reaches_validation_rows": 5,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 5
+    },
+    "conservative": {
+     "support_rows": 50,
+     "train_labels_whose_support_reaches_validation_rows": 50,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 50
+    }
+   }
+  },
+  "100": {
+   "n_windows": {
+    "train": 203701,
+    "val": 50851,
+    "test": 139488
+   },
+   "label_support_crossing": {
+    "empirical": {
+     "support_rows": 1,
+     "train_labels_whose_support_reaches_validation_rows": 1,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 1
+    },
+    "nominal": {
+     "support_rows": 10,
+     "train_labels_whose_support_reaches_validation_rows": 10,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 10
+    },
+    "conservative": {
+     "support_rows": 100,
+     "train_labels_whose_support_reaches_validation_rows": 100,
+     "val_labels_whose_support_passes_end_of_Train_CF_7": 100
+    }
+   }
+  }
+ },
+ "boundary_crossings": {
+  "train_windows_crossing_candidate_stock_breaks": 495,
+  "val_windows_crossing_candidate_stock_breaks": 0,
+  "test_windows_crossing_day_file_boundaries (confirmed)": 198,
+  "test_windows_crossing_candidate_stock_breaks": 1188,
+  "test_windows_crossing_any": 1386,
+  "train_windows_crossing_train_val_boundary": 0,
+  "val_windows_crossing_into_test": 0,
+  "windows_crossing_unknown_day_boundaries_inside_Train_CF_7": "UNKNOWN (up to 99 per boundary; 30 internal day boundaries expected: 5 stocks x 6)"
+ },
+ "boundary_crossings_exact": {
+  "train_windows_crossing_stock_or_day_boundaries": 3069,
+  "val_windows_crossing_stock_or_day_boundaries": 297,
+  "test_windows_crossing_stock_or_day_boundaries": 1386,
+  "train_val_cut_row": 203800,
+  "train_val_cut_lies_inside": [
+   {
+    "stock": 4,
+    "day": 4,
+    "start": 200060,
+    "end": 211124
+   }
+  ],
+  "validation_segments": [
+   {
+    "stock": 4,
+    "day": 4,
+    "start": 203800,
+    "end": 211124
+   },
+   {
+    "stock": 4,
+    "day": 5,
+    "start": 211124,
+    "end": 223827
+   },
+   {
+    "stock": 4,
+    "day": 6,
+    "start": 223827,
+    "end": 241859
+   },
+   {
+    "stock": 4,
+    "day": 7,
+    "start": 241859,
+    "end": 254750
+   }
+  ],
+  "note": "day-10 stock boundaries heuristic; all others exact"
+ },
+ "label_support_note": "support rows per purge mode: empirical = 1 (audit), nominal = k = 1/2/3/5/10, conservative = 10k; see label_support_analysis.json"
+}

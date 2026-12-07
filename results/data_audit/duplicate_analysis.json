@@ -1,0 +1,117 @@
+{
+ "row_level": {
+  "total_rows": 394337,
+  "distinct_rows": 355765,
+  "Train_Dst_NoAuction_DecPre_CF_7": {
+   "rows": 254750,
+   "distinct": 229976,
+   "rows_in_duplicate_groups": 35816,
+   "adjacent_repeats (row t == row t-1)": 16473,
+   "extra_copies_non_adjacent": 8301
+  },
+  "Test_Dst_NoAuction_DecPre_CF_7": {
+   "rows": 55478,
+   "distinct": 49736,
+   "rows_in_duplicate_groups": 9250,
+   "adjacent_repeats (row t == row t-1)": 2642,
+   "extra_copies_non_adjacent": 3100
+  },
+  "Test_Dst_NoAuction_DecPre_CF_8": {
+   "rows": 52172,
+   "distinct": 46688,
+   "rows_in_duplicate_groups": 8740,
+   "adjacent_repeats (row t == row t-1)": 2909,
+   "extra_copies_non_adjacent": 2575
+  },
+  "Test_Dst_NoAuction_DecPre_CF_9": {
+   "rows": 31937,
+   "distinct": 29365,
+   "rows_in_duplicate_groups": 4209,
+   "adjacent_repeats (row t == row t-1)": 1616,
+   "extra_copies_non_adjacent": 956
+  },
+  "train&val": {
+   "distinct_rows_shared": 0,
+   "train_rows_with_a_copy_in_val": 0,
+   "val_rows_with_a_copy_in_train": 0
+  },
+  "train&test": {
+   "distinct_rows_shared": 0,
+   "train_rows_with_a_copy_in_test": 0,
+   "test_rows_with_a_copy_in_train": 0
+  },
+  "val&test": {
+   "distinct_rows_shared": 0,
+   "val_rows_with_a_copy_in_test": 0,
+   "test_rows_with_a_copy_in_val": 0
+  }
+ },
+ "window_level": {
+  "train": {
+   "windows": 203701,
+   "distinct_windows": 203701,
+   "windows_in_duplicate_groups": 0
+  },
+  "val": {
+   "windows": 50851,
+   "distinct_windows": 50851,
+   "windows_in_duplicate_groups": 0
+  },
+  "test": {
+   "windows": 139488,
+   "distinct_windows": 139488,
+   "windows_in_duplicate_groups": 0
+  },
+  "train&val": {
+   "shared_window_hashes": 0,
+   "exactly_verified": 0
+  },
+  "train&test": {
+   "shared_window_hashes": 0,
+   "exactly_verified": 0
+  },
+  "val&test": {
+   "shared_window_hashes": 0,
+   "exactly_verified": 0
+  }
+ },
+ "cross_file_runs": {
+  "Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_7": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  },
+  "Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_8": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  },
+  "Train_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_9": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  },
+  "Test_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_8": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  },
+  "Test_Dst_NoAuction_DecPre_CF_7 vs Test_Dst_NoAuction_DecPre_CF_9": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  },
+  "Test_Dst_NoAuction_DecPre_CF_8 vs Test_Dst_NoAuction_DecPre_CF_9": {
+   "distinct_rows_shared": 0,
+   "longest_consecutive_shared_run": 0,
+   "run_start_a": -1,
+   "run_start_b": -1
+  }
+ },
+ "note": "Identity = exact float32 bytes of the 40 LOB inputs (what the loader sees; z-scoring is a per-feature bijection so duplicates are preserved). Isolated repeats are expected (the visible 10-level book can be unchanged across 10 events). A copied block of source observations would appear as a long run of consecutive shared rows and as shared 100-row windows."
+}

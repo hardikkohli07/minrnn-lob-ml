@@ -1,0 +1,277 @@
+{
+ "tag": "mingru_F2_T20",
+ "model": "mingru",
+ "horizon": 10,
+ "seed": 0,
+ "params": 51459,
+ "best_val_f1": -0.6866951439679374,
+ "select_by": "val_nll",
+ "train_sec": 1377.290270805359,
+ "test": null,
+ "best_val": {
+  "loss": 0.6866951439679374,
+  "accuracy": 0.743811309475286,
+  "precision": 0.5343758998031345,
+  "recall": 0.3398396821782543,
+  "f1": 0.2992637699846084,
+  "mcc": 0.062175434075196254,
+  "per_class": {
+   "labels": [
+    "up",
+    "stationary",
+    "down"
+   ],
+   "precision": [
+    0.42857142857142855,
+    0.7459848422665463,
+    0.42857142857142855
+   ],
+   "recall": [
+    0.012575979878432194,
+    0.9966734902763562,
+    0.010269576379974325
+   ],
+   "f1": [
+    0.02443494196701283,
+    0.8532978640169001,
+    0.020058503969912243
+   ],
+   "support": [
+    4771,
+    27356,
+    4674
+   ]
+  },
+  "confusion": [
+   [
+    60,
+    4682,
+    29
+   ],
+   [
+    56,
+    27265,
+    35
+   ],
+   [
+    24,
+    4602,
+    48
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 837,
+   "train_loss": 0.7559609933609696,
+   "val_loss": 0.7084325003282541,
+   "val_acc": 0.7432134996331622,
+   "val_f1": 0.2864878113367164,
+   "epoch_sec": 94.87293004989624
+  },
+  {
+   "epoch": 2,
+   "step": 1674,
+   "train_loss": 0.6778684880433159,
+   "val_loss": 0.7017618947785683,
+   "val_acc": 0.7432678459824461,
+   "val_f1": 0.28873825224789057,
+   "epoch_sec": 90.74594902992249
+  },
+  {
+   "epoch": 3,
+   "step": 2511,
+   "train_loss": 0.6706917036421084,
+   "val_loss": 0.6939074383951757,
+   "val_acc": 0.7434037118556561,
+   "val_f1": 0.28594452821449223,
+   "epoch_sec": 94.13734722137451
+  },
+  {
+   "epoch": 4,
+   "step": 3348,
+   "train_loss": 0.6673298843814357,
+   "val_loss": 0.690074967611115,
+   "val_acc": 0.7434308850302981,
+   "val_f1": 0.28651013994527547,
+   "epoch_sec": 89.25296306610107
+  },
+  {
+   "epoch": 5,
+   "step": 4185,
+   "train_loss": 0.6652248685167135,
+   "val_loss": 0.687851978357044,
+   "val_acc": 0.74345805820494,
+   "val_f1": 0.2908544025039852,
+   "epoch_sec": 100.11866593360901
+  },
+  {
+   "epoch": 6,
+   "step": 5022,
+   "train_loss": 0.663860387078943,
+   "val_loss": 0.6881040533367491,
+   "val_acc": 0.744110214396348,
+   "val_f1": 0.29772631915365644,
+   "epoch_sec": 90.92510390281677
+  },
+  {
+   "epoch": 7,
+   "step": 5859,
+   "train_loss": 0.6618357558929918,
+   "val_loss": 0.6928791815177089,
+   "val_acc": 0.7431863264585201,
+   "val_f1": 0.31416985408232984,
+   "epoch_sec": 82.0773720741272
+  },
+  {
+   "epoch": 8,
+   "step": 6696,
+   "train_loss": 0.6609314897202977,
+   "val_loss": 0.6868879252363005,
+   "val_acc": 0.74400152169778,
+   "val_f1": 0.2983900452382465,
+   "epoch_sec": 81.39631509780884
+  },
+  {
+   "epoch": 9,
+   "step": 7533,
+   "train_loss": 0.6594707514747878,
+   "val_loss": 0.6875789256002725,
+   "val_acc": 0.743784136300644,
+   "val_f1": 0.29897707160281994,
+   "epoch_sec": 78.49560785293579
+  },
+  {
+   "epoch": 10,
+   "step": 8370,
+   "train_loss": 0.6577751688111603,
+   "val_loss": 0.6912781111666251,
+   "val_acc": 0.74345805820494,
+   "val_f1": 0.28771802603516045,
+   "epoch_sec": 83.86393213272095
+  },
+  {
+   "epoch": 11,
+   "step": 9207,
+   "train_loss": 0.6565783972430289,
+   "val_loss": 0.6866951439679374,
+   "val_acc": 0.743811309475286,
+   "val_f1": 0.2992637699846084,
+   "epoch_sec": 76.96500301361084
+  },
+  {
+   "epoch": 12,
+   "step": 10044,
+   "train_loss": 0.6548378618738397,
+   "val_loss": 0.6889313391792279,
+   "val_acc": 0.743675443602076,
+   "val_f1": 0.29134124141864454,
+   "epoch_sec": 85.87308168411255
+  },
+  {
+   "epoch": 13,
+   "step": 10881,
+   "train_loss": 0.65355608173122,
+   "val_loss": 0.6873389876623173,
+   "val_acc": 0.744028694872422,
+   "val_f1": 0.30265417317911264,
+   "epoch_sec": 79.9289038181305
+  },
+  {
+   "epoch": 14,
+   "step": 11718,
+   "train_loss": 0.6519023305823076,
+   "val_loss": 0.6891112884863968,
+   "val_acc": 0.74400152169778,
+   "val_f1": 0.30078048965287535,
+   "epoch_sec": 78.41512823104858
+  },
+  {
+   "epoch": 15,
+   "step": 12555,
+   "train_loss": 0.6505543744661925,
+   "val_loss": 0.6907174214666063,
+   "val_acc": 0.744028694872422,
+   "val_f1": 0.29975809288095484,
+   "epoch_sec": 80.8158700466156
+  },
+  {
+   "epoch": 16,
+   "step": 13392,
+   "train_loss": 0.64935104268728,
+   "val_loss": 0.6896327848956104,
+   "val_acc": 0.74372978995136,
+   "val_f1": 0.3058681340366114,
+   "epoch_sec": 85.59077024459839
+  }
+ ],
+ "loss": "ce",
+ "class_weights": null,
+ "logit_adjust_offset": null,
+ "train_prior": [
+  0.12140528827743376,
+  0.7562133990865533,
+  0.12238131263601297
+ ],
+ "args": {
+  "model": "mingru",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": "f2",
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "protocol": "days6_7_8-10",
+  "label_alignment": "forward",
+  "loss": "ce",
+  "la_tau": 1.0,
+  "select_by": "val_nll",
+  "use_last_rows": 20,
+  "mlp_rows": 1,
+  "mlp_hidden": 128,
+  "no_test": true,
+  "purge": "conservative",
+  "day_segments": "data_official/day_segments.json",
+  "no_progress": false,
+  "out_dir": "results/features_neural_k10_s0",
+  "tag": "mingru_F2_T20",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": false,
+  "no_mlp": true,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "f2",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "protocol": "days6_7_8-10",
+ "label_alignment": "forward",
+ "purge_rows": 10,
+ "n_windows": {
+  "train": 214134,
+  "val": 36801,
+  "test": 137952
+ },
+ "checkpoint": "results/features_neural_k10_s0/mingru_F2_T20.pt"
+}

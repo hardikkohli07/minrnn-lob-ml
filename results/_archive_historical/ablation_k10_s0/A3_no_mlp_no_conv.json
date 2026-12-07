@@ -1,0 +1,202 @@
+{
+ "tag": "A3_no_mlp_no_conv",
+ "model": "minlstm",
+ "horizon": 10,
+ "seed": 0,
+ "params": 69635,
+ "best_val_f1": 0.5501117844681891,
+ "train_sec": 1137.4898257255554,
+ "test": {
+  "loss": 0.5823918313273434,
+  "accuracy": 0.7853148657949071,
+  "precision": 0.6997559948704418,
+  "recall": 0.6173707707278311,
+  "f1": 0.6489711836808585,
+  "confusion": [
+   [
+    10179,
+    9720,
+    1228
+   ],
+   [
+    4586,
+    90403,
+    3613
+   ],
+   [
+    1564,
+    9235,
+    8960
+   ]
+  ]
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "step": 796,
+   "train_loss": 0.9346085806149176,
+   "val_loss": 0.900115985401129,
+   "val_acc": 0.6338125110617293,
+   "val_f1": 0.2587621924182713,
+   "epoch_sec": 127.72187495231628
+  },
+  {
+   "epoch": 2,
+   "step": 1592,
+   "train_loss": 0.7632896577977001,
+   "val_loss": 0.8706124123377152,
+   "val_acc": 0.6498790584255963,
+   "val_f1": 0.33219658318381756,
+   "epoch_sec": 115.89473414421082
+  },
+  {
+   "epoch": 3,
+   "step": 2388,
+   "train_loss": 0.7066452210060369,
+   "val_loss": 0.7722469819771013,
+   "val_acc": 0.6861418654500403,
+   "val_f1": 0.4888543000538745,
+   "epoch_sec": 128.01436185836792
+  },
+  {
+   "epoch": 4,
+   "step": 3184,
+   "train_loss": 0.6785029304199552,
+   "val_loss": 0.771568926533486,
+   "val_acc": 0.6868694814261274,
+   "val_f1": 0.5501117844681891,
+   "epoch_sec": 110.39517402648926
+  },
+  {
+   "epoch": 5,
+   "step": 3980,
+   "train_loss": 0.6602759723355482,
+   "val_loss": 0.7635071421323143,
+   "val_acc": 0.6896422882539183,
+   "val_f1": 0.5214340920815927,
+   "epoch_sec": 109.75258207321167
+  },
+  {
+   "epoch": 6,
+   "step": 4776,
+   "train_loss": 0.6463123967207224,
+   "val_loss": 0.7432115669623324,
+   "val_acc": 0.6982360228904053,
+   "val_f1": 0.5496292915726932,
+   "epoch_sec": 115.45531892776489
+  },
+  {
+   "epoch": 7,
+   "step": 5572,
+   "train_loss": 0.6358001459945863,
+   "val_loss": 0.7383991805659088,
+   "val_acc": 0.7035456529861753,
+   "val_f1": 0.5448128812643831,
+   "epoch_sec": 133.91633415222168
+  },
+  {
+   "epoch": 8,
+   "step": 6368,
+   "train_loss": 0.6254669884823774,
+   "val_loss": 0.7354081872477696,
+   "val_acc": 0.7018937680674913,
+   "val_f1": 0.5283585935244642,
+   "epoch_sec": 137.81389999389648
+  },
+  {
+   "epoch": 9,
+   "step": 7164,
+   "train_loss": 0.6167271183853009,
+   "val_loss": 0.732493463569385,
+   "val_acc": 0.7051582073115573,
+   "val_f1": 0.5322889224220108,
+   "epoch_sec": 128.11737298965454
+  }
+ ],
+ "args": {
+  "model": "minlstm",
+  "horizon": 10,
+  "data": "fi2010",
+  "levels": null,
+  "features": null,
+  "rec_dir": "recordings",
+  "symbols": null,
+  "stat_frac": 0.3333333333333333,
+  "init_from": null,
+  "seed": 0,
+  "data_dir": "data/fi2010",
+  "out_dir": "results/ablation_k10_s0",
+  "tag": "A3_no_mlp_no_conv",
+  "device": "mps",
+  "d_model": 64,
+  "layers": 2,
+  "expansion": 2,
+  "dropout": 0.1,
+  "no_conv": true,
+  "no_mlp": true,
+  "forget_bias": 0.0,
+  "window": 100,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "patience": 5,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "max_test_samples": null,
+  "threads": null,
+  "eval_mode": "parallel"
+ },
+ "levels": 10,
+ "features": "raw",
+ "data": "fi2010",
+ "label_thr": 0.002,
+ "checkpoint": "results/ablation_k10_s0/A3_no_mlp_no_conv.pt",
+ "ablation_extra": {
+  "per_class": {
+   "up": {
+    "precision": 0.623369465368363,
+    "recall": 0.4818005395938846,
+    "f1": 0.5435177274668945,
+    "support": 21127
+   },
+   "stationary": {
+    "precision": 0.8266702024543243,
+    "recall": 0.9168475284476988,
+    "f1": 0.8694268128486248,
+    "support": 98602
+   },
+   "down": {
+    "precision": 0.6492283167886385,
+    "recall": 0.45346424414191,
+    "f1": 0.533969010727056,
+    "support": 19759
+   }
+  },
+  "mcc": 0.4901124510472938,
+  "use_conv": false,
+  "use_mlp": false,
+  "params": 69635,
+  "macs_per_window": 6809792,
+  "macs_streaming_per_event": 68288,
+  "macs_last_step_pruned_window": 5998784,
+  "macs_by_group": {
+   "embed": 256000,
+   "mixer": 4915200,
+   "down": 1638400,
+   "head": 192
+  },
+  "storage_bytes": {
+   "fp32": 278540,
+   "int16": 139270,
+   "int8": 69635
+  },
+  "best_epoch": 4,
+  "epochs_completed": 9,
+  "early_stopped": true,
+  "train_sec": 1137.4898257255554,
+  "device": "mps",
+  "mps_fallback_mentions_in_log": 0
+ }
+}

@@ -1,0 +1,225 @@
+==============================================================================
+ENVIRONMENT
+  python 3.14.5  torch 2.14.1  numpy 2.5.4  sklearn 1.9.1  platform macOS-27.0-arm64-arm-64bit-Mach-O
+  mps built=True available=True
+  device used for MPS checks: mps
+==============================================================================
+DATA (FI-2010 NoAuction/DecPre, k=10, T=100, raw 40 features, historical loader)
+  train: raw rows=203,800 feats=40 windows=203,701 labels(up/stat/down)=[40908, 121903, 40890]  X finite=True
+  val  : raw rows=50,950 feats=40 windows=50,851 labels(up/stat/down)=[9280, 32228, 9343]  X finite=True
+  test : raw rows=139,587 feats=40 windows=139,488 labels(up/stat/down)=[21127, 98602, 19759]  X finite=True
+  [PASS] 40 input features
+  [PASS] normalisation constants finite
+  [PASS] train batch shape (8, 100, 40) == (8, 100, 40)
+  max |mean| of z-scored train features = 1.96e-07 (should be ~0)
+  NOTE: loader passes no segment ids -> windows may straddle stock/day/test-file boundaries;
+        last training labels look k events into the validation period (no gap). Historical
+        protocol kept unchanged on purpose (separate leakage audit in progress).
+==============================================================================
+A0 HISTORICAL CHECKPOINT RE-EVALUATION (results/main/minlstm_k10_s0.pt)
+  ckpt config: {'model': 'minlstm', 'd_model': 64, 'n_layers': 2, 'expansion': 2, 'dropout': 0.1, 'use_conv': True, 'use_mlp': True, 'levels': 10, 'feature_set': 'raw', 'window': 100, 'horizon': 10, 'n_features': 40}  epoch=11 val_f1=0.617861
+  [PASS] checkpoint normalisation constants == freshly fitted ones (data unchanged)
+  val : f1=0.617861 acc=0.726751   (json best_val_f1=0.617861)
+  test: f1=0.695892 acc=0.812163   (json f1=0.695892 acc=0.812163)
+  test confusion now : [[10999, 8728, 1400], [3484, 91536, 3582], [1335, 7672, 10752]]
+  test confusion json: [[10999, 8728, 1400], [3484, 91536, 3582], [1335, 7672, 10752]]
+  [PASS] val F1 reproduces within 0.1 pp
+  [PASS] test confusion reproduces (total abs cell difference = 0)
+==============================================================================
+A0_baseline: use_conv=True use_mlp=True
+  [PASS] trainable params 136,707 == expected 136,707
+LOBModel(
+  (embed): Linear(in_features=40, out_features=64, bias=True)
+  (blocks): ModuleList(
+    (0-1): 2 x Block(
+      (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (conv): CausalDepthwiseConv(
+        (conv): Conv1d(64, 64, kernel_size=(4,), stride=(1,), groups=64)
+      )
+      (mixer): MinLSTM(
+        (linear): Linear(in_features=64, out_features=384, bias=True)
+      )
+      (down): Linear(in_features=128, out_features=64, bias=True)
+      (drop): Dropout(p=0.1, inplace=False)
+      (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (mlp): Sequential(
+        (0): Linear(in_features=64, out_features=256, bias=True)
+        (1): GELU(approximate='none')
+        (2): Linear(in_features=256, out_features=64, bias=True)
+      )
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+  (head): Linear(in_features=64, out_features=3, bias=True)
+)
+  [PASS] conv parameters present=True
+  [PASS] mlp/norm2 parameters present=True
+  [PASS] block.conv is CausalDepthwiseConv
+  [PASS] block.use_mlp=True, has mlp attr=True
+  [PASS] block.conv is CausalDepthwiseConv
+  [PASS] block.use_mlp=True, has mlp attr=True
+  MACs/window (Linear+Conv1d, 100 events, head once) = 13,414,592
+      embed                             256,000
+      blocks.0.conv.conv                 25,600
+      blocks.0.mixer.linear           2,457,600
+      blocks.0.down                     819,200
+      blocks.0.mlp.0                  1,638,400
+      blocks.0.mlp.2                  1,638,400
+      blocks.1.conv.conv                 25,600
+      blocks.1.mixer.linear           2,457,600
+      blocks.1.down                     819,200
+      blocks.1.mlp.0                  1,638,400
+      blocks.1.mlp.2                  1,638,400
+      head                                  192
+  [PASS] [cpu] in (8,100,40) -> out (8, 3), loss 1.2111 finite
+  [PASS] [cpu] all 34 parameter grads exist and are finite
+  [PASS] [mps] in (8,100,40) -> out (8, 3), loss 1.0805 finite
+  [PASS] [mps] all 34 parameter grads exist and are finite
+  [PASS] [real data batch] logits finite
+  [PASS] [cpu float64] eval max|parallel - sequential| logits = 4.44e-15 (< 1e-09)
+  [PASS] [mps float32] eval max|parallel - sequential| logits = 3.34e-06 (< 0.0001)
+  [PASS] [trained A0, mps] max|parallel - sequential| = 1.76e-05
+==============================================================================
+A1_no_mlp: use_conv=True use_mlp=False
+  [PASS] trainable params 70,275 == expected 70,275
+LOBModel(
+  (embed): Linear(in_features=40, out_features=64, bias=True)
+  (blocks): ModuleList(
+    (0-1): 2 x Block(
+      (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (conv): CausalDepthwiseConv(
+        (conv): Conv1d(64, 64, kernel_size=(4,), stride=(1,), groups=64)
+      )
+      (mixer): MinLSTM(
+        (linear): Linear(in_features=64, out_features=384, bias=True)
+      )
+      (down): Linear(in_features=128, out_features=64, bias=True)
+      (drop): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+  (head): Linear(in_features=64, out_features=3, bias=True)
+)
+  [PASS] conv parameters present=True
+  [PASS] mlp/norm2 parameters present=False
+  [PASS] block.conv is CausalDepthwiseConv
+  [PASS] block.use_mlp=False, has mlp attr=False
+  [PASS] block.conv is CausalDepthwiseConv
+  [PASS] block.use_mlp=False, has mlp attr=False
+  MACs/window (Linear+Conv1d, 100 events, head once) = 6,860,992
+      embed                             256,000
+      blocks.0.conv.conv                 25,600
+      blocks.0.mixer.linear           2,457,600
+      blocks.0.down                     819,200
+      blocks.1.conv.conv                 25,600
+      blocks.1.mixer.linear           2,457,600
+      blocks.1.down                     819,200
+      head                                  192
+  [PASS] [cpu] in (8,100,40) -> out (8, 3), loss 1.2808 finite
+  [PASS] [cpu] all 22 parameter grads exist and are finite
+  [PASS] [mps] in (8,100,40) -> out (8, 3), loss 1.1485 finite
+  [PASS] [mps] all 22 parameter grads exist and are finite
+  [PASS] [real data batch] logits finite
+  [PASS] [cpu float64] eval max|parallel - sequential| logits = 3.77e-15 (< 1e-09)
+  [PASS] [mps float32] eval max|parallel - sequential| logits = 2.74e-06 (< 0.0001)
+==============================================================================
+A2_no_conv: use_conv=False use_mlp=True
+  [PASS] trainable params 136,067 == expected 136,067
+LOBModel(
+  (embed): Linear(in_features=40, out_features=64, bias=True)
+  (blocks): ModuleList(
+    (0-1): 2 x Block(
+      (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (conv): Identity()
+      (mixer): MinLSTM(
+        (linear): Linear(in_features=64, out_features=384, bias=True)
+      )
+      (down): Linear(in_features=128, out_features=64, bias=True)
+      (drop): Dropout(p=0.1, inplace=False)
+      (norm2): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (mlp): Sequential(
+        (0): Linear(in_features=64, out_features=256, bias=True)
+        (1): GELU(approximate='none')
+        (2): Linear(in_features=256, out_features=64, bias=True)
+      )
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+  (head): Linear(in_features=64, out_features=3, bias=True)
+)
+  [PASS] conv parameters present=False
+  [PASS] mlp/norm2 parameters present=True
+  [PASS] block.conv is Identity
+  [PASS] block.use_mlp=True, has mlp attr=True
+  [PASS] block.conv is Identity
+  [PASS] block.use_mlp=True, has mlp attr=True
+  MACs/window (Linear+Conv1d, 100 events, head once) = 13,363,392
+      embed                             256,000
+      blocks.0.mixer.linear           2,457,600
+      blocks.0.down                     819,200
+      blocks.0.mlp.0                  1,638,400
+      blocks.0.mlp.2                  1,638,400
+      blocks.1.mixer.linear           2,457,600
+      blocks.1.down                     819,200
+      blocks.1.mlp.0                  1,638,400
+      blocks.1.mlp.2                  1,638,400
+      head                                  192
+  [PASS] [cpu] in (8,100,40) -> out (8, 3), loss 1.0570 finite
+  [PASS] [cpu] all 30 parameter grads exist and are finite
+  [PASS] [mps] in (8,100,40) -> out (8, 3), loss 1.0069 finite
+  [PASS] [mps] all 30 parameter grads exist and are finite
+  [PASS] [real data batch] logits finite
+  [PASS] [cpu float64] eval max|parallel - sequential| logits = 4.55e-15 (< 1e-09)
+  [PASS] [mps float32] eval max|parallel - sequential| logits = 4.35e-06 (< 0.0001)
+==============================================================================
+A3_no_mlp_no_conv: use_conv=False use_mlp=False
+  [PASS] trainable params 69,635 == expected 69,635
+LOBModel(
+  (embed): Linear(in_features=40, out_features=64, bias=True)
+  (blocks): ModuleList(
+    (0-1): 2 x Block(
+      (norm1): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+      (conv): Identity()
+      (mixer): MinLSTM(
+        (linear): Linear(in_features=64, out_features=384, bias=True)
+      )
+      (down): Linear(in_features=128, out_features=64, bias=True)
+      (drop): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True, bias=True)
+  (head): Linear(in_features=64, out_features=3, bias=True)
+)
+  [PASS] conv parameters present=False
+  [PASS] mlp/norm2 parameters present=False
+  [PASS] block.conv is Identity
+  [PASS] block.use_mlp=False, has mlp attr=False
+  [PASS] block.conv is Identity
+  [PASS] block.use_mlp=False, has mlp attr=False
+  MACs/window (Linear+Conv1d, 100 events, head once) = 6,809,792
+      embed                             256,000
+      blocks.0.mixer.linear           2,457,600
+      blocks.0.down                     819,200
+      blocks.1.mixer.linear           2,457,600
+      blocks.1.down                     819,200
+      head                                  192
+  [PASS] [cpu] in (8,100,40) -> out (8, 3), loss 1.3093 finite
+  [PASS] [cpu] all 18 parameter grads exist and are finite
+  [PASS] [mps] in (8,100,40) -> out (8, 3), loss 1.6873 finite
+  [PASS] [mps] all 18 parameter grads exist and are finite
+  [PASS] [real data batch] logits finite
+  [PASS] [cpu float64] eval max|parallel - sequential| logits = 6.77e-15 (< 1e-09)
+  [PASS] [mps float32] eval max|parallel - sequential| logits = 3.16e-06 (< 0.0001)
+==============================================================================
+OVERALL: ALL CHECKS PASSED
+==============================================================================
+SMOKE TEST (scratch dir outside results/, 2 epochs, 4096 train / 2048 val / 2048 test samples, MPS)
+  A1 --no-mlp, A2 --no-conv, A3 --no-mlp --no-conv: all three ran end-to-end (train -> val -> ckpt -> test -> json)
+  on device=mps with no MPS CPU-fallback warnings. Smoke metrics are meaningless (predict-majority after
+  ~32 steps) and are NOT results.
+==============================================================================
+POST-TRAINING CHECKPOINT CONSISTENCY (A1-A3 checkpoints vs their JSONs, test re-evaluated on mps)
+  [PASS] A1_no_mlp: ckpt epoch 15 val_f1 0.617306 | json best 15 0.617306 | test confusion re-eval == json: True | config {'model': 'minlstm', 'd_model': 64, 'n_layers': 2, 'expansion': 2, 'dropout': 0.1, 'use_conv': True, 'use_mlp': False, 'levels': 10, 'feature_set': 'raw', 'window': 100, 'horizon': 10, 'n_features': 40}
+  [PASS] A2_no_conv: ckpt epoch 17 val_f1 0.615612 | json best 17 0.615612 | test confusion re-eval == json: True | config {'model': 'minlstm', 'd_model': 64, 'n_layers': 2, 'expansion': 2, 'dropout': 0.1, 'use_conv': False, 'use_mlp': True, 'levels': 10, 'feature_set': 'raw', 'window': 100, 'horizon': 10, 'n_features': 40}
+  [PASS] A3_no_mlp_no_conv: ckpt epoch 4 val_f1 0.550112 | json best 4 0.550112 | test confusion re-eval == json: True | config {'model': 'minlstm', 'd_model': 64, 'n_layers': 2, 'expansion': 2, 'dropout': 0.1, 'use_conv': False, 'use_mlp': False, 'levels': 10, 'feature_set': 'raw', 'window': 100, 'horizon': 10, 'n_features': 40}
+  A3 determinism: interrupted attempt-1 checkpoint (epoch 4) vs final checkpoint (epoch 4): state dicts bit-identical = True

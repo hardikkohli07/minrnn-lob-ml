@@ -1,0 +1,23 @@
+# Commands for results/ablation_k10_s0 (run from the repository root, "/Users/hardikkohli/Downloads/minrnn_lob 2")
+# A0 is NOT retrained: it is the historical run results/main/minlstm_k10_s0.{json,pt}, produced by
+#   python run_all.py main  (-> train.py --tag minlstm_k10_s0 --out-dir results/main --model minlstm --horizon 10 --seed 0 --epochs 20, device mps)
+.venv/bin/python scripts/ablation/verify.py | tee results/ablation_k10_s0/verification.log
+caffeinate -is scripts/ablation/run_ablation.sh      # driver; exact per-run commands are appended below
+>> 2026-12-05 09:38:37 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A1_no_mlp --no-mlp
+<< 2026-12-05 10:19:08 A1_no_mlp exit=0
+>> 2026-12-05 10:19:08 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A2_no_conv --no-conv
+# 2026-12-05 19:32:16 attempt 1 of A2 interrupted at epoch 9 (~10:39, Mac lost power on battery); partial log/ckpt moved to failed_attempts/. Driver restarted (A1 skipped, json exists).
+>> 2026-12-05 19:32:16 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A2_no_conv --no-conv
+<< 2026-12-05 20:22:19 A2_no_conv exit=0
+>> 2026-12-05 20:22:19 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A3_no_mlp_no_conv --no-mlp --no-conv
+# 2026-12-05 20:54:59 attempt 1 of A3 killed after epoch 5 (~20:32, controlling session ended); partial files moved to failed_attempts/. Driver restarted detached with nohup.
+>> 2026-12-05 20:54:59 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A3_no_mlp_no_conv --no-mlp --no-conv
+<< 2026-12-05 21:14:01 A3_no_mlp_no_conv exit=0
+# A3 relaunch form actually used (detached so it survives the controlling session):
+#   nohup caffeinate -is scripts/ablation/run_ablation.sh > results/ablation_k10_s0/driver.log 2>&1 < /dev/null &
+# Post-training analysis (run after all three trainings):
+.venv/bin/python scripts/ablation/analyze.py
+.venv/bin/python scripts/ablation/bench_latency.py | tee results/ablation_k10_s0/latency.log
+# Post-training checkpoint consistency check (inline script, output appended to verification.log):
+#   reloads A1-A3 .pt, compares epoch/val_f1 with JSON, re-evaluates test confusion on mps,
+#   and compares the interrupted A3 attempt-1 checkpoint with the final A3 checkpoint (torch.equal)

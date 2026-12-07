@@ -1,0 +1,5 @@
+skip A1_no_mlp (json exists)
+skip A2_no_conv (json exists)
+>> 2026-12-05 20:54:59 .venv/bin/python train.py --model minlstm --horizon 10 --seed 0 --epochs 20 --patience 5 --batch-size 256 --lr 1e-3 --weight-decay 0.01 --clip 1.0 --d-model 64 --layers 2 --expansion 2 --dropout 0.1 --forget-bias 0.0 --window 100 --eval-mode parallel --device mps --data fi2010 --data-dir data/fi2010 --out-dir results/ablation_k10_s0 --tag A3_no_mlp_no_conv --no-mlp --no-conv
+<< 2026-12-05 21:14:01 A3_no_mlp_no_conv exit=0
+ALL DONE 2026-12-05 21:14:01

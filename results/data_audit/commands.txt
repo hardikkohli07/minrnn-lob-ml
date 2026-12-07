@@ -1,0 +1,29 @@
+# FI-2010 data audit — run from the repository root ("minrnn_lob 2"). No training is performed.
+# Inputs (read-only): data/*.txt (original FI-2010 text files), data/fi2010/*.npy, results/**/*.pt|*.json
+
+# 1. full audit; writes results/data_audit/*.json|*.csv|*.csv.gz and (re)creates verification.log, ~50 s
+.venv/bin/python scripts/data_audit/run_audit.py
+
+# 2. automated tests (synthetic + real-data checks), ~1 s; appended to verification.log
+.venv/bin/python -m unittest tests.test_data_audit -v 2>&1 | tee -a results/data_audit/verification.log
+
+# optional: cache the parsed text files (float64) to speed up repeated runs of step 1
+FI2010_AUDIT_CACHE=/path/to/scratch .venv/bin/python scripts/data_audit/run_audit.py
+
+# 3. selectable protocols for new experiments (historical loader minrnn/data.py is untouched):
+#   from minrnn.protocols import load_fi2010_protocol
+#   load_fi2010_protocol("data/fi2010", 10, 100, protocol="historical")            # == load_fi2010
+#   load_fi2010_protocol("data/fi2010", 10, 100, protocol="days7_8_9-10",
+#                        purge="conservative", label_alignment="shipped"|"realigned")
+#   load_fi2010_protocol(..., protocol="days6_7_8-10", day_segments=[...])          # needs official folds
+
+# 4. official release (downloaded 2026-12-06 from Fairdata, CC BY 4.0) -> exact stock x day segments
+#    extracted: data_official/fairdata/extracted/BenchmarkDatasets/NoAuction/3.NoAuction_DecPre/
+.venv/bin/python scripts/data_audit/recover_segments.py      # writes data_official/day_segments.json
+.venv/bin/python scripts/data_audit/run_audit.py             # re-run: adds corrected-protocol statistics
+.venv/bin/python -m unittest tests.test_data_audit -v 2>&1 | tee -a results/data_audit/verification.log
+
+# 5. seed-0 training on the corrected protocol (A1 = minLSTM, no MLP, Conv4 kept), live progress in terminal
+caffeinate -i .venv/bin/python train.py --model minlstm --no-mlp --horizon 10 --seed 0 --epochs 20 \
+    --protocol days6_7_8-10 --label-alignment realigned --purge conservative \
+    --device mps --out-dir results/corrected_k10_s0 --tag A1_no_mlp

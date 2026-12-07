@@ -1,0 +1,314 @@
+{
+ "source_of_local_files": "DeepLOB authors' GitHub mirror (scripts/download_fi2010.py URL); data.zip and 'data 2.zip' in the repo root contain the same four .txt files",
+ "official_release": "Ntakaris et al. (2018) J. Forecasting 37(8) doi:10.1002/for.2543; arXiv:1705.03233; Fairdata/Etsin dataset 73eb48d7-4dbc-4a10-a52a-da745b47a649 (doi:10.23729/0ee3ad4e-6b1d-4f02-9ba6-eac8d2c1d1d0)",
+ "local_files_present": [
+  "Train_Dst_NoAuction_DecPre_CF_7",
+  "Test_Dst_NoAuction_DecPre_CF_7",
+  "Test_Dst_NoAuction_DecPre_CF_8",
+  "Test_Dst_NoAuction_DecPre_CF_9"
+ ],
+ "official_files_not_present_locally": "all other folds (Train/Test_CF_1..6, Train_CF_8..9), Auction variants, Zscore/MinMax variants",
+ "total_observations_in_four_files": 394337,
+ "paper_stated_representation_count": 394337,
+ "four_files_cover_entire_dataset_without_overlap_in_count": true,
+ "files": {
+  "Train_Dst_NoAuction_DecPre_CF_7": {
+   "txt_sha256": "11af4bbcf26f08a43a436c43619bdf772f552870d54a3b06de7b5344957279fc",
+   "npy_sha256": "22ad3b3c1ef8bc29cca74a216991691234f200642de6f4c10a0bd116281dda53",
+   "txt_shape": [
+    149,
+    254750
+   ],
+   "npy_shape": [
+    45,
+    254750
+   ],
+   "npy_dtype": "float32",
+   "npy_lob_equals_float32_txt": true,
+   "npy_labels_equal_txt_rows_145_149": true,
+   "max_abs_float32_rounding_error_lob": 2.2296905544116896e-08,
+   "label_values": {
+    "145": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "146": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "147": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "148": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "149": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   },
+   "nan_count": 0,
+   "ask1_ge_bid1_frac": 1.0,
+   "ask_prices_nondecreasing_with_level": true,
+   "bid_prices_nonincreasing_with_level": true,
+   "prices_on_1e-4_grid": true,
+   "volumes_on_1e-5_grid": true,
+   "price_range": [
+    0.1193,
+    0.369
+   ],
+   "volume_range": [
+    1e-05,
+    0.60001
+   ],
+   "constant_rows_among_41_144": [
+    130,
+    131,
+    132,
+    136,
+    137,
+    138,
+    142,
+    143,
+    144
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_7": {
+   "txt_sha256": "1acd92e13df8f499aa9475729e1d54455db1ab37894616d0c582cdd012351273",
+   "npy_sha256": "10e026fc8e726663cfd9b545733d7f69c5a2c3a971bacb44ceae49676fcf423f",
+   "txt_shape": [
+    149,
+    55478
+   ],
+   "npy_shape": [
+    45,
+    55478
+   ],
+   "npy_dtype": "float32",
+   "npy_lob_equals_float32_txt": true,
+   "npy_labels_equal_txt_rows_145_149": true,
+   "max_abs_float32_rounding_error_lob": 1.4829635630597693e-08,
+   "label_values": {
+    "145": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "146": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "147": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "148": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "149": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   },
+   "nan_count": 0,
+   "ask1_ge_bid1_frac": 1.0,
+   "ask_prices_nondecreasing_with_level": true,
+   "bid_prices_nonincreasing_with_level": true,
+   "prices_on_1e-4_grid": true,
+   "volumes_on_1e-5_grid": true,
+   "price_range": [
+    0.1233,
+    0.3694
+   ],
+   "volume_range": [
+    1e-05,
+    0.401
+   ],
+   "constant_rows_among_41_144": [
+    130,
+    131,
+    132,
+    136,
+    137,
+    138,
+    142,
+    143,
+    144
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_8": {
+   "txt_sha256": "950559383a3cf823fd373e6573434cc00c94b9bceac77fe5ee9f1adb38e1abb2",
+   "npy_sha256": "ceca4ea44c5fa9c4513f36d7b2b0f8557d842723fcf27f3fcf4585a5890c5963",
+   "txt_shape": [
+    149,
+    52172
+   ],
+   "npy_shape": [
+    45,
+    52172
+   ],
+   "npy_dtype": "float32",
+   "npy_lob_equals_float32_txt": true,
+   "npy_labels_equal_txt_rows_145_149": true,
+   "max_abs_float32_rounding_error_lob": 1.4829635630597693e-08,
+   "label_values": {
+    "145": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "146": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "147": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "148": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "149": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   },
+   "nan_count": 0,
+   "ask1_ge_bid1_frac": 1.0,
+   "ask_prices_nondecreasing_with_level": true,
+   "bid_prices_nonincreasing_with_level": true,
+   "prices_on_1e-4_grid": true,
+   "volumes_on_1e-5_grid": true,
+   "price_range": [
+    0.1264,
+    0.3682
+   ],
+   "volume_range": [
+    1e-05,
+    0.39216
+   ],
+   "constant_rows_among_41_144": [
+    130,
+    131,
+    132,
+    136,
+    137,
+    138,
+    142,
+    143,
+    144
+   ]
+  },
+  "Test_Dst_NoAuction_DecPre_CF_9": {
+   "txt_sha256": "c09785b0aed0825ad566f8fe33a3b7d8c3fbb8993856d162976cb4e1c410aca0",
+   "npy_sha256": "e6026bee2002070362370d003bb06c03ddfb88408d8b8c1d25c69c482c176819",
+   "txt_shape": [
+    149,
+    31937
+   ],
+   "npy_shape": [
+    45,
+    31937
+   ],
+   "npy_dtype": "float32",
+   "npy_lob_equals_float32_txt": true,
+   "npy_labels_equal_txt_rows_145_149": true,
+   "max_abs_float32_rounding_error_lob": 1.4877319320927285e-08,
+   "label_values": {
+    "145": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "146": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "147": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "148": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "149": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   },
+   "nan_count": 0,
+   "ask1_ge_bid1_frac": 1.0,
+   "ask_prices_nondecreasing_with_level": true,
+   "bid_prices_nonincreasing_with_level": true,
+   "prices_on_1e-4_grid": true,
+   "volumes_on_1e-5_grid": true,
+   "price_range": [
+    0.1297,
+    0.3799
+   ],
+   "volume_range": [
+    1e-05,
+    0.32956
+   ],
+   "constant_rows_among_41_144": [
+    130,
+    131,
+    132,
+    136,
+    137,
+    138,
+    142,
+    143,
+    144
+   ]
+  }
+ },
+ "facts_from_paper": {
+  "stocks": [
+   "KESBV (Kesko)",
+   "OUT1V (Outokumpu)",
+   "SAMPO (Sampo)",
+   "RTRKS (Rautaruukki)",
+   "WRT1V (Wartsila)"
+  ],
+  "exchange": "NASDAQ OMX Nordic, Helsinki (ITCH feed)",
+  "period": "10 consecutive trading days, 1-14 June 2010",
+  "no_auction": "auction periods excluded; events 10:30-18:00 kept (paper Sec. 3.1)",
+  "sampling": "each representation summarises 10 consecutive events (Sec. 3.4); ~4M events -> 394,337 representations; the paper does not state whether the 10-event blocks are non-overlapping (4e6/10 ~ 4e5 is consistent with non-overlapping blocks)",
+  "rows_1_40": "10 levels x (ask price, ask volume, bid price, bid volume); level ordering verified empirically here (ask prices increase, bid prices decrease with level)",
+  "rows_41_144": "hand-crafted features u2..u9 (Table 4); not used by this repository",
+  "rows_145_149": "labels for horizons k = 1, 2, 3, 5, 10 (paper Eq. 8; row semantics not stated in the paper, established by convention/DeepLOB code)",
+  "label_formula": "l = (mean(m_{i+1..i+k}) - m_i) / m_i, threshold 0.002; classes 1 (>= 0.002), 2 (between), 3 (<= -0.002)",
+  "class_mapping_used_here": "file value v -> class v-1: 0 = up, 1 = stationary, 2 = down",
+  "decimal_precision": "x / 10^k with k the smallest integer giving |x| < 1 (Eq. 7); the paper does not say over which sample k is chosen",
+  "cross_validation": "anchored day-based CV: train days 1..k, test day k+1 (9 folds implied)",
+  "file_naming_inference": "Train_CF_7 = days 1-7; Test_CF_7/8/9 = days 8/9/10 (inferred from the anchored CV description and confirmed by the total count 394,337)"
+ },
+ "horizon_mapping": {
+  "repository": "horizon 10/20/30/50/100 -> label row 145/146/147/148/149 (k = 1/2/3/5/10)",
+  "literature": "DeepLOB and later papers call k = 1,2,3,5,10 horizons 10,20,30,50,100, i.e. one stored row = 10 events",
+  "verified_here": "see label_support_analysis.json: the label rows are NOT reproducible from the stored mid-prices with the paper's forward definition and threshold"
+ }
+}
