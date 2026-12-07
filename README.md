@@ -167,3 +167,17 @@ live/replay.py        run the live path offline on recordings   live/evaluate_li
 tests/test_live_pipeline.py   synthetic end-to-end test of all of the above
 notebooks/train_gpu.ipynb     Kaggle/Colab training
 ```
+
+## Included training data and checkpoints
+
+The four `data/fi2010/*.npy` files contain the 40 feature rows and five label rows
+used by the training loader. They are compact float32 conversions of the
+NoAuction DecPre data from Adamantios Ntakaris, Martin Magris, Juho Kanniainen,
+Moncef Gabbouj, and Alexandros Iosifidis, **Benchmark Dataset for Mid-Price
+Forecasting of Limit Order Book Data with Machine Learning Methods**.
+[Fairdata dataset record](https://etsin.fairdata.fi/dataset/73eb48d7-4dbc-4a10-a52a-da745b47a649) ·
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The saved model checkpoints are beside their associated run reports in
+`results/`. The original FI-2010 text files and archive are available from
+the dataset record above.
