@@ -57,7 +57,13 @@ def metrics(lp, y):
                 direction_nll=float((log_move[moving] - lp[rows[moving], y[moving]]).mean()))
 
 
-def neural(train, val, mode, weight, seed, device, out):
+def print_validation(tag, report, epoch=None):
+    label = tag if epoch is None else f"{tag} epoch={epoch:02d}/20"
+    values = "  ".join(f"{name}={value:.5f}" for name, value in report.items())
+    print(f"[validation] {label}  {values}", flush=True)
+
+
+def neural(train, val, mode, weight, seed, device, out, tag):
     torch.manual_seed(seed)
     order = torch.Generator().manual_seed(seed)
     model = Heads(mode).to(device)
@@ -81,7 +87,7 @@ def neural(train, val, mode, weight, seed, device, out):
                 probs.append(lp.cpu().numpy())
                 labels.append(y.cpu().numpy())
         report = metrics(np.concatenate(probs), np.concatenate(labels))
-        print(mode, weight, epoch, report["nll"], flush=True)
+        print_validation(tag, report, epoch)
         if best is None or report["nll"] < best["nll"]:
             best = dict(report, epoch=epoch, parameters=sum(p.numel() for p in model.parameters()))
             tmp = out.with_suffix(".pt.tmp")
@@ -141,13 +147,17 @@ def main():
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--family", choices=["all", "gbt", "mingru"], default="all")
     parser.add_argument("--device", default="cuda")
+    parser.add_argument("--data-dir", type=Path, default=Path("data/fi2010"))
+    parser.add_argument("--day-segments", type=Path, default=Path("data_official/day_segments.json"))
     args = parser.parse_args()
     directory = args.out / f"seed{args.seed}"
     directory.mkdir(parents=True, exist_ok=True)
-    segments = json.loads(Path("data_official/day_segments.json").read_text())["segments"]
-    train, val, _, _ = load_fi2010_protocol("data/fi2010", horizon=10, T=100,
+    print(f"Loading FI-2010 from {args.data_dir}", flush=True)
+    segments = json.loads(args.day_segments.read_text())["segments"]
+    train, val, _, _ = load_fi2010_protocol(args.data_dir, horizon=10, T=100,
         protocol="days6_7_8-10", purge="conservative", day_segments=segments,
         label_alignment="forward", feature_set="f3")
+    print(f"Training rows: {len(train):,} | validation rows: {len(val):,}", flush=True)
     def save(tag, result):
         path = directory / f"{tag}.json"
         tmp = path.with_suffix(".json.tmp")
@@ -157,7 +167,9 @@ def main():
 
     if args.family != "mingru" and not all((directory / f"{tag}.json").exists() for tag in
             ("gbt_ce", "gbt_separate", "gbt_shared_l1", "gbt_shared_l2", "gbt_shared_l4")):
+        print("Running GBT baselines", flush=True)
         for tag, report in trees(train, val, args.seed):
+            print_validation(tag, report)
             save(tag, report)
     if args.family != "gbt":
         for mode in ("ce", "shared", "separate"):
@@ -165,7 +177,10 @@ def main():
                 tag = "mingru_ce" if mode == "ce" else f"mingru_{mode}_l{weight}"
                 path = directory / f"{tag}.json"
                 if not path.exists():
-                    save(tag, neural(train, val, mode, weight, args.seed, args.device, path))
+                    print(f"Running {tag} on {args.device}", flush=True)
+                    save(tag, neural(train, val, mode, weight, args.seed, args.device, path, tag))
+                else:
+                    print(f"Skipping completed run {tag}", flush=True)
     reports = [json.loads(p.read_text()) for p in sorted(directory.glob("*.json"))]
     with (directory / "comparison.csv").open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=sorted(set().union(*(r.keys() for r in reports))))
